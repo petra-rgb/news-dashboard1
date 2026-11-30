@@ -1,481 +1,719 @@
 # Daily Intelligence Report
 
-Generated: 2026-11-29 14:39 UTC
+Generated: 2026-11-30 17:34 UTC
 
 ## AI
 
-### Development and external validation of machine learning models for predicting hypercapnic respiratory failure in ICU patients with COPD
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: AI
-- Link: https://www.nature.com/articles/s41598-026-82926-4
-
-### Large language models performance in chest CT differential diagnosis: a comparison of knowledge augmentation strategies
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: AI
-- Link: https://www.nature.com/articles/s41598-026-82657-6
-
-### Anthropic denies that Claude is ‘trained to sabotage work’
+### Anthropic delays its next AI model as Amodei calls for laws to slow the frontier
 - Source: TechCrunch
-- Published: 2026-11-28 20:45
+- Published: 2026-11-30 15:59
 - Topics: AI
-- Link: https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/
-- Summary: Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.
+- Link: https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/
+- Summary: Anthropic has delayed pretraining its next model six weeks, but critics say the company's lobbying and leaked draft bill tell a different story.
 
-### OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’
-- Source: TechCrunch
-- Published: 2026-11-28 17:46
+### Effect of microscopic magnification on deep learning–based classification of odontogenic pathologies
+- Source: Nature
+- Published: 2026-11-30 00:00
 - Topics: AI
-- Link: https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
-- Summary: After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.
+- Link: https://www.nature.com/articles/s41598-026-82539-x
+
+### Artificial intelligence-enhanced peripheral blood analysis enables rapid detection of acute promyelocytic leukemia
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: AI
+- Link: https://www.nature.com/articles/s41698-026-01766-7
+
+### An externally validated interpretable machine learning model identifies triglyceride-glucose index-defined insulin resistance in patients with psoriasis
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: AI
+- Link: https://www.nature.com/articles/s41598-026-82574-8
+
+### Knowledge-grounded artificial intelligence guides personalized practice in medical examination preparation
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: AI
+- Link: https://www.nature.com/articles/s41746-026-03522-4
 
 ## Defense
 
-### Iran reportedly used Starlink in military operations against U.S.
-- Source: TechCrunch
-- Published: 2026-11-28 22:28
-- Topics: Defense
-- Link: https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/
-- Summary: Sounds like SpaceX CEO Elon Musk was not happy when he found out.
-
-### Sakana AI’s CEO says its homegrown models are about more than Japan’s national security
-- Source: TechCrunch
-- Published: 2026-11-28 14:00
-- Topics: Defense
-- Link: https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/
-- Summary: Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.
-
-### Using a drone and a poop-sniffing dog, scientists perform health checks on endangered orcas
-- Source: Phys.org
-- Published: 2026-11-27 22:20
-- Topics: Science, Defense
-- Link: https://phys.org/news/2026-11-drone-poop-sniffing-dog-scientists.html
-- Summary: Every fall for the last few years, Deborah Giles starts her workday with one question in mind: Where are the orcas?
-
-### BAE Hägglunds lands record $6B deal for 400+ CV90s from five NATO nations
+### UAE’s EDGE Group unveils Shaheen drone interceptor
 - Source: Breaking Defense
-- Published: 2026-11-27 19:57
+- Published: 2026-11-30 17:14
 - Topics: Defense
-- Link: https://breakingdefense.com/2026/11/bae-hagglunds-lands-record-6b-deal-for-400-cv90s-from-five-nato-nations/
-- Summary: The joint procurement by Finland, Lithuania, the Netherlands, Norway and Sweden is expressly linked to the threat from Russia.
+- Link: https://breakingdefense.com/2026/11/uaes-edge-group-unveils-shaheen-drone-interceptor/
+- Summary: “Having completed flight trials, SHAHEEN is designed to protect critical infrastructure, borders and forward positions against hostile drones,&#8221; EDGE said in a statement.
 
-### Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates
-- Source: SpaceNews
-- Published: 2026-11-27 15:35
+### Ukraine doubles hits on Russian missile launchers, ramping up mid-range strikes
+- Source: Defense News
+- Published: 2026-11-30 16:53
 - Topics: Defense
-- Link: https://spacenews.com/governments-invest-71-8b-in-space-defense-as-militarization-of-space-accelerates/
-- Summary: Paris, France &#124; November 2026 — Novaspace’s Space Defense &#38; Security, 2nd Edition finds that governments invested approximately $71.8 billion in space defense and security activities globally in 2025, reflecting [&#8230;] The post Governments Invest $71.8B in Space Defense as Militarization of Space Accelerates appeared first on SpaceNews .
+- Link: https://www.defensenews.com/global/europe/2026/11/30/ukraine-doubles-hits-on-russian-missile-launchers-ramping-up-mid-range-strikes/
+- Summary: Ukraine’s Defense Ministry confirmed to Defense News that it has hit several Russian Iskander and S-400 systems in recent months.
+
+### In ancient warfare, was Alexander truly great? Let's do the math
+- Source: Phys.org
+- Published: 2026-11-30 16:20
+- Topics: Defense, Science
+- Link: https://phys.org/news/2026-11-ancient-warfare-alexander-great-math.html
+- Summary: How did Alexander the Great conquer one of history's largest empires? New mathematical research suggests that local support and access to resources can be as important as military strength.
+
+### With American Rheinmetall out of Common Tactical Truck program for now, Army mum on acquisition plan
+- Source: Breaking Defense
+- Published: 2026-11-30 14:47
+- Topics: Defense
+- Link: https://breakingdefense.com/2026/11/with-american-rheinmetall-out-of-common-tactical-truck-program-for-now-army-mum-on-acquisition-plan/
+- Summary: The other companies who are known to be at least previously involved in the program have been mum about their involvement. The Army has also declined to reveal many details on how it plans to acquire its CTTs.
+
+### Army misused emergency contracts for billions in purchases, IG finds
+- Source: Defense News
+- Published: 2026-11-30 12:00
+- Topics: Defense
+- Link: https://www.defensenews.com/news/pentagon-congress/2026/11/30/army-misused-emergency-contracts-for-billions-in-purchases-ig-finds/
+- Summary: A government audit of a special federal contracting authority intended to accelerate the buying process in emergency situations found that the Army had used the special provision for billions of dollars' worth of purchases over two years.
+
+### The Anatomy of a Near Miss in the AI Era: When and How Algorithms Will Go Wrong in National Security
+- Source: War on the Rocks
+- Published: 2026-11-30 08:30
+- Topics: Defense
+- Link: https://warontherocks.com/the-anatomy-of-a-near-miss-in-the-ai-era-when-and-how-algorithms-will-go-wrong-in-national-security/
+- Summary: In spring 2026, during hostilities with Iran, an erroneous AI-assisted assessment brought U.S. forces close to boarding a Chinese ship in the Middle East. According to CNN&#8216;s reporting, an analyst used a chatbot to combine open-source and classified intelligence, then used AI to format a report incorrectly identifying nuclear weapons program components aboard the ship. Aircraft were airborne and personnel preparing to board when officials examined the assessment more closely and caught the 
+
+### Robot Scaling Needs Allied Industrial Cooperation, Not Just Onshoring
+- Source: War on the Rocks
+- Published: 2026-11-30 08:00
+- Topics: Defense
+- Link: https://warontherocks.com/cogs-of-war/robot-scaling-needs-allied-industrial-cooperation-not-just-onshoring/
+- Summary: On Oct. 28, the White House announced the long-awaited results of last year&#8217;s Section 232 investigation into robotics and industrial machinery. Finding that the United States relies on imports for most of its robots and machine tools, the investigation determined that reliance &#8220;poses risks to the United States industrial base and threatens&#8230; long-term competitiveness&#8230; in a sector that is increasingly vital to national security.&#8221; President Donald Trump ordered new tra
+
+### SpaceX denies that Starlink was used by Iranian military against U.S.
+- Source: TechCrunch
+- Published: 2026-11-29 19:46
+- Topics: Defense
+- Link: https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/
+- Summary: Sounds like SpaceX CEO Elon Musk was not happy when he found out.
 
 ## MedTech
 
-### Postpartum pelvic floor magnetic resonance imaging changes in primiparous women and their correlation with PFDI-20 scores
+### Diagnostic performance of the trail making and symbol digit modalities tests in less-educated men with alcohol use disorder
 - Source: Nature
-- Published: 2026-11-29 00:00
+- Published: 2026-11-30 00:00
 - Topics: MedTech
-- Link: https://www.nature.com/articles/s41598-026-83063-8
+- Link: https://www.nature.com/articles/s41598-026-82852-5
 
-### Calculated remnant cholesterol is associated with metabolic syndrome in a cross sectional study of diagnostic performance and dose response
+### A workflow-oriented vision–language model with explicit diagnostic reasoning for breast ultrasound decision support
 - Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: MedTech, Science
-- Link: https://www.nature.com/articles/s41598-026-83154-6
+- Published: 2026-11-30 00:00
+- Topics: MedTech
+- Link: https://www.nature.com/articles/s41746-026-03514-4
 
-### Battery-free implant harvests ultrasound energy and glows to reveal its condition
-- Source: Phys.org
-- Published: 2026-11-27 23:00
-- Topics: MedTech, Funding
-- Link: https://phys.org/news/2026-11-battery-free-implant-harvests-ultrasound.html
-- Summary: Implantable bioelectronics enable health care professionals to continuously monitor patients' physiological conditions, deliver targeted treatments and support recovery. However, once implanted, these devices are difficult to inspect directly, and damage or degradation may go undetected until complications occur. Limited battery lifetimes and leakage risks also raise safety concerns.
+### Health outcomes of adults using wearable stethoscope after acute asthma exacerbation: a randomized controlled trial
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: MedTech
+- Link: https://www.nature.com/articles/s41746-026-03310-0
+
+### From smart contact lenses to smart bandages, tech is getting closer to the human body
+- Source: TechCrunch
+- Published: 2026-11-29 21:54
+- Topics: Startups, MedTech
+- Link: https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/
+- Summary: Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.
+
+## Biotech
+
+### New AI-driven chemistry discovery points the way to ‘alien science’
+- Source: TechCrunch
+- Published: 2026-11-30 17:00
+- Topics: Biotech, Science
+- Link: https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/
+- Summary: Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.
+
+## Startups
+
+### This startup uses AI to predict building and bridge collapses from space
+- Source: TechCrunch
+- Published: 2026-11-30 14:23
+- Topics: Startups
+- Link: https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/
+- Summary: Caelus Space uses AI and satellite images to detect tiny structural shifts
+
+### Next-gen CPU startup Nuvacore hits $2.2B valuation
+- Source: TechCrunch
+- Published: 2026-11-30 14:11
+- Topics: Funding, Startups
+- Link: https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/
+- Summary: The eight-months-old startup raised a $200 million Series A led by Coatue.
+
+### Greater Zurich: A frontier lab for physical AI
+- Source: MIT Technology Review
+- Published: 2026-11-30 13:00
+- Topics: Funding, Startups
+- Link: https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/
+- Summary: Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;
+
+### India’s Astrobase raises $75M to build SpaceX-style reusable rockets
+- Source: TechCrunch
+- Published: 2026-11-30 00:00
+- Topics: Space, Startups
+- Link: https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/
+- Summary: The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.
+
+### From smart contact lenses to smart bandages, tech is getting closer to the human body
+- Source: TechCrunch
+- Published: 2026-11-29 21:54
+- Topics: Startups, MedTech
+- Link: https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/
+- Summary: Two startups are exploring the next frontier of wearable technology, bringing electronics directly onto the human eye and skin.
 
 ## Funding
 
-### How learning on the land is bringing back traditional food knowledge and healing
+### AI summaries of annual reports boost investors' interest and participation, study finds
 - Source: Phys.org
-- Published: 2026-11-28 17:40
-- Topics: Funding
-- Link: https://phys.org/news/2026-11-traditional-food-knowledge.html
-- Summary: A viral 2017 poll claimed that 7% of American adults believe chocolate milk comes from brown cows. The results drew a lot of laughs, along with criticism of the poll's accuracy. But nearly a decade later, the results still raise an important question: How much do people really know about where their food comes from and how it's grown?
+- Published: 2026-11-30 17:00
+- Topics: Science, Funding
+- Link: https://phys.org/news/2026-11-ai-summaries-annual-boost-investors.html
+- Summary: Can providing a summary of a long annual report make investors engage more deeply with the content—not simply skim a shorter version?
 
-### Battery-free implant harvests ultrasound energy and glows to reveal its condition
+### Biodiversity loss could propel world into next financial disaster
 - Source: Phys.org
-- Published: 2026-11-27 23:00
-- Topics: MedTech, Funding
-- Link: https://phys.org/news/2026-11-battery-free-implant-harvests-ultrasound.html
-- Summary: Implantable bioelectronics enable health care professionals to continuously monitor patients' physiological conditions, deliver targeted treatments and support recovery. However, once implanted, these devices are difficult to inspect directly, and damage or degradation may go undetected until complications occur. Limited battery lifetimes and leakage risks also raise safety concerns.
+- Published: 2026-11-30 16:20
+- Topics: Science, Funding
+- Link: https://phys.org/news/2026-11-biodiversity-loss-propel-world-financial.html
+- Summary: A new study, led by academic experts, warns that the collapse of key ecosystems could spell disaster for the global economy by increasing borrowing costs. The research, which covers 23 countries representing 5.5 billion people, found that such a collapse could raise annual interest payments by $162 billion and cut global gross domestic product by $2 trillion. The study introduced the world's first biodiversity-adjusted credit ratings model and found that financial markets covering $83 trillion i
 
-### The challenge of implementing European innovation in healthcare: AI, women’s health, and funding at EIT Health 2026
-- Source: Labiotech
-- Published: 2026-11-27 15:27
+### Next-gen CPU startup Nuvacore hits $2.2B valuation
+- Source: TechCrunch
+- Published: 2026-11-30 14:11
+- Topics: Funding, Startups
+- Link: https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/
+- Summary: The eight-months-old startup raised a $200 million Series A led by Coatue.
+
+### Greater Zurich: A frontier lab for physical AI
+- Source: MIT Technology Review
+- Published: 2026-11-30 13:00
+- Topics: Funding, Startups
+- Link: https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/
+- Summary: Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and Hugging Face co-founder Thomas Wolf. Their bet is giving robots a sense of touch. A robot can recognize a drinking glass in a split second, but knowing how to grip it firmly without&#8230;
+
+### Kepler Raises $430M Series D as Sovereign Demand Grows
+- Source: Payload Space
+- Published: 2026-11-30 12:22
 - Topics: Funding
-- Link: https://www.labiotech.eu/trends-news/eit-health-summit-2026-ai-funding-womens-health/
-- Summary: At the EIT Health Summit in Madrid, Spain, conversations around AI, funding, and collaboration took priority. The post The challenge of implementing European innovation in healthcare: AI, women’s health, and funding at EIT Health 2026 appeared first on Labiotech.eu . © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts and links may be used, provided that 
+- Link: https://payloadspace.com/kepler-raises-430m-series-d-as-sovereign-demand-grows/
+- Summary: Kepler closed a $430M Series D to help the Toronto company scale its space infrastructure—bringing its total raised to $650M+. The post Kepler Raises $430M Series D as Sovereign Demand Grows appeared first on Payload .
+
+## Space
+
+### OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight
+- Source: SpaceNews
+- Published: 2026-11-30 14:00
+- Topics: Space
+- Link: https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/
+- Summary: The Spanish company&#8217;s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully [&#8230;] The post OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight appeared first on SpaceNews .
+
+### Exclusive: ORBITInsure and Sector88 Are Building a Black Box for Space Insurance
+- Source: Payload Space
+- Published: 2026-11-30 13:59
+- Topics: Space
+- Link: https://payloadspace.com/exclusive-orbitinsure-and-sector88-are-building-a-black-box-for-space-insurance/
+- Summary: ORBITInsure and sovereign AI platform Sector88 are building a black box for space insurance—an independent record of when a satellite or ground station goes down and when it comes back. The post Exclusive: ORBITInsure and Sector88 Are Building a Black Box for Space Insurance appeared first on Payload .
+
+### India’s Astrobase raises $75M to build SpaceX-style reusable rockets
+- Source: TechCrunch
+- Published: 2026-11-30 00:00
+- Topics: Space, Startups
+- Link: https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/
+- Summary: The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.
 
 ## Science
 
-### Proposed experiment with ultracold atoms could settle a decades-old debate about quantum particle arrival times
+### New spider species that coats itself in mud for camouflage is named after a one-eyed Japanese ghost
 - Source: Phys.org
-- Published: 2026-11-29 13:00
+- Published: 2026-11-30 17:20
 - Topics: Science
-- Link: https://phys.org/news/2026-11-ultracold-atoms-decades-debate-quantum.html
-- Summary: Despite its success in explaining phenomena such as the wavelike behavior of particles, quantum theory has no universally accepted answer to what seems like a very basic question: How long does it take a particle to reach a specific location or detector after it is emitted? This is known as the quantum arrival-time problem, and it concerns the probabilities of different arrival times, rather than predicting exactly when a particle will arrive.
+- Link: https://phys.org/news/2026-11-spider-species-coats-mud-camouflage.html
+- Summary: Researchers have described a new species of spider from Thailand that covers its body in a thick coat of mud. Named Cryptothele dorotabo, it is the first formal record of the genus Cryptothele in the country. The findings are published in the journal ZooKeys.
 
-### South African citizen scientists uncover hidden urban world with hotels for solitary bees
+### Bacteria's need for nutrients also opens the door to toxins and antibiotics
 - Source: Phys.org
-- Published: 2026-11-29 10:50
+- Published: 2026-11-30 17:00
 - Topics: Science
-- Link: https://phys.org/news/2026-11-south-african-citizen-scientists-uncover.html
-- Summary: Just before checkout on a warm spring morning in South Africa, a solitary bee peeks outside one of the world's smallest hotels and then retreats to her room: a small hole drilled into untreated pine.
+- Link: https://phys.org/news/2026-11-bacteria-nutrients-door-toxins-antibiotics.html
+- Summary: Researchers at Umeå University have discovered an unexpected route by which the environmental toxin arsenate enters bacterial cells. The same route is used by bacteria to obtain nutrients. The study, published in Science Advances, reveals a vulnerability in bacteria that could eventually be exploited to combat infections.
 
-### Targeted dried blood spot acylcarnitine and amino acid profiling reveals a candidate metabolic signature in pediatric heart failure: a cross-sectional case–control study
+### AI summaries of annual reports boost investors' interest and participation, study finds
+- Source: Phys.org
+- Published: 2026-11-30 17:00
+- Topics: Science, Funding
+- Link: https://phys.org/news/2026-11-ai-summaries-annual-boost-investors.html
+- Summary: Can providing a summary of a long annual report make investors engage more deeply with the content—not simply skim a shorter version?
+
+### New AI-driven chemistry discovery points the way to ‘alien science’
+- Source: TechCrunch
+- Published: 2026-11-30 17:00
+- Topics: Biotech, Science
+- Link: https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/
+- Summary: Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to materials science.
+
+### Carbonate rock weathering helps soils store carbon from dead microbes
+- Source: Phys.org
+- Published: 2026-11-30 16:50
+- Topics: Science
+- Link: https://phys.org/news/2026-11-carbonate-weathering-soils-carbon-dead.html
+- Summary: Carbonate rock weathering helps soils accumulate microbial necromass, the organic material left behind when microbes die. A new study found that carbonate rock weathering helps living microbes break down complex plant-derived carbon and use simple carbon compounds more efficiently to form microbial necromass.
+
+### Here’s what you need to know about AI’s potential threat to encryption
+- Source: MIT Technology Review
+- Published: 2026-11-30 16:40
+- Topics: Science
+- Link: https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/
+- Summary: MIT Technology Review Explains: Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. A frontier lab is rumored to be sitting on a mathematical breakthrough that makes factoring large numbers far easier than previously thought. If true, this could have&#8230;
+
+### New material inspired by cell membranes could make bioelectronics faster and more stable
+- Source: Phys.org
+- Published: 2026-11-30 16:40
+- Topics: Science
+- Link: https://phys.org/news/2026-11-material-cell-membranes-bioelectronics-faster.html
+- Summary: The brain communicates through electrical and chemical signals. Measuring these signals can help researchers understand brain activity and eventually develop technologies to monitor or treat neurological conditions. But building electronics that work reliably inside the body is challenging. The devices need to exchange charged particles called ions with surrounding tissue, yet the water that carries those ions can damage the materials that make the exchange possible.
+
+### Does a mother's age affect her offspring's behavior? The mechanisms behind intergenerational behavioral changes
+- Source: Phys.org
+- Published: 2026-11-30 16:30
+- Topics: Science
+- Link: https://phys.org/news/2026-11-mother-age-affect-offspring-behavior.html
+- Summary: A research team led by Kyuhyung Kim, a professor in the Department of Brain Sciences at DGIST, has uncovered the mechanisms by which maternal age influences offspring's behavior at the levels of gene regulation and neural circuits. Using the nematode Caenorhabditis elegans (C. elegans), the team found that offspring born to younger mothers respond more strongly to danger signals and travel farther. The team further demonstrated that these behavioral differences are mediated by small RNAs and sig
+
+### In ancient warfare, was Alexander truly great? Let's do the math
+- Source: Phys.org
+- Published: 2026-11-30 16:20
+- Topics: Defense, Science
+- Link: https://phys.org/news/2026-11-ancient-warfare-alexander-great-math.html
+- Summary: How did Alexander the Great conquer one of history's largest empires? New mathematical research suggests that local support and access to resources can be as important as military strength.
+
+### Biodiversity loss could propel world into next financial disaster
+- Source: Phys.org
+- Published: 2026-11-30 16:20
+- Topics: Science, Funding
+- Link: https://phys.org/news/2026-11-biodiversity-loss-propel-world-financial.html
+- Summary: A new study, led by academic experts, warns that the collapse of key ecosystems could spell disaster for the global economy by increasing borrowing costs. The research, which covers 23 countries representing 5.5 billion people, found that such a collapse could raise annual interest payments by $162 billion and cut global gross domestic product by $2 trillion. The study introduced the world's first biodiversity-adjusted credit ratings model and found that financial markets covering $83 trillion i
+
+### Policy, practice and culture create barriers for disabled pre-service teachers
+- Source: Phys.org
+- Published: 2026-11-30 16:00
+- Topics: Science
+- Link: https://phys.org/news/2026-11-policy-culture-barriers-disabled-pre.html
+- Summary: New research from Adelaide University has found that disabled pre-service teachers can face significant barriers during school placements, highlighting a gap between commitments to inclusive education and what happens in practice.
+
+### Changing molecular bridges brings 'invisible light' into sharper focus
+- Source: Phys.org
+- Published: 2026-11-30 15:40
+- Topics: Science
+- Link: https://phys.org/news/2026-11-molecular-bridges-invisible-sharper-focus.html
+- Summary: A research team led by Seo-Jin Ko, a professor in the Department of Energy Science and Engineering at DGIST, has developed a new organic semiconductor material that enables precise detection of invisible short-wave infrared (SWIR) light while reducing noise. By modifying the π-bridge structure that connects different parts of a molecule, the team broadened the light absorption range and reduced the density of traps that impede charge transport to approximately one-eighth of its previous level, d
+
+### First Know Your Agent report maps a trust gap as AI agents enter the economy
+- Source: Phys.org
+- Published: 2026-11-30 15:20
+- Topics: Science
+- Link: https://phys.org/news/2026-11-agent-gap-ai-agents-economy.html
+- Summary: On Nov. 3, Yang Wang, vice president and pro-vice-chancellor (Institutional Advancement) of The University of Hong Kong (HKU), and Anthony Hong Yang, associate professor of practice in finance at HKU Business School, released the first research report dedicated to KYA (Know Your Agent), "KYA: Know Your Agent | Research Report on the Agent Credit System," at Hong Kong FinTech Week on behalf of the HKU KYA Research Group.
+
+### Uranus's rings and small moons suggest a possible early collision with a Kuiper Belt object
+- Source: Phys.org
+- Published: 2026-11-30 15:20
+- Topics: Science
+- Link: https://phys.org/news/2026-11-uranus-small-moons-early-collision.html
+- Summary: The planet Uranus is a weird one, with new findings suggesting that some of its moons and rings formed not from the typical matter found in the solar system but from material similar to that of objects in the Kuiper Belt, the donut-shaped region of icy bodies beyond Neptune. The observations and new analysis are published in The Astrophysical Journal Letters.
+
+### Hydrothermal vent minerals may offer a source of cyanide for prebiotic chemistry
+- Source: Phys.org
+- Published: 2026-11-30 14:40
+- Topics: Science
+- Link: https://phys.org/news/2026-11-hydrothermal-vent-minerals-source-cyanide.html
+- Summary: In several origin-of-life theories, hydrogen cyanide (HCN) is considered a central molecule. Although toxic to most complex organisms today, HCN can serve as a starting material in prebiotic reaction pathways that lead to amino acids, nucleobases and other compounds relevant to life's origins. Deep-sea hydrothermal vents are another major focus in origin-of-life research. These environments contain mineral-rich deposits and chemical energy that could have supported biologically relevant reaction
+
+### Ancient Hebridean salt marsh reveals 2,500 years of sea-level change
+- Source: Phys.org
+- Published: 2026-11-30 14:20
+- Topics: Science
+- Link: https://phys.org/news/2026-11-ancient-hebridean-salt-marsh-reveals.html
+- Summary: Heriot-Watt and University of Dundee researchers investigating a salt marsh on the Isle of Lewis had hoped to find deposits left by the Storegga tsunami, a massive wave triggered by an underwater landslide off Norway around 8,200 years ago.
+
+### Large wild herbivores: The overlooked couriers of nutrients between forest and coast
+- Source: Phys.org
+- Published: 2026-11-30 14:00
+- Topics: Science
+- Link: https://phys.org/news/2026-11-large-wild-herbivores-overlooked-couriers.html
+- Summary: Large wild herbivores may be an overlooked part of how materials move between land and sea, according to a Viewpoint article published in BioScience. Researchers at Japan's Forestry and Forest Products Research Institute, led by Kei K Suzuki, propose a framework for measuring these animals' contributions and comparing them with better-studied pathways such as seabirds, migratory fish and rivers.
+
+### New biohybrid wire combines the electrical conductivity properties of living tissue and polymers
+- Source: Phys.org
+- Published: 2026-11-30 13:40
+- Topics: Science
+- Link: https://phys.org/news/2026-11-biohybrid-wire-combines-electrical-properties.html
+- Summary: Squid are widely used in neuroscience research because their giant nerve fibers are visible to the naked eye. Researchers at University of Tsukuba have developed a biohybrid conductive wire combining squid axons with the conductive polymer polypyrrole. The electrical conductivity of the resulting composite material reflects the characteristics of both the biological tissue and conductive polymer. The work is published in the journal Composite Interfaces.
+
+### People who feel financially excluded are more critical of the national economy
+- Source: Phys.org
+- Published: 2026-11-30 13:20
+- Topics: Science
+- Link: https://phys.org/news/2026-11-people-financially-excluded-critical-national.html
+- Summary: The gap between rich and poor is widening. In a University of Basel project, social psychologist Christiane Büttner focused on an aspect of inequality that has received little attention: the feeling that others avoid you because you have less money than they do. The study calls this perceived financial ostracism.
+
+### Why ice is so slippery—just a millimeter of sliding can make it slicker
+- Source: Phys.org
+- Published: 2026-11-30 12:20
+- Topics: Science
+- Link: https://phys.org/news/2026-11-ice-slippery-millimeter-slicker.html
+- Summary: Walking on ice is notoriously difficult, as our feet tend to slip and this increases the risk of accidents. Many scientists have tried to understand why ice is so slippery, often proposing different theory-based explanations.
+
+### Moral distress as a shared structural correlate of occupational psychological strain in healthcare professionals: a cross-sectional structural equation modeling study
 - Source: Nature
-- Published: 2026-11-29 00:00
+- Published: 2026-11-30 00:00
 - Topics: Science
-- Link: https://www.nature.com/articles/s41598-026-82363-3
+- Link: https://www.nature.com/articles/s41598-026-83010-7
 
-### Chevron osteotomy is associated with improved social participation in hallux valgus: a prospective controlled cohort study
+### Factors associated with durable immunological recovery among people with HIV-1 receiving antiretroviral therapy in Tigray, Ethiopia: A retrospective cohort study
 - Source: Nature
-- Published: 2026-11-29 00:00
+- Published: 2026-11-30 00:00
 - Topics: Science
-- Link: https://www.nature.com/articles/s41598-026-82966-w
+- Link: https://www.nature.com/articles/s41598-026-82388-8
 
-### An observational study assessing the associations of sleep quality with muscle strength and functional capacity in stable COPD
+### Association study between traditional Chinese medicine pathological factors and thrombus composition in patients with acute ischemic stroke due to large vessel occlusion
 - Source: Nature
-- Published: 2026-11-29 00:00
+- Published: 2026-11-30 00:00
 - Topics: Science
-- Link: https://www.nature.com/articles/s41598-026-82601-8
+- Link: https://www.nature.com/articles/s41598-026-82263-6
 
-### Preconception smoking and alcohol consumption in relation to placenta previa: a nationwide cohort study
+### Population health and road safety across a daylight saving time trial: evidence from a natural experiment in Australia
 - Source: Nature
-- Published: 2026-11-29 00:00
+- Published: 2026-11-30 00:00
 - Topics: Science
-- Link: https://www.nature.com/articles/s41598-026-81268-5
+- Link: https://www.nature.com/articles/s44323-026-00114-z
 
-### GPT-4 versus resident in summarising ophthalmological clinical documentation: a randomised, double-masked study
+### A multicenter validation study of the updated SOFA-2 score for prognostication in OHCA patients treated with ECPR
 - Source: Nature
-- Published: 2026-11-29 00:00
+- Published: 2026-11-30 00:00
 - Topics: Science
-- Link: https://www.nature.com/articles/s41433-026-05070-3
+- Link: https://www.nature.com/articles/s41598-026-83192-0
 
-### An in vitro study of dentin conditioning effects on self-cured glass ionomer bond strength to primary dentin under thermocycling
+### Myeloma precursors are associated with suboptimal immune responses to vaccination: Results of the IMPACT study
 - Source: Nature
-- Published: 2026-11-29 00:00
+- Published: 2026-11-30 00:00
 - Topics: Science
-- Link: https://www.nature.com/articles/s41598-026-81208-3
-
-### Clinical, endoscopic findings and factors associated with recurrent acute otitis media in children: a prospective cross-sectional study
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/s41598-026-83169-z
-
-### Calculated remnant cholesterol is associated with metabolic syndrome in a cross sectional study of diagnostic performance and dose response
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: MedTech, Science
-- Link: https://www.nature.com/articles/s41598-026-83154-6
-
-### Composite metabolic comorbidity index (CMCI) for first-observed same-wave diabetes–dyslipidemia comorbidity in Chinese adults: a longitudinal CHARLS study
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/s41598-026-83074-5
-
-### Patterns of psychotropic drug use in a cohort of patients with suicidal behavior: a real-world study of 23,355 person-years
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/s41598-026-79396-z
-
-### Lab experiment shows how electrons gain energy during magnetic reconnection
-- Source: Phys.org
-- Published: 2026-11-28 20:00
-- Topics: Science
-- Link: https://phys.org/news/2026-11-lab-electrons-gain-energy-magnetic.html
-- Summary: Within a plasma, magnetic field lines can break apart and join up again in a new arrangement, releasing huge amounts of stored magnetic energy in the process. Named magnetic reconnection, this phenomenon is known to power dramatic solar flares and has also been recreated in lab experiments on Earth.
-
-### New agent framework facilitates biological database retrieval and integration
-- Source: Phys.org
-- Published: 2026-11-28 15:00
-- Topics: Science
-- Link: https://phys.org/news/2026-11-agent-framework-biological-database.html
-- Summary: Biological research questions often span multiple bioinformatics databases, which differ in data structures, access interfaces and coverage. To retrieve and integrate data across databases, researchers need to select suitable sources and call the corresponding query interfaces.
-
-### Seeds, preserved hair in tomb point to oldest signs of cannabis high 2,800 years ago, study suggests
-- Source: Phys.org
-- Published: 2026-11-28 14:00
-- Topics: Science
-- Link: https://phys.org/news/2026-11-seeds-hair-tomb-oldest-cannabis.html
-- Summary: People may have been getting high off cannabis earlier than previously thought—at least 2,800 years ago, a new study suggests.
-
-### Researchers explore the use of AI and smart sensors to improve food safety quickly, affordably
-- Source: Phys.org
-- Published: 2026-11-28 04:20
-- Topics: Science
-- Link: https://phys.org/news/2026-11-explore-ai-smart-sensors-food.html
-- Summary: The smartJAN project, developed by the eVIDA research group at the University of Deusto in collaboration with Kernet and Fundación Miranda, has completed the development of a functional prototype capable of detecting the presence of LTPs (lipid transfer proteins), a family of plant proteins that includes allergens capable of triggering severe allergic reactions. These allergens are particularly relevant in the Mediterranean region.
-
-### Event Horizon Telescope views the dynamics and geometry of a black hole jet in extreme detail
-- Source: Phys.org
-- Published: 2026-11-28 02:40
-- Topics: Science
-- Link: https://phys.org/news/2026-11-event-horizon-telescope-views-dynamics.html
-- Summary: The Event Horizon Telescope (EHT), a massive international collaboration of scientists and radio observatories, is like the gift that keeps on giving. In 2019, the EHT Collaboration gave us the first image of a black hole: the supermassive black hole (SMBH) at the heart of the M87 galaxy (M87*). In 2022, it provided the first image of Sagittarius A*, the SMBH at the center of the Milky Way. Between 2024 and 2026, the international array also produced detailed images of the relativistic jets eman
-
-### Should space data centers run on solar panels, nuclear reactors or both?
-- Source: Phys.org
-- Published: 2026-11-28 01:40
-- Topics: Science
-- Link: https://phys.org/news/2026-11-space-centers-solar-panels-nuclear.html
-- Summary: The last few days we've been covering a series of papers by Dr. Slava Turyshev of NASA's Jet Propulsion Laboratory about the constraints surrounding the use of orbital data centers in space. One that has come up repeatedly is weight, and the solar panels used to power these data centers contribute a significant portion of that weight. So why not go with an alternative power source? Nuclear energy in space applications is having a bit of a moment currently—maybe it could provide the power needed 
-
-### RNA discovery reveals how gut bacterium adapts to life in intestinal mucus
-- Source: Phys.org
-- Published: 2026-11-28 00:00
-- Topics: Science
-- Link: https://phys.org/news/2026-11-rna-discovery-reveals-gut-bacterium.html
-- Summary: The mucus layer in the human gut is a tough place for bacteria: nutrients are scarce, and conditions are harsh. How do bacteria adapt to such extreme environments? Researchers at the Helmholtz Institute for RNA-based Infection Research (HIRI) and the Chair of Microbiology of the Julius-Maximilians-Universität (JMU) in Würzburg, working with scientists at Vanderbilt Health in the United States, have identified a key regulator.
-
-### Targeted conversion of carbon dioxide into chemical feedstocks: CO₂ helps shape its own catalyst
-- Source: Phys.org
-- Published: 2026-11-27 23:40
-- Topics: Science
-- Link: https://phys.org/news/2026-11-conversion-carbon-dioxide-chemical-feedstocks.html
-- Summary: Electrochemists at the University of Duisburg-Essen have discovered through computer simulations that carbon dioxide (CO₂) helps shape the surface of its own catalyst when the catalyst is restructured using voltage pulses. The calculations suggest that this allows CO₂ to be converted preferentially into formic acid. The findings have been published in Advanced Functional Materials.
-
-### Lab experiments suggest bat RSV can enter human cells, but existing antibodies block it
-- Source: Phys.org
-- Published: 2026-11-27 23:20
-- Topics: Science
-- Link: https://phys.org/news/2026-11-lab-rsv-human-cells-antibodies.html
-- Summary: Respiratory syncytial virus (RSV) causes severe respiratory disease and is responsible for numerous deaths each year. A research team led by DZIF scientist Dr. Wendy K. Jo and DZIF scientist Dr. Jan Felix Drexler at Charité—University Medicine Berlin, as well as DZIF board member Dr. Thomas Pietschmann and Dr. Sibylle Haid from TWINCORE in Hanover, has now characterized a virus in West African fruit bats that is genetically distinct from known RSV variants but belongs to the same viral family as
-
-### Work-life balance predicts job satisfaction more strongly than pay or flexible working in study
-- Source: Phys.org
-- Published: 2026-11-27 23:00
-- Topics: Science
-- Link: https://phys.org/news/2026-11-life-job-satisfaction-strongly-pay.html
-- Summary: Work-life balance has a stronger association with job satisfaction than pay or flexible working arrangements, according to a study of employees in small and medium-sized enterprises (SMEs) published in the International Journal of Economics and Business Research.
-
-### New research establishes fundamental complexity limit for quantum circuit optimization
-- Source: Phys.org
-- Published: 2026-11-27 22:40
-- Topics: Science
-- Link: https://phys.org/news/2026-11-fundamental-complexity-limit-quantum-circuit.html
-- Summary: Quantum circuit optimization is an important research area, as the computational resources required to execute quantum algorithms remain a major challenge. In particular, two-qubit operations are generally associated with higher error rates than single-qubit gates on current quantum hardware, making reducing the number of two-qubit gates an important objective.
-
-### Fiber-optic sensing unearths surprising complexity in small California earthquake
-- Source: Phys.org
-- Published: 2026-11-27 22:40
-- Topics: Science
-- Link: https://phys.org/news/2026-11-fiber-optic-unearths-complexity-small.html
-- Summary: More than 20,000 earthquakes are located worldwide each year, but the vast majority of those are small—many too small to be felt by humans. Scientists have historically assumed most of these small earthquakes break as small, circular ruptures in which the rocks in a fault slip past each other in a single, smooth motion, and the crack spreads outward from one point like a ripple in a pond, unlike the behavior of most major earthquakes.
-
-### Engineers reveal the interlayer elastic limits of van der Waals crystals
-- Source: Phys.org
-- Published: 2026-11-27 22:20
-- Topics: Science
-- Link: https://phys.org/news/2026-11-reveal-interlayer-elastic-limits-van.html
-- Summary: A research team led by Professor Yang Lu from the Department of Mechanical Engineering in the Faculty of Engineering at The University of Hong Kong (HKU), in collaboration with Tsinghua University, has measured the interlayer elastic limits of graphite and hexagonal boron nitride, two representative van der Waals crystals, and revealed the physical mechanism that sets them. The work is published in the journal Nature Communications.
-
-### Using a drone and a poop-sniffing dog, scientists perform health checks on endangered orcas
-- Source: Phys.org
-- Published: 2026-11-27 22:20
-- Topics: Science, Defense
-- Link: https://phys.org/news/2026-11-drone-poop-sniffing-dog-scientists.html
-- Summary: Every fall for the last few years, Deborah Giles starts her workday with one question in mind: Where are the orcas?
-
-### Newly discovered barrier could explain why nucleic acid medicines remain trapped inside cells
-- Source: Phys.org
-- Published: 2026-11-27 22:00
-- Topics: Science
-- Link: https://phys.org/news/2026-11-newly-barrier-nucleic-acid-medicines.html
-- Summary: Researchers from the Department of Chemistry at The University of Hong Kong (HKU) and their collaborators have discovered a barrier that may prevent some promising nucleic acid medicines from reaching their targets inside subcellular compartments. Published in Nature Cell Biology, the findings could help guide the development of more effective drug delivery strategies.
+- Link: https://www.nature.com/articles/s41467-026-79954-z
 
 ## Other
 
-### A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries
-- Source: Phys.org
-- Published: 2026-11-29 10:50
-- Topics: Other
-- Link: https://phys.org/news/2026-11-magnitude-earthquake-california-usgs-injuries.html
-- Summary: An earthquake with a preliminary magnitude of 5 rattled a swath of Southern California on Saturday morning, but there were no immediate reports of injuries or significant damage.
-
-### Machine-learning classification of prevalent self-reported cardiovascular disease using clinical and composite anthropometric-metabolic indicators in NHANES
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Other
-- Link: https://www.nature.com/articles/s41598-026-82030-7
-
-### Patient-oriented information on robotic total knee arthroplasty: comparison of advanced ChatGPT and DeepSeek configurations
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Other
-- Link: https://www.nature.com/articles/s41598-026-82191-5
-
-### Diazepam discontinuation induces alterations in behaviour, peripheral serotonin, and the immune system in mice depending on course and withdrawal period
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Other
-- Link: https://www.nature.com/articles/s41598-026-82192-4
-
-### Determinants of survival among extremely low birth weight preterm neonates at Kawempe National Referral Hospital, Uganda
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Other
-- Link: https://www.nature.com/articles/s41598-026-82527-1
-
-### Assessment of accommodation amplitude with a new closed-field autorefractor compared to Duane’s curve
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Other
-- Link: https://www.nature.com/articles/s41433-026-05006-x
-
-### Antibiotic prophylaxis for open fractures reported orthopaedic practice and infectious diseases recommendations in Türkiye
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Other
-- Link: https://www.nature.com/articles/s41598-026-83005-4
-
-### Intestinal protozoan dominance over helminth infections among rural indigenous populations in Sarawak, Malaysian Borneo
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Other
-- Link: https://www.nature.com/articles/s41598-026-82990-w
-
-### The effect of dental and orofacial trauma on oral health-related quality of life in adults: a systematic review and meta-analysis
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Other
-- Link: https://www.nature.com/articles/s41598-026-82970-0
-
-### Physical activity and cardiometabolic, atherogenic lipid, and immune-inflammatory indices associated with 5-years type 2 diabetes incidence in the Azar Cohort
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Other
-- Link: https://www.nature.com/articles/s41598-026-81831-0
-
-### Updated Nutri-Score nutrient profile and chronic disease risk in the prospective NutriNet-Santé cohort
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Other
-- Link: https://www.nature.com/articles/s41598-026-82715-z
-
-### Longitudinal patterns of motor and functional development in children with moderate and severe developmental coordination disorder
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Other
-- Link: https://www.nature.com/articles/s41598-026-83008-1
-
-### A preoperative scoring system for risk stratification of muscular injury during ESD for colorectal LSTs
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Other
-- Link: https://www.nature.com/articles/s41598-026-82703-3
-
-### Maternal sildenafil administration prevents long-term vascular dysfunction in the offspring of a mouse model of prenatal dietary restriction
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Other
-- Link: https://www.nature.com/articles/s41598-026-83140-y
-
-### Effects of high-dose folic acid supplementation on leukocyte DNA methylation in women with a prior spina bifida–affected pregnancy
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Other
-- Link: https://www.nature.com/articles/s41598-026-80676-x
-
-### Six-month sperm DNA fragmentation normalization predicts clinical pregnancy during months 6–12 after microsurgical varicocelectomy in infertile men
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Other
-- Link: https://www.nature.com/articles/s41598-026-78132-x
-
-### Effect of intranasal dexmedetomidine spray on the median effective dose (ED50) of propofol for gastroscopy in adults: a randomized controlled trial
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Other
-- Link: https://www.nature.com/articles/s41598-026-80716-6
-
-### Synthetic CT augmentation improves the performance of MRI-trained muscle segmentation networks on external CT
-- Source: Nature
-- Published: 2026-11-29 00:00
-- Topics: Other
-- Link: https://www.nature.com/articles/s41598-026-78566-3
-
-### Symmetry shortcut narrows the search for hidden magnetic patterns
-- Source: Phys.org
-- Published: 2026-11-28 18:20
-- Topics: Other
-- Link: https://phys.org/news/2026-11-symmetry-shortcut-narrows-hidden-magnetic.html
-- Summary: In some magnetic materials, the spins of individual atoms line up in highly ordered patterns but point in directions that almost completely cancel out, leaving the material unmagnetized. The exact arrangement of these spins can strongly affect how electrons move through a material, shaping both its electrical and magnetic properties. But because a single crystal can support such a huge number of plausible spin patterns, it would be impossible to test them one at a time.
-
-### Plant-inspired adhesive joins tiny blood vessels without stitches
-- Source: Phys.org
-- Published: 2026-11-28 17:00
-- Topics: Other
-- Link: https://phys.org/news/2026-11-adhesive-tiny-blood-vessels.html
-- Summary: Sewing together a blood vessel just a millimeter wide is delicate work. The connection must withstand each pulse while limiting damage to the vessel's inner lining. A new adhesive inspired by plant roots offers another approach. In rats, it cut the average joining time from about 39 minutes to less than nine while preserving a smoother passage for blood.
-
-### This new sports app is designed specifically for women’s sports
+### UK says cyberattack on welfare department was ‘AI-enabled’
 - Source: TechCrunch
-- Published: 2026-11-28 16:43
+- Published: 2026-11-30 17:28
 - Topics: Other
-- Link: https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/
-- Summary: A new sports app is looking to change the way fans engage with women’s sports — without real-money gambling.
+- Link: https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/
+- Summary: British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a "serious incident."
 
-### Snapping shrimp without their 'helmets' show signs of disorientation after a blast from a nearby neighbor
+### AI-written anger seems genuine; gratitude less so
 - Source: Phys.org
-- Published: 2026-11-28 16:00
+- Published: 2026-11-30 17:20
 - Topics: Other
-- Link: https://phys.org/news/2026-11-snapping-shrimp-helmets-disorientation-blast.html
-- Summary: Snapping shrimp wield weapons powerful enough to endanger their own nervous systems. By quickly closing an oversized claw, they create a bubble whose collapse releases a shock wave. During fights, rivals can fire these blasts within a centimeter (0.4 inches) of each other's eyes and brains.
+- Link: https://phys.org/news/2026-11-ai-written-anger-genuine-gratitude.html
+- Summary: If someone sent you a heartfelt thank-you note, would it feel less sincere if you learned AI wrote it? The answer may be yes.
 
-### Why squeezing a rock can pull it apart
-- Source: Phys.org
-- Published: 2026-11-28 12:40
+### Google backtracks on controversial AI training policy
+- Source: TechCrunch
+- Published: 2026-11-30 16:44
 - Topics: Other
-- Link: https://phys.org/news/2026-11-why-squeezing-a-rock-can.html
-- Summary: When a brittle material, such as a ceramic, rock or concrete sample, is squeezed between two plates, it can split lengthwise, even if the plates are pushing its ends together. So far, the physical explanation for this phenomenon has remained largely unclear.
+- Link: https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/
+- Summary: The reversal follows criticism from consumer advocates and a law firm's investigation into Google's AI training practices.
 
-### New technologies help Natural History Museum uncover 92 species in its transformed gardens
-- Source: Phys.org
-- Published: 2026-11-28 00:20
+### Nvidia tightens chip controls with new hires and tracking requirements
+- Source: TechCrunch
+- Published: 2026-11-30 16:15
 - Topics: Other
-- Link: https://phys.org/news/2026-11-technologies-natural-history-museum-uncover.html
-- Summary: The Natural History Museum's transformed gardens in South Kensington are revealing new insights into London's urban wildlife. Among the 92 species recorded at the site for the first time between its reopening in July 2024 and the end of 2025 are the striking emperor moth and small red-eyed damselfly.
+- Link: https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/
+- Summary: "We look forward to working with Congress and the Administration to combat smuggling and diversion," the company said.
 
-### AI simulates electron hops over far longer times than conventional quantum calculations
-- Source: Phys.org
-- Published: 2026-11-27 23:40
+### I love my Kindle. I hate Amazon. Can I switch to Kobo?
+- Source: TechCrunch
+- Published: 2026-11-30 16:05
 - Topics: Other
-- Link: https://phys.org/news/2026-11-ai-simulates-electron-longer-conventional.html
-- Summary: To predict how a material will behave, we need to know which atoms are located where. This allows us, for example, to explain whether a material is suitable as a catalyst for certain chemical reactions. But often, that is not enough: even if all the atoms stay exactly where they are, the distribution of electric charge within the material can change dramatically. Electrons can jump from one atom to another, changing the forces between atoms as well as the material's chemical reactivity.
+- Link: https://techcrunch.com/2026/11/30/i-love-my-kindle-i-hate-amazon-can-i-switch-to-kobo/
+- Summary: After a few months with the Kobo Libra Colour, I can finally depart the Amazon ecosystem -- with a few exceptions.
 
-### Rocks under the lens: A simple microscope opens new possibilities for quantitative rock analysis
-- Source: Phys.org
-- Published: 2026-11-27 23:20
+### Pakistan to send troops to Saudi Arabia as Riyadh fends of Houthi attacks
+- Source: Breaking Defense
+- Published: 2026-11-30 16:04
 - Topics: Other
-- Link: https://phys.org/news/2026-11-lens-simple-microscope-possibilities-quantitative.html
-- Summary: Rocks hold a wealth of information about Earth's history. The size, shape and orientation of the mineral grains that make them up can reveal how rocks formed, deformed and changed deep beneath the surface. However, collecting this information has traditionally required specialized equipment and time-consuming analysis.
+- Link: https://breakingdefense.com/2026/11/pakistan-to-send-troops-to-saudi-arabia-as-riyadh-fends-of-houthi-attacks/
+- Summary: Islamabad did not say precisely what the troops would do, but said the move &#8220;reflects Pakistan&#8217;s unwavering commitment to the security, sovereignty and territorial integrity of the Kingdom of Saudi Arabia.&#8221;
 
-### 'That's when the chaos began': The fall of the Berlin Wall in the words of East and West Germans
+### Rare changes in our DNA can make a big difference in height
 - Source: Phys.org
-- Published: 2026-11-27 22:10
+- Published: 2026-11-30 16:00
 - Topics: Other
-- Link: https://phys.org/news/2026-11-chaos-began-fall-berlin-wall.html
-- Summary: Germany's far right is on the rise, with current polls suggesting the Alternative für Deutschland (AfD) has the backing of 28% of voters nationally. This makes it the most popular party in the country, ahead of German Chancellor Friedrich Merz's Christian Democrats at 20%.
+- Link: https://phys.org/news/2026-11-rare-dna-big-difference-height.html
+- Summary: When it comes to someone's height, genetics, nutrition and other environmental factors all play a part. Common genetic variants (small changes in the DNA sequence) typically have little effect on height on their own, but together their influence can be substantial.
 
-### Why a warmer atmosphere doesn't guarantee more water in rivers
-- Source: Phys.org
-- Published: 2026-11-27 21:40
+### Most adults would rather quit social media than comply with digital ID age checks
+- Source: TechCrunch
+- Published: 2026-11-30 15:57
 - Topics: Other
-- Link: https://phys.org/news/2026-11-warmer-atmosphere-doesnt-rivers.html
-- Summary: Austria experienced an exceptional drought in 2026. From the start of the year until the end of October, rainfall was around a third lower than the long-term average. The consequences are low river flows and groundwater levels. But how is water availability linked to global warming? Shouldn't a warmer atmosphere, which can hold more water vapor, also lead to more rainfall?
+- Link: https://techcrunch.com/2026/11/30/most-adults-would-quit-social-media-than-comply-with-digital-id-age-checks/
+- Summary: A new survey found adults would rather give up their social media accounts than have to provide their driver's license or passport under new age checking rules.
 
-### Can storybook characters teach children about perseverance?
-- Source: Phys.org
-- Published: 2026-11-27 21:40
+### Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia
+- Source: TechCrunch
+- Published: 2026-11-30 15:45
 - Topics: Other
-- Link: https://phys.org/news/2026-11-storybook-characters-children-perseverance.html
-- Summary: Many storybooks incorporate messages about not giving up when faced with a challenge—something that perhaps isn't surprising given that perseverance is an important factor for learning and long-term success.
+- Link: https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/
+- Summary: Gigabyte says an Nvidia AI servers reportedly found in China were originally shipped to a Malaysian customer.
+
+### Apple Music’s Replay 2026 launches alongside new ‘Replay All Time’ dashboard
+- Source: TechCrunch
+- Published: 2026-11-30 15:30
+- Topics: Other
+- Link: https://techcrunch.com/2026/11/30/apple-musics-replay-2026-launches-alongside-new-replay-all-time-dashboard/
+- Summary: Apple Music Replay notably arrives ahead of rival services like Spotify, which popularized the year-end listening recap with its Spotify Wrapped feature.
+
+### Apple strikes deals with news publishers to make Siri AI more useful
+- Source: TechCrunch
+- Published: 2026-11-30 15:05
+- Topics: Other
+- Link: https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/
+- Summary: As other AI companies face lawsuits over their use of news content, Apple is forging partnerships with major media brands and local outlets.
+
+### How does the nose recognize walnuts? Turns out there's a specific olfactory receptor code for that
+- Source: Phys.org
+- Published: 2026-11-30 15:00
+- Topics: Other
+- Link: https://phys.org/news/2026-11-nose-walnuts-specific-olfactory-receptor.html
+- Summary: With global consumption projected to exceed 2.6 million metric tons (2.9 million short tons) in 2024, walnuts are among the most popular nuts—and not just during the Christmas season. Whether as a snack or as an ingredient in baked goods and confectionery, they are prized above all for their characteristic aroma. Yet the odorants responsible for the typical walnut aroma remained unknown for a long time.
+
+### What gift does your dog really want for Christmas?
+- Source: Phys.org
+- Published: 2026-11-30 15:00
+- Topics: Other
+- Link: https://phys.org/news/2026-11-gift-dog-christmas.html
+- Summary: A stocking and a wrapped gift? A holiday sweater with antlers on it? A photo of your dog huddled on Santa's lap? A hug from Uncle Bob?
+
+### A little more conversation: Researcher makes the case for more dialogue in science communication
+- Source: Phys.org
+- Published: 2026-11-30 14:40
+- Topics: Other
+- Link: https://phys.org/news/2026-11-conversation-case-dialogue-science-communication.html
+- Summary: Alexander Hall has some preventive medicine for the next infodemic.
+
+### A magnitude 7.4 earthquake shakes islands in southwestern Alaska but doesn't cause a tsunami
+- Source: Phys.org
+- Published: 2026-11-30 14:20
+- Topics: Other
+- Link: https://phys.org/news/2026-11-magnitude-earthquake-islands-southwestern-alaska.html
+- Summary: A magnitude 7.4 earthquake rattled Alaska's Rat Islands Sunday evening but did not set off a tsunami.
+
+### Google to roll out SMS verification to resolve automated account locks
+- Source: TechCrunch
+- Published: 2026-11-30 14:07
+- Topics: Other
+- Link: https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/
+- Summary: Google said it is expanding SMS-based verification to resolve automated account suspensions.
+
+### The next wave of epigenetic drug development in oncology
+- Source: Labiotech
+- Published: 2026-11-30 14:04
+- Topics: Other
+- Link: https://www.labiotech.eu/in-depth/epigenetic-modulation/
+- Summary: From menin to PRMT5 and EZH2 inhibitors, explore how drugmakers are targeting epigenetic modulation to treat blood cancers and solid tumors. The post The next wave of epigenetic drug development in oncology appeared first on Labiotech.eu . © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts and links may be used, provided that full and clear credit is giv
+
+### How to resurrect a prairie: Mixing local and nonlocal seeds extends prairie bloom
+- Source: Phys.org
+- Published: 2026-11-30 14:00
+- Topics: Other
+- Link: https://phys.org/news/2026-11-resurrect-prairie-local-nonlocal-seeds.html
+- Summary: When a wildfire burns through a forest, or a mine ravages a landscape, or once-verdant rangelands have simply lost their life, restoring damaged land often begins with seeds. But just any seed won't do. Which seeds should we pick to not only restore the plants that were lost but also build a more resilient landscape for the future?
+
+### Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google
+- Source: TechCrunch
+- Published: 2026-11-30 13:47
+- Topics: Other
+- Link: https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/
+- Summary: Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspace, AWS Quick, that brings a new set of AI-powered productivity apps. The company is rolling out Quick Docs, Quick Sheets, and Quick Slides, designed as AI-native alternatives to traditional word [&#8230;]
+
+### Fossil skull from India identified as new species of ancient side-necked turtle
+- Source: Phys.org
+- Published: 2026-11-30 13:40
+- Topics: Other
+- Link: https://phys.org/news/2026-11-fossil-skull-india-species-ancient.html
+- Summary: Around 66 million years ago, a dozen or so turtles likely tried to escape a drought by hiding away in an ever-dwindling waterhole. However, as the water dried up, the turtles died. Then a sudden, catastrophic rainfall buried the turtles' remains a short distance away.
+
+### The Download: AI’s prediction revolution and Starlink’s Iran controversy
+- Source: MIT Technology Review
+- Published: 2026-11-30 13:10
+- Topics: Other
+- Link: https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/
+- Summary: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. AI learns from us. How can we learn from AI? In this excerpt from their new book, The Prediction Revolution: AI and the Future of Science, out December 3, AI reporter&#8230;
+
+### What happens when one rogue kid tells other children the truth about Santa?
+- Source: Phys.org
+- Published: 2026-11-30 13:02
+- Topics: Other
+- Link: https://phys.org/news/2026-11-rogue-kid-children-truth-santa.html
+- Summary: It's a familiar Christmas drama. Your 5-year-old comes home from school announcing another child has told them Santa isn't real. Or perhaps your 7-year-old has figured it out and is now enthusiastically sharing the news with younger siblings and cousins.
+
+### Nearby black holes could disrupt a pulsar's cosmic clock
+- Source: Phys.org
+- Published: 2026-11-30 13:00
+- Topics: Other
+- Link: https://phys.org/news/2026-11-nearby-black-holes-disrupt-pulsar.html
+- Summary: Pulsars are rapidly rotating neutron stars, dense remnants of massive stars. The beams of radiation they emit sweep across space, and astronomers have been tracking the pulses detected when the beams sweep past Earth.
+
+### A 2032 road map calls for the first global treaty dedicated to protecting soil
+- Source: Phys.org
+- Published: 2026-11-30 12:40
+- Topics: Other
+- Link: https://phys.org/news/2026-11-road-global-treaty-dedicated-soil.html
+- Summary: As a young, fresh-faced undergraduate student, I signed up for a class in pedology. While I half-feared it would be all about feet, pedology is actually the science of soil.
+
+### Overcrowding, overserving, understaffing: Live music patrons on venues and sexual safety
+- Source: Phys.org
+- Published: 2026-11-30 12:20
+- Topics: Other
+- Link: https://phys.org/news/2026-11-overcrowding-overserving-understaffing-music-patrons.html
+- Summary: As the holiday season approaches, Australians are gearing up for gigs, festivals and nights out. Live music venues bring people together, yet sexual violence, including physical and verbal harassment, remains a problem for patrons and staff.
+
+### AI learns from us. How can we learn from AI?
+- Source: MIT Technology Review
+- Published: 2026-11-30 10:00
+- Topics: Other
+- Link: https://www.technologyreview.com/2026/11/30/1149877/ai-learns-from-us-how-can-we-learn-from-ai/
+- Summary: “Is data failing us?” That was the question AI reporter Grace Huckins set out to answer in their award-winning book proposal, which explored how AI was fundamentally changing science. The resulting book, The Prediction Revolution: AI and the Future of Science is coming out on December 3 in the US. In this excerpt, Huckins explores&#8230;
+
+### New regional alliances are forming, and how the GCC can expand its local industry
+- Source: Breaking Defense
+- Published: 2026-11-30 01:00
+- Topics: Other
+- Link: https://breakingdefense.com/2026/11/new-regional-alliances-are-forming-and-how-the-gcc-can-expand-its-local-industry/
+- Summary: Middle East Bureau Chief Agnes Helou breaks down new relationships that are forming in the region.
+
+### Patient-reported motives for intentional medication non-adherence in chronic care: revisiting the Intentional Non-Adherence Scale (INAS) in a multimorbid adult population
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: Other
+- Link: https://www.nature.com/articles/s41598-026-77979-4
+
+### Malnutrition subclassification for prediction of cardiometabolic disease and mortality risk
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: Other
+- Link: https://www.nature.com/articles/s41598-026-80636-5
+
+### Evaluation of a national training program aimed at enhancing interdisciplinary geriatric competencies among health and social care professionals
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: Other
+- Link: https://www.nature.com/articles/s41598-026-82763-5
+
+### Longitudinal changes in the oral microbiota composition and diversity from childhood to adolescence: the QUALITY cohort
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: Other
+- Link: https://www.nature.com/articles/s41598-026-78267-x
+
+### Muscle-specific intramuscular fatty acid responses to early post-weaning glutamine supplementation in gilts and barrows
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: Other
+- Link: https://www.nature.com/articles/s41598-026-82954-0
+
+### A Delphi-derived nursing quality indicator system for tracheal extubation in Chinese post-anaesthesia care units
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: Other
+- Link: https://www.nature.com/articles/s41598-026-82556-w
+
+### Dietary nitrate and ischemic preconditioning independently improve early cycling power in a randomized factorial crossover trial
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: Other
+- Link: https://www.nature.com/articles/s41598-026-80952-w
+
+### Quilting suture and fibrin sealant for prevention of seroma formation after latissimus dorsi harvest: a systematic review and meta-analysis
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: Other
+- Link: https://www.nature.com/articles/s41598-026-81914-y
+
+### A grooved single-microneedle electrode for low-impedance and motion-resilient surface electromyography
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: Other
+- Link: https://www.nature.com/articles/s41528-026-00671-0
+
+### Effects of standardized propolis ethanolic extract on eosinophil activation and type 2 immune markers in participants with atopic dermatitis and hypersensitivity symptoms: a randomized, double-blind, placebo-controlled trial
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: Other
+- Link: https://www.nature.com/articles/s41598-026-78942-z
+
+### Three-dimensional finite element analysis of polyetheretherketone and titanium alloy frameworks for mandibular All-on​-4 prostheses
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: Other
+- Link: https://www.nature.com/articles/s41598-026-82743-9
+
+### No clear additional clinical benefit of talazoparib plus enzalutamide for mHNPC
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: Other
+- Link: https://www.nature.com/articles/s41585-026-01230-y
+
+### Association of regional endometrial and junctional zone shear wave elastography parameters with clinical pregnancy after frozen-thawed embryo transfer
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: Other
+- Link: https://www.nature.com/articles/s41598-026-82848-1
+
+### The association between extreme heat and PM2.5 with birthweight in Maryland, USA: 2011–2021
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: Other
+- Link: https://www.nature.com/articles/s41598-026-82425-6
+
+### Synergistic effects of the combination regimens based on polymyxin B, tigecycline, fosfomycin, aztreonam, and ceftazidime-avibactam to ceftazidime-avibactam-resistant CRKP
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: Other
+- Link: https://www.nature.com/articles/s41598-026-80982-4
+
+### A retrospective analysis of the prescribing criteria for non-steroidal antiinflammatory and opioids drugs in a Spanish veterinary teaching hospital (2018–2022)
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: Other
+- Link: https://www.nature.com/articles/s41598-026-83200-3
+
+### Time since injury as a predictor of exoskeleton-assisted gait training outcomes in incomplete spinal cord injury: a randomized controlled trial
+- Source: Nature
+- Published: 2026-11-30 00:00
+- Topics: Other
+- Link: https://www.nature.com/articles/s41598-026-79998-7
+
+### Whatever you do with AI, don’t use it to secretly record your dates
+- Source: TechCrunch
+- Published: 2026-11-29 21:29
+- Topics: Other
+- Link: https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/
+- Summary: A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.
+
+### Is the newsletter business slowing down?
+- Source: TechCrunch
+- Published: 2026-11-29 20:20
+- Topics: Other
+- Link: https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/
+- Summary: Platforms like Substack and Beehiiv are navigating crowded inboxes, a maturing business, and AI.
+
+### Trump-backed crypto token takes another dive
+- Source: TechCrunch
+- Published: 2026-11-29 18:38
+- Topics: Other
+- Link: https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/
+- Summary: The WLFI token has fallen more than 90% from its all-time high.
