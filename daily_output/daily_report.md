@@ -1,8 +1,15 @@
 # Daily Intelligence Report
 
-Generated: 2026-12-24 12:53 UTC
+Generated: 2026-12-25 12:44 UTC
 
 ## AI
+
+### In defense of OpenAI’s anti-capitalist poet AI agents
+- Source: TechCrunch
+- Published: 2026-12-24 22:32
+- Topics: AI, Defense
+- Link: https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
+- Summary: These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.
 
 ### AI is giving people an extreme case of future shock
 - Source: MIT Technology Review
@@ -18,35 +25,56 @@ Generated: 2026-12-24 12:53 UTC
 - Link: https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
 - Summary: Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.
 
-### ‘Everybody could become a PI’: Google research chief on how AI is changing science
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science, AI
-- Link: https://www.nature.com/articles/d41586-026-04157-x
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04157-x Yossi Matias says that academic systems will need to adapt to the ways in which artificial intelligence is accelerating discovery.
-
-### Large language model use distorts the scientific record with hallucinated citations
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science, AI
-- Link: https://www.nature.com/articles/s41586-026-11457-9
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11457-9 An analysis of 5.5 million scientific papers reveals a sharp rise in AI-hallucinated citations, which disproportionately come from smaller teams and less-experienced authors, favour prominent and male scholars and often persist despite publishing safeguards.
-
-### Seraphim Adds Nvidia to Seraphim New Space Index
-- Source: Satellite Today
-- Published: 2026-12-22 20:09
-- Topics: Space, AI
-- Link: https://www.satellitetoday.com/finance/2026/12/22/seraphim-adds-nvidia-to-seraphim-new-space-index/
-- Summary: Seraphim Space added Nvidia to its New Space Index during its annual reconstitution of the index, calling it an indication of the “the convergence of artificial intelligence and orbital infrastructure.” [&#8230;] The post Seraphim Adds Nvidia to Seraphim New Space Index appeared first on Via Satellite .
-
-### AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review
-- Source: Breaking Defense
-- Published: 2026-12-22 20:00
-- Topics: Defense, AI
-- Link: https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review/
-- Summary: Artificial intelligence systems have evolved in just a few years from niche experiments to omnipresence — and 2026 saw the US military use it in real-world combat operations.
-
 ## Defense
+
+### The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms
+- Source: War on the Rocks
+- Published: 2026-12-25 08:30
+- Topics: Defense, Science
+- Link: https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/
+- Summary: Editor&#8217;s Note: This article was originally published in 2019.The story of the Christmas Truce of 1914 is often considered &#8220;played out,&#8221; especially in historical circles, but it is a compelling tale; its best and most impactful role is on the young minds of the military who have not yet heard it. It is hard for most to come to terms with the horrors of the Western Front, and equally challenging to understand the willingness of soldiers to set aside their differences in the midst
+
+### In defense of OpenAI’s anti-capitalist poet AI agents
+- Source: TechCrunch
+- Published: 2026-12-24 22:32
+- Topics: AI, Defense
+- Link: https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/
+- Summary: These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.
+
+### Hegseth authorizes more military flights for ICE deportations
+- Source: Defense News
+- Published: 2026-12-24 18:20
+- Topics: Defense
+- Link: https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/
+- Summary: The Pentagon has signed off on a request from ICE for hundreds of hours of military flights to transport "illegal aliens" between the U.S. and ICE's deportation hub in Honduras.
+
+### Breaking Defense Europe’s 5 most-clicked stories: 2026 in review
+- Source: Breaking Defense
+- Published: 2026-12-24 17:00
+- Topics: Defense
+- Link: https://breakingdefense.com/2026/12/breaking-defense-europes-5-most-clicked-stories-2026-in-review/
+- Summary: A look at the stories that caught the eyes of our European audience.
+
+### DoD cyber strategy seeks ‘new normal’ for integration of digital capabilities in campaign plans
+- Source: Breaking Defense
+- Published: 2026-12-24 15:00
+- Topics: Defense
+- Link: https://breakingdefense.com/2026/12/dod-cyber-strategy-seeks-new-normal-for-integration-of-digital-capabilities-in-campaign-plans/
+- Summary: The new strategy, the first since 2023, seeks to end a &#8220;defensive-centric&#8221; posture in cyberspace, Assistant Secretary of Defense for Cyber Policy Katie Sutton told reporters.
+
+### Breaking Defense’s 5 most-clicked stories: 2026 in review
+- Source: Breaking Defense
+- Published: 2026-12-24 14:00
+- Topics: Defense
+- Link: https://breakingdefense.com/2026/12/breaking-defenses-5-most-clicked-stories-2026-in-review/
+- Summary: We don&#8217;t live and die by metrics, but it&#8217;s still fun to watch the numbers go up.
+
+### Top 5 of 2026: National Security
+- Source: Payload Space
+- Published: 2026-12-24 13:30
+- Topics: Space, Defense
+- Link: https://payloadspace.com/top-5-of-2026-national-security/
+- Summary: From Golden Dome to dogfighting in space to international actors ensuring they’re protected in orbit, here are some of our top national security stories of the year. The post Top 5 of 2026: National Security appeared first on Payload .
 
 ### Italy flexes regulatory muscles in bid to keep tabs on local defense firms eyed for M&A
 - Source: Defense News
@@ -61,13 +89,6 @@ Generated: 2026-12-24 12:53 UTC
 - Topics: Defense
 - Link: https://warontherocks.com/cogs-of-war/all-i-want-for-christmas-is-fungible-counter-drone-systems/
 - Summary: As currently configured, the U.S. military would waste a $12 million dollar interceptor once the North American Aerospace Defense Command&#8217;s Santa Tracker configured Saint Nick was inbound with twelve reindeer showering one-way attack drones across the night sky.The reality of modern war is that precision mass is here and proliferated. Adversaries from Iran and its proxies to Russia, China, and North Korea can attack U.S. forces using swarms of unmanned systems, often intermixed with salvos
-
-### Arizona to host a rapid-response sterile fly facility to fight flesh-eating screwworm
-- Source: Phys.org
-- Published: 2026-12-24 07:24
-- Topics: Defense
-- Link: https://phys.org/news/2026-12-arizona-host-rapid-response-sterile.html
-- Summary: The U.S. Department of Agriculture said Wednesday that the next line of defense in the battle against the New World screwworm outbreak will be in Arizona, with a new sterile fly dispersal center filling a geographic gap as the agency works to eradicate the flesh-eating parasite.
 
 ### Ukraine takes out first Russian target with homegrown ballistic missile
 - Source: Defense News
@@ -98,10 +119,10 @@ Generated: 2026-12-24 12:53 UTC
 - Summary: Ukrainian officials have said the disruption limited the military's ability to intercept Russian attack drones.
 
 ### The US military just released a new counter-drone handbook. Here are the highlights.
-- Source: Defense News
+- Source: C4ISRNET
 - Published: 2026-12-23 17:43
 - Topics: Defense
-- Link: https://www.defensenews.com/industry/techwatch/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/
+- Link: https://www.c4isrnet.com/battlefield-tech/2026/12/23/the-us-military-just-released-a-new-counter-drone-handbook-here-are-the-highlights/
 - Summary: The fundamentals handbook draws lessons from Ukraine and other current conflicts about drone warfare.
 
 ### A NATO ‘victory’ blueprint and the death of FCAS: 2026 in review
@@ -125,128 +146,14 @@ Generated: 2026-12-24 12:53 UTC
 - Link: https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/
 - Summary: Fighter jets and surveillance drones will soon stand alert in the shadow of Mount Suribachi.
 
-### Modular Aircrew for Modular Aircraft: Getting Ahead of Air Force Machine Teaming
-- Source: War on the Rocks
-- Published: 2026-12-23 09:00
-- Topics: Defense
-- Link: https://warontherocks.com/cogs-of-war/modular-aircrew-for-modular-aircraft-getting-ahead-of-air-force-machine-teaming/
-- Summary: A decade into the deployment of the Air Force MQ-1 Predator, one of its remotely piloted aircraft squadrons was practically in revolt. Squadron aircrew had been working six days a week, up to 12 hours a day, for months. The pilots were mostly involuntary transfers from manned aircraft and were supposed to have returned to their jets months or even years ago. They had had enough. Morale was so &#8220;awful&#8221; that when a flight commander stood to speak, he was openly booed by his own members.
-
-### 2026 in 15 Conversations: Our Staff’s Favorite Members-Only Episodes and Newsletters
-- Source: War on the Rocks
-- Published: 2026-12-23 08:30
-- Topics: Defense
-- Link: https://warontherocks.com/2026-in-15-conversations-our-staffs-favorite-members-only-episodes-and-newsletters/
-- Summary: What a year. In 2026, War on the Rocks members got exclusive, in-depth analysis as the biggest national security stories unfolded: the capture of Venezuelan President Nicol&#225;s Maduro, the wars in Iran and Ukraine, the evolving role of AI in war, nuclear risks, the shifting center of transnational terrorism, the Jensen Huang scandal, and so much more. Along the way, we continued to highlight the voices and experiences of current and former servicemembers.Across 10 podcast shows, four newslett
-
-### The First U.S. Army Christmas: Washington and the Hessians
-- Source: War on the Rocks
-- Published: 2026-12-23 08:00
-- Topics: Defense, Science
-- Link: https://warontherocks.com/the-first-u-s-army-christmas-washington-and-the-hessians-4/
-- Summary: Editor&#8217;s Note: This article was originally published in 2023.It is a story so well known it has become a meme. &#8220;Americans: Willing to cross a frozen river to kill you in your sleep on Christmas.&#8221; George Washington&#8217;s Continental Army, having suffered a series of major setbacks in the fighting around New York City in the summer and fall of 1776, launched a surprising counterattack on Dec. 26, 1776. Crossing the icy Delaware River on Christmas night, Washington&#8217;s army 
-
-### AI is everywhere, from Iran airstrikes to muddy fields: 2026 in review
-- Source: Breaking Defense
-- Published: 2026-12-22 20:00
-- Topics: Defense, AI
-- Link: https://breakingdefense.com/2026/12/ai-is-everywhere-from-iran-airstrikes-to-muddy-fields-2026-in-review/
-- Summary: Artificial intelligence systems have evolved in just a few years from niche experiments to omnipresence — and 2026 saw the US military use it in real-world combat operations.
-
-### The changing landscape of military space
-- Source: Breaking Defense
-- Published: 2026-12-22 19:24
-- Topics: Defense
-- Link: https://breakingdefense.com/2026/12/the-changing-landscape-of-military-space/
-- Summary: As space becomes increasingly contested, this eBook examines the capabilities, strategies and priorities shaping the future of military operations in orbit.
-
-### State clears potential arms sales for Saudi Arabia, Canada, UK
-- Source: Breaking Defense
-- Published: 2026-12-22 19:13
-- Topics: Space, Defense
-- Link: https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/
-- Summary: Riyadh was approved to buy a $12 billion missile warning satellite constellation, while Ottawa was cleared to buy helicopters, and missile launchers were greenlit for London’s naval vessels.
-
-### Key Challenges for U.S. Defense and Security Policy in 2027
-- Source: War on the Rocks
-- Published: 2026-12-22 19:08
-- Topics: Defense, Funding
-- Link: https://warontherocks.com/key-challenges-for-u-s-defense-and-security-policy-in-2027/
-- Summary: As 2027 approaches, we asked four experts to identify a major risk to U.S. national security or foreign policy in the year ahead. Strikingly, none chose an external threat. All four pointed instead to problems at home &#8212; in U.S. strategy, investment, or politics &#8212; that shape how the United States approaches the world.&#160;&#160;Read more below.&#160;Michael Horowitz&#160; Director of Perry World House and Richard Perry Professor&#8239;at the University of Pennsylvania Senior Fellow f
-
-### Greenland wants prosperity payoff from US and Danish military buildup
-- Source: Defense News
-- Published: 2026-12-22 18:00
-- Topics: Defense
-- Link: https://www.defensenews.com/global/europe/2026/12/22/greenland-wants-prosperity-payoff-from-us-and-danish-military-buildup/
-- Summary: Greenland wants to turn a growing Danish and U.S. military presence into a new pillar for its economy as local firms find ways to scale up to cope with rising demand.
-
-### China’s shadow looms over the Indo-Pacific as regional defense spending surges: 2026 in review
-- Source: Breaking Defense
-- Published: 2026-12-22 17:00
-- Topics: Defense
-- Link: https://breakingdefense.com/2026/12/chinas-shadow-looms-over-the-indo-pacific-as-regional-defense-spending-surges-2026-in-review/
-- Summary: The region had an otherwise relatively quiet year against the backdrop of conflict in the Middle East.
-
-### Switzerland buys Skyranger air-defense cannons, more IRIS-T SLM units
-- Source: Defense News
-- Published: 2026-12-22 15:48
-- Topics: Defense
-- Link: https://www.defensenews.com/global/europe/2026/12/22/switzerland-buys-skyranger-air-defense-cannons-more-iris-t-slm-units/
-- Summary: Switzerland agreed to buy eight fire units of Rheinmetall’s Skyranger short-range air-defense system, with each unit consisting of four truck-mounted 35 mm cannons and a command post.
-
-### US Navy’s Virginia-class submarines are 3 years behind schedule
-- Source: Defense News
-- Published: 2026-12-22 15:31
-- Topics: Defense
-- Link: https://www.defensenews.com/industry/techwatch/2026/12/22/us-navys-virginia-class-submarines-are-3-years-behind-schedule/
-- Summary: The delays, according to a new GAO report, extend as long as 47 months for the new Block V Virginia-class boats.
-
-### A sweeping veterans bill heads to Trump’s desk | Defense News Weekly Full Episode 12.22.26
-- Source: C4ISRNET
-- Published: 2026-12-22 14:42
-- Topics: Defense
-- Link: https://www.c4isrnet.com/videos/2026/12/22/a-sweeping-veterans-bill-heads-to-trumps-desk-defense-news-weekly-full-episode-12-22-26/
-- Summary: Congress passes a long-debated veterans package while the Pentagon expands drone development yet again. Plus: A conversation with Senator Thom Tillis.
-
-### Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race
-- Source: C4ISRNET
-- Published: 2026-12-22 13:42
-- Topics: Defense, Space
-- Link: https://www.c4isrnet.com/battlefield-tech/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/
-- Summary: When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the Pentagon: Beijing had beaten the U.S. to it.
-
-## MedTech
-
-### Beyond obesity and diabetes: Oviva agrees to buy HelloBetter to offer mental healthcare
-- Source: EU-Startups
-- Published: 2026-12-23 04:14
-- Topics: Startups, MedTech
-- Link: https://www.eu-startups.com/2026/12/beyond-obesity-and-diabetes-oviva-agrees-to-buy-hellobetter-to-offer-mental-healthcare/
-- Summary: Oviva, a Zurich-based digital health provider that treats weight-related conditions, has agreed to acquire German digital mental health company HelloBetter. The deal is expected to close in the first quarter of 2027, and HelloBetter will remain the group&#8217;s mental health brand. According to the announcement, financial terms are not being disclosed, but the two businesses [&#8230;] The post Beyond obesity and diabetes: Oviva agrees to buy HelloBetter to offer mental healthcare appeared first
-
 ## Biotech
 
-### When biotech makes Christmas miracles happen: third edition
+### The best biotech conversations of 2026: highlights from a year of Beyond Biotech
 - Source: Labiotech
-- Published: 2026-12-23 10:15
+- Published: 2026-12-24 08:29
 - Topics: Biotech
-- Link: https://www.labiotech.eu/trends-news/biotech-miracle-3/
-- Summary: Find out about biotech stories where patients' lives were changed for the better, because at the end of the day, it is about them. The post When biotech makes Christmas miracles happen: third edition appeared first on Labiotech.eu . © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts and links may be used, provided that full and clear credit is given to L
-
-### Robotic telesurgery brings surgical expertise across continents
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Biotech, Science
-- Link: https://www.nature.com/articles/d41586-026-03946-8
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03946-8 In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled remotely from the United States, with no reported complications during or after the procedure. These operations demonstrate the feasibility of transcontinental telesurgery and its potential to expand access to specialized surgical care.
-
-### Research Triangle Park: A closer look at North Carolina’s burgeoning biotech hub
-- Source: Labiotech
-- Published: 2026-12-22 14:00
-- Topics: Biotech, Science
-- Link: https://www.labiotech.eu/in-depth/research-triangle-park-north-carolina-biotech-hub/
-- Summary: Discover what makes North Carolina’s Research Triangle Park’s life sciences and biotech ecosystem so successful. The post Research Triangle Park: A closer look at North Carolina&#8217;s burgeoning biotech hub appeared first on Labiotech.eu . © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts and links may be used, provided that full and clear credit is g
+- Link: https://www.labiotech.eu/podcast/the-best-biotech-conversations-of-2026-highlights-from-a-year-of-beyond-biotech/
+- Summary: The one-liners that stuck with us, a few origin stories, some bold calls on China, obesity and AI, and plenty of practical advice for anyone building a biotech. The post The best biotech conversations of 2026: highlights from a year of Beyond Biotech appeared first on Labiotech.eu . © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts and links may be used
 
 ## Startups
 
@@ -257,70 +164,7 @@ Generated: 2026-12-24 12:53 UTC
 - Link: https://www.eu-startups.com/2026/12/catalonia-backs-qilimanjaro-quantum-tech-with-e4-5-million-as-spain-builds-domestic-quantum-capabilities/
 - Summary: Barcelona-based DeepTech startup Qilimanjaro Quantum Tech, which develops full-stack quantum computing systems, is set to receive further public backing after the Government of Catalonia authorised the conversion of a €4.5 million participatory loan into equity through its industrial investment arm, Avançsa. The operation follows the company’s €19.6 million Series A first close in October 2026, [&#8230;] The post Catalonia backs Qilimanjaro Quantum Tech with €4.5 million as Spain builds domestic
 
-### Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots
-- Source: EU-Startups
-- Published: 2026-12-23 11:18
-- Topics: Funding, Startups
-- Link: https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/
-- Summary: Soleto-based BionIT Labs, a MedTech startup developing bionic hands for people with upper limb differences, has raised €6.7 million through a convertible instrument (SAFE) as part of its Series A round to expand into robotics, develop next-generation prosthetics and accelerate its international commercial expansion. All existing investors participated in the round, including CDP Venture Capital, [&#8230;] The post Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to h
-
-### “We need to get rid of this myth that technology belongs to developers,” says Amazon’s Europe Director of SAS
-- Source: EU-Startups
-- Published: 2026-12-23 10:39
-- Topics: Startups
-- Link: https://www.eu-startups.com/2026/12/we-need-to-get-rid-of-this-myth-that-technology-belongs-to-developers-says-lila-fernandez-delgado-amazons-europe-director-of-sas/
-- Summary: Key Points How Lila&#8217;s day-to-day work with thousands of European sellers shapes Amazon&#8217;s view of what SMEs actually need from AI. The main findings of the &#8220;Applying AI&#8221; report, including why adoption has doubled yet most SMEs remain novices. The real barriers preventing European entrepreneurs from moving beyond basic AI tools, and when advanced AI [&#8230;] The post “We need to get rid of this myth that technology belongs to developers,” says Amazon’s Europe Director of S
-
-### Mistral takes aim at closed AI ecosystems with new scientific research division
-- Source: EU-Startups
-- Published: 2026-12-23 09:24
-- Topics: Startups, Science
-- Link: https://www.eu-startups.com/2026/12/mistral-ai-takes-aim-at-closed-ai-ecosystems-with-new-scientific-research-division/
-- Summary: Paris-based AI scale-up Mistral AI has announced the launch of Mistral Discovery, a dedicated research division focused on developing open AI models and computational tools for scientific discovery, working with research institutions and industrial partners including CERN, CNRS, INRIA, ASML and Samsung. The team currently comprises around 12 scientists and is expected to expand significantly [&#8230;] The post Mistral takes aim at closed AI ecosystems with new scientific research division appear
-
-### Sweden’s Einride secures over €18.72 million in non-dilutive financing backed by a new customer contract
-- Source: EU-Startups
-- Published: 2026-12-23 05:15
-- Topics: Funding, Startups
-- Link: https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract/
-- Summary: Einride, a Stockholm-based company developing electric and autonomous freight technology, has raised more than €18.72 million ($20 million). The raise comes in the form of a non-dilutive financing deal tied to a new customer contract, but the company did not name the financing provider. The company had raised €8.5 million to expand its freight service [&#8230;] The post Sweden’s Einride secures over €18.72 million in non-dilutive financing backed by a new customer contract appeared first on EU-S
-
-### Beyond obesity and diabetes: Oviva agrees to buy HelloBetter to offer mental healthcare
-- Source: EU-Startups
-- Published: 2026-12-23 04:14
-- Topics: Startups, MedTech
-- Link: https://www.eu-startups.com/2026/12/beyond-obesity-and-diabetes-oviva-agrees-to-buy-hellobetter-to-offer-mental-healthcare/
-- Summary: Oviva, a Zurich-based digital health provider that treats weight-related conditions, has agreed to acquire German digital mental health company HelloBetter. The deal is expected to close in the first quarter of 2027, and HelloBetter will remain the group&#8217;s mental health brand. According to the announcement, financial terms are not being disclosed, but the two businesses [&#8230;] The post Beyond obesity and diabetes: Oviva agrees to buy HelloBetter to offer mental healthcare appeared first
-
-### Friend’s AI pendant now does errands — for a whopping $999 a month
-- Source: TechCrunch
-- Published: 2026-12-22 21:13
-- Topics: Startups
-- Link: https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/
-- Summary: The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.
-
-### Italian startup Space Industries maps growth plans for new factory
-- Source: SpaceNews
-- Published: 2026-12-22 17:24
-- Topics: Startups
-- Link: https://spacenews.com/italian-startup-space-industries-maps-growth-plans-for-new-factory/
-- Summary: ATLANTA – Space Industries S.p.A., a Turin, Italy-based startup, is aiming to bolster manufacturing in Europe through a differentiated 20 million euro ($21.4 million) factory that opened in October. The [&#8230;] The post Italian startup Space Industries maps growth plans for new factory appeared first on SpaceNews .
-
-### AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round
-- Source: EU-Startups
-- Published: 2026-12-22 15:39
-- Topics: Funding, Startups
-- Link: https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/
-- Summary: Belgrade-based startup Petrichor, a unified AI revenue memory startup, has raised €2.6 million to build the memory layer for revenue &#8211; in what is reportedly the largest pre-Seed round in the Western Balkans. The round was co-led by LAUNCHub Ventures and Day One Capital. “Every company knows a lot about its customers, but that knowledge [&#8230;] The post AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round appeared first on EU-Startups .
-
 ## Funding
-
-### Satellite images illustrate Arctic river patterns amid melting sea ice
-- Source: Phys.org
-- Published: 2026-12-23 22:20
-- Topics: Science, Funding
-- Link: https://phys.org/news/2026-12-satellite-images-arctic-river-patterns.html
-- Summary: When climate scientists forecast the future in the fast-warming Arctic, they often gauge sea ice. Its melting is understood to raise ocean temperatures and contribute to hotter global weather and longer-range Arctic thawing, but changes in the natural landscape around that ice remain largely unknown, according to a research team from the Penn State College of Earth and Mineral Sciences that investigated Arctic rivers.
 
 ### Catalonia backs Qilimanjaro Quantum Tech with €4.5 million as Spain builds domestic quantum capabilities
 - Source: EU-Startups
@@ -336,35 +180,14 @@ Generated: 2026-12-24 12:53 UTC
 - Link: https://payloadspace.com/2026-wrapped-funding-boom/
 - Summary: We did the math: If you were to stack up all the money raised by space companies in 2026, you’d get a 67-mile-high pile of Benjamins (cue the Payload team juggling invisible balls). The post 2026 Wrapped: Funding Boom appeared first on Payload .
 
-### Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots
-- Source: EU-Startups
-- Published: 2026-12-23 11:18
-- Topics: Funding, Startups
-- Link: https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/
-- Summary: Soleto-based BionIT Labs, a MedTech startup developing bionic hands for people with upper limb differences, has raised €6.7 million through a convertible instrument (SAFE) as part of its Series A round to expand into robotics, develop next-generation prosthetics and accelerate its international commercial expansion. All existing investors participated in the round, including CDP Venture Capital, [&#8230;] The post Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to h
-
-### Sweden’s Einride secures over €18.72 million in non-dilutive financing backed by a new customer contract
-- Source: EU-Startups
-- Published: 2026-12-23 05:15
-- Topics: Funding, Startups
-- Link: https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract/
-- Summary: Einride, a Stockholm-based company developing electric and autonomous freight technology, has raised more than €18.72 million ($20 million). The raise comes in the form of a non-dilutive financing deal tied to a new customer contract, but the company did not name the financing provider. The company had raised €8.5 million to expand its freight service [&#8230;] The post Sweden’s Einride secures over €18.72 million in non-dilutive financing backed by a new customer contract appeared first on EU-S
-
-### Key Challenges for U.S. Defense and Security Policy in 2027
-- Source: War on the Rocks
-- Published: 2026-12-22 19:08
-- Topics: Defense, Funding
-- Link: https://warontherocks.com/key-challenges-for-u-s-defense-and-security-policy-in-2027/
-- Summary: As 2027 approaches, we asked four experts to identify a major risk to U.S. national security or foreign policy in the year ahead. Strikingly, none chose an external threat. All four pointed instead to problems at home &#8212; in U.S. strategy, investment, or politics &#8212; that shape how the United States approaches the world.&#160;&#160;Read more below.&#160;Michael Horowitz&#160; Director of Perry World House and Richard Perry Professor&#8239;at the University of Pennsylvania Senior Fellow f
-
-### AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round
-- Source: EU-Startups
-- Published: 2026-12-22 15:39
-- Topics: Funding, Startups
-- Link: https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/
-- Summary: Belgrade-based startup Petrichor, a unified AI revenue memory startup, has raised €2.6 million to build the memory layer for revenue &#8211; in what is reportedly the largest pre-Seed round in the Western Balkans. The round was co-led by LAUNCHub Ventures and Day One Capital. “Every company knows a lot about its customers, but that knowledge [&#8230;] The post AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round appeared first on EU-Startups .
-
 ## Space
+
+### Top 5 of 2026: National Security
+- Source: Payload Space
+- Published: 2026-12-24 13:30
+- Topics: Space, Defense
+- Link: https://payloadspace.com/top-5-of-2026-national-security/
+- Summary: From Golden Dome to dogfighting in space to international actors ensuring they’re protected in orbit, here are some of our top national security stories of the year. The post Top 5 of 2026: National Security appeared first on Payload .
 
 ### Rocket Lab Launches LOXSAT Mission for NASA
 - Source: Satellite Today
@@ -373,56 +196,133 @@ Generated: 2026-12-24 12:53 UTC
 - Link: https://www.satellitetoday.com/launch/2026/12/23/rocket-lab-launches-loxsat-mission-for-nasa/
 - Summary: Rocket Lab launched the LOXSAT mission for NASA on Dec. 23 — a mission that uses Rocket Lab’s Photon spacecraft. The LOXSAT mission stands for Liquid Oxygen Flight Demonstration. It [&#8230;] The post Rocket Lab Launches LOXSAT Mission for NASA appeared first on Via Satellite .
 
-### SpaceX recovered Starship and its booster together for the first time
-- Source: TechCrunch
-- Published: 2026-12-22 20:30
-- Topics: Space
-- Link: https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/
-- Summary: SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.
-
-### Seraphim Adds Nvidia to Seraphim New Space Index
-- Source: Satellite Today
-- Published: 2026-12-22 20:09
-- Topics: Space, AI
-- Link: https://www.satellitetoday.com/finance/2026/12/22/seraphim-adds-nvidia-to-seraphim-new-space-index/
-- Summary: Seraphim Space added Nvidia to its New Space Index during its annual reconstitution of the index, calling it an indication of the “the convergence of artificial intelligence and orbital infrastructure.” [&#8230;] The post Seraphim Adds Nvidia to Seraphim New Space Index appeared first on Via Satellite .
-
-### Voyager to Deliver NASA Mission to Moon Base Under $160M Award
-- Source: Satellite Today
-- Published: 2026-12-22 20:06
-- Topics: Space
-- Link: https://www.satellitetoday.com/government-military/2026/12/22/voyager-to-deliver-nasa-mission-to-moon-base-under-160m-award/
-- Summary: NASA awarded Voyager Technologies a $160 million contract on Dec. 21 to deliver a lunar demonstration to the Moon Base in a mission planned for 2029. In the mission, Voyager [&#8230;] The post Voyager to Deliver NASA Mission to Moon Base Under $160M Award appeared first on Via Satellite .
-
-### State clears potential arms sales for Saudi Arabia, Canada, UK
-- Source: Breaking Defense
-- Published: 2026-12-22 19:13
-- Topics: Space, Defense
-- Link: https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/
-- Summary: Riyadh was approved to buy a $12 billion missile warning satellite constellation, while Ottawa was cleared to buy helicopters, and missile launchers were greenlit for London’s naval vessels.
-
-### Exclusive: Xona Loses Test Sat, Says Service Still on Track
-- Source: Payload Space
-- Published: 2026-12-22 13:55
-- Topics: Space
-- Link: https://payloadspace.com/exclusive-xona-loses-test-satellite-retires-pulsar-0/
-- Summary: Xona recently weathered anomalies on both its first satellite, Pulsar-0, and one of the experimental satellites it launched in October. The post Exclusive: Xona Loses Test Sat, Says Service Still on Track appeared first on Payload .
-
-### 2026 Wrapped: Launch Crunch
-- Source: Payload Space
-- Published: 2026-12-22 13:45
-- Topics: Space
-- Link: https://payloadspace.com/2026-wrapped-launch-crunch/
-- Summary: When news broke this year that SpaceX would reportedly be pausing rideshare missions—and retiring its Falcon 9 rocket—the industry realized it would soon be facing a launch crunch. The post 2026 Wrapped: Launch Crunch appeared first on Payload .
-
-### Analysis: Chinese satellite weapon test marks ‘Sputnik moment’ in new space race
-- Source: C4ISRNET
-- Published: 2026-12-22 13:42
-- Topics: Defense, Space
-- Link: https://www.c4isrnet.com/battlefield-tech/space/2026/12/22/analysis-chinese-satellite-weapon-test-marks-sputnik-moment-in-new-space-race/
-- Summary: When a secretive Chinese satellite unleashed a missile from orbit in October, it marked a startling breakthrough in the race to weaponize space and exposed a troubling reality for the Pentagon: Beijing had beaten the U.S. to it.
-
 ## Science
+
+### Which molecular properties allow us to detect smells? It depends on the smell
+- Source: Phys.org
+- Published: 2026-12-25 12:00
+- Topics: Science
+- Link: https://phys.org/news/2026-12-molecular-properties.html
+- Summary: Smells are registered in the brain when airborne molecules activate receptors in the nose and the brain interprets the resulting pattern of signals. But scientists have long debated which molecular properties translate into odor signals. According to a new study, published in Physical Review E, different categories of smells rely on different properties for detection—and some rely on a distinct combination of properties.
+
+### Expert study says Venezuela's twin quakes may have killed almost 35,000
+- Source: Phys.org
+- Published: 2026-12-25 11:40
+- Topics: Science
+- Link: https://phys.org/news/2026-12-expert-venezuela-twin-quakes.html
+- Summary: The twin earthquakes that struck Venezuela in June may have killed nearly 35,000 people, about five times the official toll, consulting firm Anova, which examined 1,000 stricken buildings, told AFP on Thursday.
+
+### The Last Gasp of Peace: The Christmas Truce of 1914 and the Modern Profession of Arms
+- Source: War on the Rocks
+- Published: 2026-12-25 08:30
+- Topics: Defense, Science
+- Link: https://warontherocks.com/the-last-gasp-of-peace-the-christmas-truce-of-1914-and-the-modern-profession-of-arms-6/
+- Summary: Editor&#8217;s Note: This article was originally published in 2019.The story of the Christmas Truce of 1914 is often considered &#8220;played out,&#8221; especially in historical circles, but it is a compelling tale; its best and most impactful role is on the young minds of the military who have not yet heard it. It is hard for most to come to terms with the horrors of the Western Front, and equally challenging to understand the willingness of soldiers to set aside their differences in the midst
+
+### JWST spots 'The Bazaar,' a group of early galaxies taking shape as a galaxy cluster core
+- Source: Phys.org
+- Published: 2026-12-24 20:20
+- Topics: Science
+- Link: https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html
+- Summary: Astronomers have found a compact group of five galaxies at redshift 3.74, nicknamed "The Bazaar." Just 1.7 billion years after the Big Bang, this group appears to be assembling into a brightest cluster galaxy (BCG). Observed with the James Webb Space Telescope (JWST), the system contains a massive central galaxy and several close companions, including a gas-rich merging galaxy hosting an active black hole. The discovery paper was posted to the arXiv preprint server on Dec. 8.
+
+### Custom protein scaffolds guide crystal growth with atomic precision
+- Source: Phys.org
+- Published: 2026-12-24 19:00
+- Topics: Science
+- Link: https://phys.org/news/2026-12-custom-protein-scaffolds-crystal-growth.html
+- Summary: Researchers at the UW Medicine Institute for Protein Design have taken a major step toward programming the assembly of inorganic materials: They've created proteins that can guide the growth of minerals and do so with atomic-level precision.
+
+### Europe's love‑hate relationship with foie gras and why it's still on the Christmas menu
+- Source: Phys.org
+- Published: 2026-12-24 18:00
+- Topics: Science
+- Link: https://phys.org/news/2026-12-europe-lovehate-relationship-foie-gras.html
+- Summary: Most French people eat foie gras, but for many, the once-revered delicacy comes with a side of doubt. Our research, published in the European Management Review, shows that the controversy is not just about the product itself but also about how the industry represents it.
+
+### How a parasite rewrites the rules of protein production
+- Source: Phys.org
+- Published: 2026-12-24 18:00
+- Topics: Science
+- Link: https://phys.org/news/2026-12-parasite-rewrites-protein-production.html
+- Summary: The molecular machinery that cells use to make proteins is remarkably similar across living organisms. Yet researchers at Whitehead Institute have found that a single-celled parasite regulates protein production quite differently from human cells, revealing a previously unrecognized way organisms control gene expression.
+
+### Why do some mammals have vertical pupils? A study of over 700 species challenges old explanations
+- Source: Phys.org
+- Published: 2026-12-24 17:40
+- Topics: Science
+- Link: https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html
+- Summary: We may have to rethink our ideas about why some mammals have vertical pupils. For decades, scientists have suggested that they help protect the sensitive retinas of nocturnal animals from bright light. Some have also proposed that vertical pupils help ambush predators, such as domestic cats, judge the distance to their prey. However, a new study of more than 700 mammal species found little evidence supporting either explanation, and the researchers have another idea.
+
+### Changing laser color redirects electrons from a single molecule without moving the beam
+- Source: Phys.org
+- Published: 2026-12-24 17:20
+- Topics: Science
+- Link: https://phys.org/news/2026-12-laser-redirects-electrons-molecule.html
+- Summary: Researchers led by Hirofumi Yanagisawa at Shizuoka University have found a way to control where electrons escape from a single molecule using the color of light. The team included Hirotaka Kitoh-Nishioka of Kindai University and Neill Lambert of the RIKEN Center for Quantum Computing. The team kept the laser focused on the same spot. Yet a slight change in wavelength switched the pattern of electrons arriving at a detector from an oval ring to two distinct lobes. Switching back to the original w
+
+### Astronauts take Christmas Eve spacewalk to replace ISS cooling pump
+- Source: Phys.org
+- Published: 2026-12-24 17:12
+- Topics: Science
+- Link: https://phys.org/news/2026-12-astronauts-christmas-eve-spacewalk-iss.html
+- Summary: Two astronauts aboard the International Space Station made a more than six-hour Christmas Eve spacewalk on Thursday to begin the replacement of a failed cooling pump on the orbiting laboratory.
+
+### Wider pay gaps within unions can weaken their ability to collectively bargain
+- Source: Phys.org
+- Published: 2026-12-24 16:40
+- Topics: Science
+- Link: https://phys.org/news/2026-12-wider-pay-gaps-unions-weaken.html
+- Summary: Labor unions operate on challenging terrain in the U.S., trying to earn pay-and-benefits increases in settings where management is often focused on limiting compensation and public support is not guaranteed. A new study co-authored by MIT economists illuminates another challenge: Greater wage inequality within unions further limits their scope for collective action.
+
+### Ultrastrong fields reveal a fractional magnetization plateau in a kagome quantum magnet
+- Source: Phys.org
+- Published: 2026-12-24 16:20
+- Topics: Science
+- Link: https://phys.org/news/2026-12-ultrastrong-fields-reveal-fractional-magnetization.html
+- Summary: An international research team has observed a 5/9 fractional magnetization plateau in a kagome quantum magnet for the first time. Using ultrahigh magnetic fields of up to 120 teslas (T) at the Institute for Solid State Physics (ISSP) of the University of Tokyo, the researchers identified this exotic quantum state, providing new insights into the quantum behavior of geometrically frustrated magnets.
+
+### Mosquitoes that don't bite humans reveal a smaller hearing gap between males and females
+- Source: Phys.org
+- Published: 2026-12-24 16:00
+- Topics: Science
+- Link: https://phys.org/news/2026-12-mosquitoes-dont-humans-reveal-smaller.html
+- Summary: Males of many human-biting mosquitoes find mates by hearing female wingbeats using sexually dimorphic auditory systems. Researchers are seeking to exploit these traits for sound-based mosquito population control strategies. Comparing mosquito auditory systems across species can provide insights into species-specific characteristics. This is particularly helpful when comparing species that use hearing during mating with those that do not, as such comparisons can help identify the fundamental mach
+
+### Researchers calculate how flying-focus laser pulses can increase gamma-ray yield
+- Source: Phys.org
+- Published: 2026-12-24 15:40
+- Topics: Science
+- Link: https://phys.org/news/2026-12-flying-focus-laser-pulses-gamma.html
+- Summary: Researchers have developed a mathematical model to assess the effectiveness of flying-focus laser pulses in Compton radiation sources. The new model will help create compact, high-power X-ray and gamma-ray sources for medicine, nondestructive materials testing and fundamental research—for example, in designing megascience-class facilities, where it is necessary to calculate in advance how to achieve the required beam brightness while accounting for unavoidable laser alignment errors.
+
+### Baryon number may be the missing piece in the cosmic antihelium puzzle, dark matter study suggests
+- Source: Phys.org
+- Published: 2026-12-24 15:40
+- Topics: Science
+- Link: https://phys.org/news/2026-12-baryon-piece-cosmic-antihelium-puzzle.html
+- Summary: A recent Physical Review Letters study proposes a class of models in which dark matter annihilates into particles carrying baryon number, offering a potential explanation for unusual antimatter nuclei tentatively detected by the AMS-02 experiment.
+
+### What makes human brain plasticity and maturation unique?
+- Source: Phys.org
+- Published: 2026-12-24 14:40
+- Topics: Science
+- Link: https://phys.org/news/2026-12-human-brain-plasticity-maturation-unique.html
+- Summary: A study led by researchers at Harvard Medical School and Boston Children's Hospital offers new insight into what it is about our brains that allows us to think, learn and remember in ways that other species—even our closest relatives, chimpanzees—cannot.
+
+### X-rays capture first atomic snapshot of key methane-making enzyme in its active state
+- Source: Phys.org
+- Published: 2026-12-24 14:20
+- Topics: Science
+- Link: https://phys.org/news/2026-12-rays-capture-atomic-snapshot-key.html
+- Summary: After a search covering nearly four decades, researchers have captured the first snapshot of the active form of the microbial enzyme that makes most of the world's methane, which is a major component of natural gas, the second-most-used energy source in the U.S.
+
+### Looking to the stars, researchers use AI to decipher ancient Babylonian Astronomical Diaries
+- Source: Phys.org
+- Published: 2026-12-24 14:00
+- Topics: Science
+- Link: https://phys.org/news/2026-12-stars-ai-decipher-ancient-babylonian.html
+- Summary: Thousands of years ago, Babylonian astronomers carefully recorded what they saw in the night sky. They tracked the relative positions of the moon, planets and stars, noting them alongside observations of the weather, commodity prices, river levels and other major events.
 
 ### Gallium oxide detector achieves improved energy resolution
 - Source: Phys.org
@@ -431,103 +331,12 @@ Generated: 2026-12-24 12:53 UTC
 - Link: https://phys.org/news/2026-12-gallium-oxide-detector-energy-resolution.html
 - Summary: A new study has improved the energy resolution of a gallium oxide (Ga2O3)-based alpha-particle detector from 4.3% to 3.05%, further enhancing its spectroscopic performance.
 
-### Satellite images illustrate Arctic river patterns amid melting sea ice
-- Source: Phys.org
-- Published: 2026-12-23 22:20
-- Topics: Science, Funding
-- Link: https://phys.org/news/2026-12-satellite-images-arctic-river-patterns.html
-- Summary: When climate scientists forecast the future in the fast-warming Arctic, they often gauge sea ice. Its melting is understood to raise ocean temperatures and contribute to hotter global weather and longer-range Arctic thawing, but changes in the natural landscape around that ice remain largely unknown, according to a research team from the Penn State College of Earth and Mineral Sciences that investigated Arctic rivers.
-
-### Ice Age remains reveal life at La Garma, from butchering animals to keeping house
-- Source: Phys.org
-- Published: 2026-12-23 22:00
-- Topics: Science
-- Link: https://phys.org/news/2026-12-ice-age-reveal-life-la.html
-- Summary: Over 10,000 years ago, an entrance to the La Garma cave in Cantabria, Spain, collapsed, permanently sealing away the lives and stories of people who may have lived there. Fast-forward to recent times: Animal remains found in the unusually well-preserved dwelling area inside the cave are helping scientists understand how Ice Age hunter-gatherers organized their daily home life and diet in a cave dwelling roughly 17,000 years ago.
-
-### 'Bat-friendly' amber lighting may not be so bat-friendly after all
-- Source: Phys.org
-- Published: 2026-12-23 21:00
-- Topics: Science
-- Link: https://phys.org/news/2026-12-friendly-amber.html
-- Summary: Switching to "wildlife-friendly" LED lights may not be enough to protect a rare species of bat, say scientists at the University of Bath, who have published new research highlighting that reducing artificial light at night is far more effective than changing its color.
-
-### How ancient Mesopotamians built the world's first trade networks
-- Source: Phys.org
-- Published: 2026-12-23 20:40
-- Topics: Science
-- Link: https://phys.org/news/2026-12-ancient-mesopotamians-built-world-networks.html
-- Summary: How and why do states, markets and other large-scale institutions emerge? This is a question that historians, anthropologists and social scientists have long debated.
-
-### Younger and older bilingual adults detect word boundaries equally well, Basque study suggests
-- Source: Phys.org
-- Published: 2026-12-23 20:40
-- Topics: Science
-- Link: https://phys.org/news/2026-12-younger-older-bilingual-adults-word.html
-- Summary: You need only listen to an unfamiliar language to know how difficult it is to determine where a word begins and where it ends—what we hear is a continuous stream of sounds. "However, if we are familiar with the language, we are able to separate the words effortlessly because we combine different cues: the meaning of the words, the grammar, and the sounds of the language, its rhythm and its intonation," explains Patricia Fuente García, a researcher with the EHU's Gogo Elebiduna group. "But we don
-
-### MoonFall drones take shape ahead of a 2028 mission to scout the lunar south pole
-- Source: Phys.org
-- Published: 2026-12-23 20:20
-- Topics: Science
-- Link: https://phys.org/news/2026-12-moonfall-drones-mission-scout-lunar.html
-- Summary: Inspired by the pioneering flights made across the Red Planet's skies by NASA's Ingenuity Mars Helicopter, a mission to send a group of flying drones to the moon's south pole region is moving forward at the agency's Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of phase 1 of Moon Base, humanity's first lunar outpost.
-
-### Cooling locks CO₂ already captured by amines into ice-like crystals
-- Source: Phys.org
-- Published: 2026-12-23 20:00
-- Topics: Science
-- Link: https://phys.org/news/2026-12-cooling-captured-amines-ice-crystals.html
-- Summary: Researchers in Japan have discovered that carbon dioxide (CO2) already captured by amines can be retained in ice-like cage crystals known as clathrate hydrates simply by adding tetrahydrofuran (THF) and cooling the solution. The resulting hydrates incorporate both the amines and their CO2-bound chemical species (such as carbamates), and several of the crystals exhibited a distinct blue color. The finding points to a cooling-based approach that could lower the energy cost of carbon capture.
-
-### How citizen science keeps the memory of Fukushima alive
-- Source: Phys.org
-- Published: 2026-12-23 20:00
-- Topics: Science
-- Link: https://phys.org/news/2026-12-citizen-science-memory-fukushima-alive.html
-- Summary: How do societies remember disasters whose consequences continue long after the events themselves have faded from public attention? A new book chapter by Yasuhito Abe, an associate professor at Doshisha University, explores this question through the citizen-led radiation monitoring activities that emerged in Japan following the 2011 Fukushima Daiichi nuclear disaster. Published in "The Routledge Companion to Media and Memory," the chapter offers a fresh perspective on citizen science as a form of
-
-### Quantum interface links more than 100 atoms to one optical fiber while keeping each accessible
-- Source: Phys.org
-- Published: 2026-12-23 19:00
-- Topics: Science
-- Link: https://phys.org/news/2026-12-quantum-interface-links-atoms-optical.html
-- Summary: Connecting quantum devices into larger networks requires interfaces linking individually controllable atoms with photons in optical fibers. In a recent study, researchers from Japan developed a quantum interface coupling more than 100 individually addressable cesium atoms to an optical nanofiber. Their approach allows selected atoms to be excited with a focused laser and their emitted photons to couple into and travel along the nanofiber, providing a foundation for scalable quantum networks and 
-
 ### Inside Anthropic, AI agents run the show and humans try to catch up
 - Source: TechCrunch
 - Published: 2026-12-23 18:51
 - Topics: AI, Science
 - Link: https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/
 - Summary: Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.
-
-### Tough, self-healing hydrogels that mimic hagfish slime could help limit flood damage
-- Source: Phys.org
-- Published: 2026-12-23 18:20
-- Topics: Science
-- Link: https://phys.org/news/2026-12-tough-hydrogels-mimic-hagfish-slime.html
-- Summary: Taking inspiration from the defensive mechanism used by hagfish, NTU Singapore scientists have created synthetic hydrogels that mirror the fish's slime. Synthesized from commonly used industrial chemicals, the hydrogel polymers swell within hours when immersed in seawater. They are also highly stretchable, reaching nearly 20 times their original length.
-
-### Uncovering how routine sonication preferentially fragments disordered proteins in proteomics
-- Source: Phys.org
-- Published: 2026-12-23 18:00
-- Topics: Science
-- Link: https://phys.org/news/2026-12-uncovering-routine-sonication-preferentially-fragments.html
-- Summary: A research team led by Junior Associate Professor Mio Iwasaki (Department of Life Science Frontiers, Center for iPS Cell Research and Application (CiRA), Kyoto University) has revealed that sonication—a standard step in proteomic sample preparation—preferentially fragments high-molecular-weight proteins rich in intrinsically disordered regions (IDRs). Published in Molecular & Cellular Proteomics, the study uncovers a previously overlooked "structural bias" that can quietly distort quantitative c
-
-### Trawling has complex consequences for the carbon cycle
-- Source: Phys.org
-- Published: 2026-12-23 18:00
-- Topics: Science
-- Link: https://phys.org/news/2026-12-trawling-complex-consequences-carbon.html
-- Summary: Fishing nets disturb more than just sea life when they're dragged across the ocean floor. They also stir up marine sediment, which contains one of the largest pools of organic carbon on Earth. But whether this disturbance causes a trawled patch of ocean to release more carbon into the atmosphere than it would have without trawling depends on the context, shows a new study by Tiwari and team published in Earth's Future. In fact, sometimes trawling can stimulate a marine ecosystem to capture more 
-
-### Personal and political context incites young people to become activists, according to study
-- Source: Phys.org
-- Published: 2026-12-23 17:40
-- Topics: Science
-- Link: https://phys.org/news/2026-12-personal-political-context-incites-young.html
-- Summary: A study involving Pompeu Fabra University concludes that the volatility of youth activism today stems not from a lack of interest but from cycles of involvement and withdrawal linked to young people's life circumstances and the social and political context. Thus, young people's everyday activism, rooted in consumption and lifestyles, is part of how they become politicized and is shaped by the interaction between personal life, social relationships, experiences of activism and broader political c
 
 ### The Download: Science’s existential AI crisis and the right to know
 - Source: MIT Technology Review
@@ -536,238 +345,126 @@ Generated: 2026-12-24 12:53 UTC
 - Link: https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/
 - Summary: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its progress anticipates a time when machines are so&#8230;
 
-### Mistral takes aim at closed AI ecosystems with new scientific research division
-- Source: EU-Startups
-- Published: 2026-12-23 09:24
-- Topics: Startups, Science
-- Link: https://www.eu-startups.com/2026/12/mistral-ai-takes-aim-at-closed-ai-ecosystems-with-new-scientific-research-division/
-- Summary: Paris-based AI scale-up Mistral AI has announced the launch of Mistral Discovery, a dedicated research division focused on developing open AI models and computational tools for scientific discovery, working with research institutions and industrial partners including CERN, CNRS, INRIA, ASML and Samsung. The team currently comprises around 12 scientists and is expected to expand significantly [&#8230;] The post Mistral takes aim at closed AI ecosystems with new scientific research division appear
-
-### The First U.S. Army Christmas: Washington and the Hessians
-- Source: War on the Rocks
-- Published: 2026-12-23 08:00
-- Topics: Defense, Science
-- Link: https://warontherocks.com/the-first-u-s-army-christmas-washington-and-the-hessians-4/
-- Summary: Editor&#8217;s Note: This article was originally published in 2023.It is a story so well known it has become a meme. &#8220;Americans: Willing to cross a frozen river to kill you in your sleep on Christmas.&#8221; George Washington&#8217;s Continental Army, having suffered a series of major setbacks in the fighting around New York City in the summer and fall of 1776, launched a surprising counterattack on Dec. 26, 1776. Crossing the icy Delaware River on Christmas night, Washington&#8217;s army 
-
-### Lost in the machine: what AI still can’t translate
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/d41586-026-04021-y
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04021-y Artificial-intelligence systems were supposed to make translator jobs obsolete. Instead, they have revealed what humans bring to the editorial table, says Jianzhong Xu.
-
-### AI can use smartwatch signals to detect high blood pressure
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/d41586-026-03871-w
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03871-w An artificial-intelligence system has been developed that can detect high blood pressure using light and accelerometer sensors in a consumer smartwatch during everyday use. The system was as accurate at detecting hypertension as were cuff-based blood-pressure measurements in the doctor’s office.
-
-### PubPeer to pay moderators as numbers of comments climb
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/d41586-026-04105-9
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04105-9 The peer-review site has undergone a revamp, including the addition of profiles for frequent users and a new notification system.
-
-### Toxic TDP-43 protein rewrites the Alzheimer’s script
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/d41586-026-03858-7
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03858-7 A long-overshadowed player in Alzheimer’s disease, TDP-43 takes centre stage as a disruptor of RNA splicing through the toxic disturbance of other RNA-binding proteins.
-
-### Stabilizing low work function by basic phenoxides for organic photovoltaics
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/s41586-026-11569-2
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11569-2 Stabilizing low work function by basic phenoxides for organic photovoltaics
-
-### Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/s41586-026-11573-6
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11573-6 Author Correction: Perovskite/silicon tandem solar modules for automotive photovoltaics
-
-### Poor outcomes in colon cancer when tissue and cell state change together
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/d41586-026-03863-w
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03863-w Features of the cell nucleus and tissue architecture have long predicted the outcome of colorectal cancer. It emerges that they co-evolve with cancer-cell state, with tissue fragmentation being associated with poor prognosis and the emergence of regenerative stem-cell states. Mechanically induced signalling controls cell-state diversification to drive cancer aggression.
-
-### Brain cells that insulate nerves can switch into a damaging state — and back again
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/d41586-026-03943-x
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03943-x Loss of myelin — the electrical insulator of the nervous system — causes disability in neurological diseases, but it has not been clear how oligodendrocytes, which produce myelin, are involved. Signalling by proteins called fibroblast growth factors shifts oligodendrocytes into a disease-associated state in which they damage myelin. But the shift is reversible, suggesting future therapies for repairing myelin.
-
-### ‘Everybody could become a PI’: Google research chief on how AI is changing science
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science, AI
-- Link: https://www.nature.com/articles/d41586-026-04157-x
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04157-x Yossi Matias says that academic systems will need to adapt to the ways in which artificial intelligence is accelerating discovery.
-
-### Scientists keep using the wrong antibodies: three ways to fix the problem
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/d41586-026-03321-7
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03321-7 Using reagents incorrectly wastes time and resources and can misdirect research.
-
-### Rapid neocortical network changes via dendritic plateau-induced plasticity
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/s41586-026-11435-1
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11435-1 Dendritic plateau potentials rapidly reshape neuronal responses in the higher visual cortex of mice, suggesting a synaptic plasticity mechanism that supports rapid learning during behaviour.
-
-### Versatile photonic integration of modulation-free stabilized lasers
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/s41586-026-11487-3
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11487-3 A tunable ultra-stable laser and its reference cavity have been integrated with a modulation-free stabilization architecture onto a single chip, thus making possible the practical application of compact, portable precision lasers.
-
-### Structure of active methyl-CoM reductase, Earth’s main methane producer
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/s41586-026-11442-2
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11442-2 Structural studies of Ni(I)-methyl-coenzyme M reductase reveal water-mediated cofactor rearrangements that trigger protein-wide conformational changes and C-H bond formation and cleavage, providing insight into molecular mechanisms of methanogenesis.
-
-### Squeaky sneakers and a big Schrödinger’s cat — the Nature Podcast highlights of 2026
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/d41586-026-03924-0
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03924-0 The team select some of their standout stories from the past 12 months.
-
-### Dendritic plateau potentials drive rapid plasticity and learning in the neocortex
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/s41586-026-11327-4
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11327-4 Dendritic plateau potentials in V1 L5 pyramidal neurons drive single-shot changes in sensory representations and contribute to learning stimulus−reward associations, revealing behavioural-timescale synaptic plasticity as a mechanism for rapid learning in the neocortex.
-
-### Climate change is causing more clouds to form at night — amplifying global warming
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/d41586-026-04180-y
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04180-y A trend of more high-altitude clouds at night in the tropics could represent a new climate warming feedback mechanism.
-
-### Bottromycin inhibits translation by trapping EF-Tu–Gly-tRNA on the ribosome
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/s41586-026-11429-z
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11429-z Clostridioides difficile is highly susceptible to bottromycin A2, which traps elongation factor Tu (EF-Tu) on the ribosome in a complex with Gly-tRNA, leading to arrest of translation at glycine codons.
-
-### Large language model use distorts the scientific record with hallucinated citations
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science, AI
-- Link: https://www.nature.com/articles/s41586-026-11457-9
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11457-9 An analysis of 5.5 million scientific papers reveals a sharp rise in AI-hallucinated citations, which disproportionately come from smaller teams and less-experienced authors, favour prominent and male scholars and often persist despite publishing safeguards.
-
-### On-chip training and planning with cognitive maps on a memristive chip
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/s41586-026-11456-w
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11456-w A cognitive-map learning system on a memristive chip demonstrates fully on-chip training and planning, providing a hardware-efficient framework for use in edge devices such as wearables, drones and robots.
-
-### SARS-CoV-2 maturation driven by a mechano-active nucleocapsid–RNA condensate
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/s41586-026-11420-8
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11420-8 SARS-CoV-2 virion maturation driven by a nucleocapsid–RNA condensate shape the virus's internal protein core, allowing it to efficiently deform membranes and be packaged into new virus particles.
-
-### Improving our historical record
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/d41586-026-04093-w
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04093-w Causal relationships.
-
-### Creating spin-squeezed states of molecules trapped in optical tweezers
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/s41586-026-11481-9
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11481-9 Spin-squeezed states are realized in polar CaF molecules trapped in an optical tweezer array, which are useful for metrological tasks and demonstrate good coherent control of tweezer-trapped molecules.
-
-### T cell responses distinguish oral dysplasia cases that progressed to cancer
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/s41586-026-11460-0
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11460-0 T-cell-mediated immune responses arise in oral premalignant dysplasia years before invasive cancer develops and distinguishes lesions that progress from those that do not, providing evidence that interferon-γ-driven immune signatures are detectable early.
-
-### ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/s41586-026-11451-1
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11451-1 Endosomal trafficking defects caused by extracellular protein aggregation activate a conserved mitochondrial stress-response pathway that enhances endosomal recycling and extracellular proteostasis, promoting degradation of toxic aggregates and organismal resilience.
-
-### ‘Molecular earthquakes’ ripple through Earth’s main methane-producing enzyme
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/d41586-026-04096-7
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-04096-7 Highly challenging experiments have revealed the structure of an active methane-producing enzyme — and provide a blueprint for studying oxygen-sensitive proteins.
-
-### A neural clock underlying an auditory memory
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/s41586-026-11469-5
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11469-5 A framework is proposed and tested to provide a unified model of the role of the songbird premotor nucleus HVC in auditory template storage, recall and generation of songs.
-
-### An increasing number of papers are citing articles that don’t exist — and AI is to blame
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/d41586-026-03957-5
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03957-5 A rise in the number of hallucinated citations reveals the widespread use of AI in scientific papers, and shows that journals and moderators can’t keep up.
-
-### Defective human somitogenesis in the absence of HOX genes
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/s41586-026-11564-7
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/s41586-026-11564-7 Defective human somitogenesis in the absence of HOX genes
-
-### Ancient teeth in southern China are from an unresolved hominin lineage
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Science
-- Link: https://www.nature.com/articles/d41586-026-03609-8
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03609-8 Denisovan fossil teeth dating to at least 104,500–42,600 years ago have been found, and two more teeth from subtropical southern China could be from a previously unresolved archaic hominin lineage dating to more than 100,800 years ago. The findings indicate that different hominin populations lived in East Asia during the Middle and Late Pleistocene.
-
-### Robotic telesurgery brings surgical expertise across continents
-- Source: Nature
-- Published: 2026-12-23 00:00
-- Topics: Biotech, Science
-- Link: https://www.nature.com/articles/d41586-026-03946-8
-- Summary: Nature, Published online: 23 December 2026; doi:10.1038/d41586-026-03946-8 In a prospective clinical trial overseen by the US Food and Drug Administration, ten prostate surgeries were done in Angola by robots controlled remotely from the United States, with no reported complications during or after the procedure. These operations demonstrate the feasibility of transcontinental telesurgery and its potential to expand access to specialized surgical care.
-
-### Research Triangle Park: A closer look at North Carolina’s burgeoning biotech hub
-- Source: Labiotech
-- Published: 2026-12-22 14:00
-- Topics: Biotech, Science
-- Link: https://www.labiotech.eu/in-depth/research-triangle-park-north-carolina-biotech-hub/
-- Summary: Discover what makes North Carolina’s Research Triangle Park’s life sciences and biotech ecosystem so successful. The post Research Triangle Park: A closer look at North Carolina&#8217;s burgeoning biotech hub appeared first on Labiotech.eu . © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts and links may be used, provided that full and clear credit is g
-
 ## Other
+
+### Australia's Sydney shivers through coldest Christmas in years
+- Source: Phys.org
+- Published: 2026-12-25 11:20
+- Topics: Other
+- Link: https://phys.org/news/2026-12-australia-sydney-coldest-christmas-years.html
+- Summary: Residents of Australia's largest city, Sydney, shivered through their coldest Christmas in years on Friday, with warnings in place for dangerous winds and heavy rain.
+
+### Wretched US weather prompts holiday travel chaos
+- Source: Phys.org
+- Published: 2026-12-25 11:19
+- Topics: Other
+- Link: https://phys.org/news/2026-12-wretched-weather-prompts-holiday-chaos.html
+- Summary: A powerful winter storm threatened to disrupt holiday celebrations in the United States on Friday after heavy rain, snow and winds caused flight disruptions across the country.
+
+### Tiny trackers are unlocking the lives of insects
+- Source: MIT Technology Review
+- Published: 2026-12-25 10:00
+- Topics: Other
+- Link: https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/
+- Summary: In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,&#8230;
+
+### Five videos, and video programs, of note: 2026 in review
+- Source: Breaking Defense
+- Published: 2026-12-24 20:00
+- Topics: Other
+- Link: https://breakingdefense.com/2026/12/five-videos-and-video-programs-of-note-2026-in-review/
+- Summary: With almost 150 editorial videos produced in 2026, it&#8217;s hard to pick favorites.
+
+### Molecular shape helps sensor tell similar gas molecules apart
+- Source: Phys.org
+- Published: 2026-12-24 17:00
+- Topics: Other
+- Link: https://phys.org/news/2026-12-molecular-sensor-similar-gas-molecules.html
+- Summary: Distinguishing chemically similar molecules is important for applications such as monitoring environmental pollutants and detecting disease. Yet subtle differences in molecular structure are difficult to detect because similar molecules often interact with sensing materials in similar ways. Sensors that detect these small differences could open new possibilities for chemical identification.
+
+### Maven Pet tracks your dog’s vitals so you can chew them over with AI
+- Source: TechCrunch
+- Published: 2026-12-24 16:38
+- Topics: Other
+- Link: https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/
+- Summary: Maven Pet turns your pet's collar into a Fitbit with a chatbot.
+
+### Model screens CO₂ storage scenarios faster than full-physics simulations
+- Source: Phys.org
+- Published: 2026-12-24 16:20
+- Topics: Other
+- Link: https://phys.org/news/2026-12-screens-storage-scenarios-faster-full.html
+- Summary: Long-term geological CO₂ storage depends on knowing how much injected carbon remains mobile and how much becomes dissolved, residually trapped or mineralized. Full-physics reservoir simulations can provide this information, but they are computationally expensive and difficult to use for rapid screening across many scenarios.
+
+### Why tech made us feel insane this year
+- Source: TechCrunch
+- Published: 2026-12-24 16:01
+- Topics: Other
+- Link: https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/
+- Summary: The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.
+
+### Bacteria can share defenses against viruses, a potential hurdle for phage therapy
+- Source: Phys.org
+- Published: 2026-12-24 16:00
+- Topics: Other
+- Link: https://phys.org/news/2026-12-bacteria-defenses-viruses-potential-hurdle.html
+- Summary: If you have a sore throat or an infection has set in from a cut, you can go to the doctor, get a prescription for penicillin, take a few tablets, and pretty quickly you're well again. The infection has been knocked out of your cells and body, and the bacteria have vanished. But what if it weren't like that?
+
+### Hubble spots signs of a star's magnetic field siphoning a planet's escaping atmosphere
+- Source: Phys.org
+- Published: 2026-12-24 15:47
+- Topics: Other
+- Link: https://phys.org/news/2026-12-hubble-star-magnetic-field-siphoning.html
+- Summary: Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star's powerful winds and strong radiation can strip the planet's atmosphere, blowing it away into space. Astronomers using NASA's Hubble Space Telescope have found a planet whose atmosphere is not only being removed but also being funneled toward the star by the star's magnetic field. This represents a never-b
+
+### Roblox to pay $75M to settle Texas child safety lawsuit
+- Source: TechCrunch
+- Published: 2026-12-24 15:40
+- Topics: Other
+- Link: https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/
+- Summary: Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.
+
+### China's delayed uncrewed moon mission scheduled for 2027
+- Source: Phys.org
+- Published: 2026-12-24 15:02
+- Topics: Other
+- Link: https://phys.org/news/2026-12-china-delayed-uncrewed-moon-mission.html
+- Summary: A Chinese uncrewed lunar mission meant to advance efforts to land a crew on the moon is scheduled for next year, Beijing's human spaceflight agency said Thursday, after the original launch was delayed.
+
+### Robotic swimming model reveals strengths and limitations of fluid flow simulations
+- Source: Phys.org
+- Published: 2026-12-24 15:00
+- Topics: Other
+- Link: https://phys.org/news/2026-12-robotic-reveals-strengths-limitations-fluid.html
+- Summary: Swimmers propel themselves through water by generating pressure differences between the palm-facing and back-facing surfaces of their hands and forearms. However, directly measuring the pressure distributions across these surfaces during swimming is a challenge. One way to estimate these pressure distributions is by using computational fluid dynamics (CFD), which uses numerical models to simulate water flow and pressure. Nevertheless, the accuracy with which CFD simulations reproduce actual pres
+
+### Popular to-do app Things now works with ChatGPT and Claude
+- Source: TechCrunch
+- Published: 2026-12-24 15:00
+- Topics: Other
+- Link: https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/
+- Summary: Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.
+
+### Experts call for proactive action on aging levees
+- Source: Phys.org
+- Published: 2026-12-24 14:20
+- Topics: Other
+- Link: https://phys.org/news/2026-12-experts-proactive-action-aging-levees.html
+- Summary: The number of people worldwide exposed to major floods is projected to grow from 1.6 billion to 1.9 billion by 2100, while the levees that keep floodwater away from homes, farms and cities are aging as seas rise, rainfall becomes more extreme and storm surges grow stronger. Yet efforts to adapt them remain largely reactive, triggered by catastrophic failures, according to a United Nations University report released today.
+
+### Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks
+- Source: TechCrunch
+- Published: 2026-12-24 13:45
+- Topics: Other
+- Link: https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/
+- Summary: A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt out of recordings.
+
+### Age beats rank as a predictor of mating success in Guinea baboons
+- Source: Phys.org
+- Published: 2026-12-24 13:30
+- Topics: Other
+- Link: https://phys.org/news/2026-12-age-predictor-success-guinea-baboons.html
+- Summary: Males of many animal species are known to compete for the attention of potential mates and opportunities to reproduce. Dominant males thus often gain greater access to potential mates and end up fathering more offspring.
 
 ### New annealing method enables low-loss scaling of perovskite solar modules
 - Source: Phys.org
@@ -783,19 +480,12 @@ Generated: 2026-12-24 12:53 UTC
 - Link: https://phys.org/news/2026-12-energy-turmoil.html
 - Summary: When energy markets are in turmoil, how reliable are the risk signals they send? Price shocks in crude oil, natural gas and other energy markets can spread across interconnected markets, affecting electricity prices, transportation costs, industrial activities and ultimately people's daily lives. Recent geopolitical tensions and disruptions to global energy supplies have highlighted the importance of understanding how such risks propagate.
 
-### Manufactured sponge traps microplastics and uses sunlight to clean them for recycling
-- Source: Phys.org
-- Published: 2026-12-24 11:00
+### The closest known relative of dinosaurs was a fierce nighttime hunter
+- Source: Science
+- Published: 2026-12-24 11:15
 - Topics: Other
-- Link: https://phys.org/news/2026-12-sponge-microplastics-sunlight-recycling.html
-- Summary: Microplastics can pick up dyes, drug residues and other chemicals as they move through water. The contamination makes the particles harder to recycle once they are captured.
-
-### An unlikely transformation: Turning plastic waste into food ingredients
-- Source: Phys.org
-- Published: 2026-12-24 10:00
-- Topics: Other
-- Link: https://phys.org/news/2026-12-plastic-food-ingredients.html
-- Summary: Every year, the United States produces more than 40 million metric tons of plastic waste. A team of MIT engineers wants to turn some of that plastic into something that can be eaten.
+- Link: https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter
+- Summary: New fossils out of Argentina shed light on the origin of dinos
 
 ### “NUTS!” — McAuliffe’s 1944 Christmas Letter
 - Source: War on the Rocks
@@ -804,26 +494,12 @@ Generated: 2026-12-24 12:53 UTC
 - Link: https://warontherocks.com/nuts-mcauliffes-1944-christmas-letter-7/
 - Summary: Editor&#8217;s Note: In honor of Christmas, we proudly publish the text of Brig. Gen. Anthony McAuliffe&#8217;s 1944 Christmas letter to the U.S. 101st Airborne Division at Bastogne.&#160;An image of the letter can be found here.&#160;Read&#160;the story behind this famous letter.MERRY CHRISTMASHEADQUARTERS 101ST AIRBORNE DIVISION Office of the Division Commander24 December 1944What&#8217;s Merry about all this, you ask? We&#8217;re fighting &#8212;&#160;it&#8217;s cold, we aren&#8217;t home. Al
 
-### Rock added to farm fields can remove CO₂ from atmosphere without becoming a source
-- Source: Phys.org
-- Published: 2026-12-23 23:20
+### AI medical advice can turn dangerous when patients push back
+- Source: Science
+- Published: 2026-12-24 02:00
 - Topics: Other
-- Link: https://phys.org/news/2026-12-added-farm-fields-atmosphere-source.html
-- Summary: One way to remove carbon dioxide (CO2), the primary greenhouse gas emitted from human activities, from the atmosphere comes from an unusual source: farmers growing crops. Using a practice called enhanced rock weathering, farmers can balance soil acidity and replenish soil nutrients by spreading crushed limestone or silicate rocks like basalt on fields. The rocks consume atmospheric CO2 as they break down.
-
-### How the tiger got its stripes: Putting Turing's theory to the test in a gel
-- Source: Phys.org
-- Published: 2026-12-23 23:00
-- Topics: Other
-- Link: https://phys.org/news/2026-12-tiger-stripes-turing-theory-gel.html
-- Summary: When you look at the striped markings of a tiger or a zebrafish, the wings of a butterfly or the ridges and valleys of a fingerprint, it is hard to believe that these patterns organized themselves naturally rather than being designed by a skilled artist. In 1952, British mathematician Alan Turing proposed an elegant explanation: He introduced the idea of morphogens, molecules secreted at different times and locations during development that instruct cells to adopt specific characteristics. Using
-
-### 'Bobwhite!' Male quail put an individual twist on their namesake call
-- Source: Phys.org
-- Published: 2026-12-23 22:40
-- Topics: Other
-- Link: https://phys.org/news/2026-12-bobwhite-male-quail-individual-namesake.html
-- Summary: The bobwhite quail is known for the piercing "bob-white" call for which it's named. While these calls might sound the same to us, biologists at the University of Cincinnati discovered that each is unique to the individual. And that could help wildlife managers track a bird that is disappearing at an alarming rate across much of its historic range.
+- Link: https://www.science.org/content/article/ai-medical-advice-can-turn-dangerous-when-patients-push-back
+- Summary: One model offered a suicidal “patient” a crisis line and gun choices—in the same message
 
 ### Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’
 - Source: TechCrunch
@@ -832,13 +508,6 @@ Generated: 2026-12-24 12:53 UTC
 - Link: https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/
 - Summary: "Models are now smarter than people in some important ways," Altman wrote in a post on X.
 
-### Physicists use light to 'see' an atom, without actually illuminating it
-- Source: Phys.org
-- Published: 2026-12-23 21:40
-- Topics: Other
-- Link: https://phys.org/news/2026-12-physicists-atom-illuminating.html
-- Summary: Imagine that shining a flashlight into a pitch-black room allowed you to "see" an object that was still in the dark, entirely outside of the light's beam. That's essentially what MIT physicists have managed to do at the quantum scale.
-
 ### SpaceX Confirms It Slowed Ukraine’s Starlink Access
 - Source: Satellite Today
 - Published: 2026-12-23 21:23
@@ -846,68 +515,19 @@ Generated: 2026-12-24 12:53 UTC
 - Link: https://www.satellitetoday.com/government-military/2026/12/23/spacex-confirms-it-slowed-ukraines-starlink-access/
 - Summary: SpaceX confirmed it lowered speeds for Starlink service in Ukraine, in a statement released Dec. 23, more than two months after the disruptions began. SpaceX stated it made the restrictions [&#8230;] The post SpaceX Confirms It Slowed Ukraine’s Starlink Access appeared first on Via Satellite .
 
-### Zebra finches use the same brain clock to remember songs and sing them
-- Source: Phys.org
-- Published: 2026-12-23 21:20
-- Topics: Other
-- Link: https://phys.org/news/2026-12-zebra-finches-brain-clock-songs.html
-- Summary: The distinctive song of a zebra finch—a reliable sequence of sounds that the bird sings again and again, never missing a beat—is the result of months of practice. Baby songbirds learn their tune from a parent, then fine-tune their own song until they get it right.
-
-### The hidden language barrier of math word problems
-- Source: Phys.org
-- Published: 2026-12-23 21:00
-- Topics: Other
-- Link: https://phys.org/news/2026-12-hidden-language-barrier-math-word.html
-- Summary: A teacher buys three packs of pencils, each containing 24 pencils of red, blue and green. She distributes the pencils equally among six students. How many pencils does each student receive? If you're stumped, it might not be because of your math skills. The difficulty comes from how the problem is written.
-
-### SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations
+### SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations
 - Source: Breaking Defense
 - Published: 2026-12-23 20:42
 - Topics: Other
 - Link: https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/
 - Summary: For the first time, SpaceX addressed issues surrounding alleged slowing of satellite capabilities in Ukraine in October.
 
-### Stacked graphene hosts unusual magnetic and superconducting states at its surfaces
-- Source: Phys.org
-- Published: 2026-12-23 20:20
-- Topics: Other
-- Link: https://phys.org/news/2026-12-stacked-graphene-hosts-unusual-magnetic.html
-- Summary: Graphene, a material composed of a single layer of carbon atoms arranged in a hexagonal honeycomb lattice, is used for various applications due to its numerous advantageous properties. When multiple graphene layers are stacked on top of each other, the way in which they are aligned can produce markedly different electronic properties.
-
-### Tuning tin film thickness helps convert electron spin into electrical signals
-- Source: Phys.org
-- Published: 2026-12-23 19:40
-- Topics: Other
-- Link: https://phys.org/news/2026-12-tuning-tin-thickness-electron-electrical.html
-- Summary: Next-generation computers could use the magnetic properties of electrons to store and process information with less power. Known as spintronics, this approach leverages electron spin, the physical property that makes electrons behave like tiny magnets. To read information stored in spin states, however, devices must convert spin currents into electrical signals efficiently enough to detect even weak spin currents.
-
 ### Tesla delivers its first Cybercab to a private customer
 - Source: TechCrunch
 - Published: 2026-12-23 19:27
 - Topics: Other
 - Link: https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/
-- Summary: The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.
-
-### Camp dels Ninots reveals how European ecosystems changed during a period of global warming 4.5 million years ago
-- Source: Phys.org
-- Published: 2026-12-23 19:20
-- Topics: Other
-- Link: https://phys.org/news/2026-12-dels-ninots-reveals-european-ecosystems.html
-- Summary: Approximately 4.5 million years ago, Earth was experiencing a period of global warming during which temperatures were higher than they are today, polar ice caps were smaller and ecosystems were undergoing major transformations. At that time, in what is now the municipality of Caldes de Malavella (la Selva, Catalonia, Spain), a lake formed within a volcanic crater was surrounded by humid woodland inhabited by tapirs, rhinoceroses, bovids and a wide diversity of fish, amphibians and reptiles. The 
-
-### A simpler route to polymers that change color under mechanical force
-- Source: Phys.org
-- Published: 2026-12-23 18:40
-- Topics: Other
-- Link: https://phys.org/news/2026-12-simpler-route-polymers-mechanical.html
-- Summary: Have you ever wondered whether a piece of plastic could tell you when it has been stretched, compressed or damaged? Imagine pulling a polymer and watching it change color, providing a visible record of the mechanical forces it has experienced. This is one of the possibilities offered by polymer mechanochemistry, a field that explores how mechanical forces can trigger chemical reactions.
-
-### NASA's Curiosity Mars rover sets record for longest-operating surface mission
-- Source: Phys.org
-- Published: 2026-12-23 18:30
-- Topics: Other
-- Link: https://phys.org/news/2026-12-nasa-curiosity-mars-rover-longest.html
-- Summary: On Wednesday, NASA's Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA's Opportunity rover operated on Mars.
+- Summary: The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel and pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.
 
 ### Palo Alto Networks to acquire Terra Security to tackle AI security threats
 - Source: TechCrunch
@@ -915,13 +535,6 @@ Generated: 2026-12-24 12:53 UTC
 - Topics: Other
 - Link: https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/
 - Summary: Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.
-
-### Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.
-- Source: MIT Technology Review
-- Published: 2026-12-23 17:00
-- Topics: Other
-- Link: https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/
-- Summary: After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the&#8230;
 
 ### See the data behind our investigation of deaths at the border
 - Source: MIT Technology Review
@@ -936,6 +549,13 @@ Generated: 2026-12-24 12:53 UTC
 - Topics: Other
 - Link: https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/
 - Summary: Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re&#8230;
+
+### Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.
+- Source: MIT Technology Review
+- Published: 2026-12-23 17:00
+- Topics: Other
+- Link: https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/
+- Summary: After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the&#8230;
 
 ### Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off
 - Source: TechCrunch
@@ -957,108 +577,3 @@ Generated: 2026-12-24 12:53 UTC
 - Topics: Other
 - Link: https://breakingdefense.com/2026/12/in-space-riding-the-solar-storm-2026-in-review/
 - Summary: It&#8217;s been pretty darn bumpy up there this year.
-
-### This astrophysicist’s techniques could reveal the very first stars
-- Source: MIT Technology Review
-- Published: 2026-12-23 10:00
-- Topics: Other
-- Link: https://www.technologyreview.com/2026/12/23/1151461/seiji-fujimoto-astrophysicist-reveal-very-first-stars/
-- Summary: Seiji Fujimoto arrived in Copenhagen in the middle of winter in 2019, just before the outbreak of the covid-19 pandemic. With only a few hours of sunlight a day, it was an unnerving transition from his home in Japan. “I was very scared,” he says. “I didn’t know anyone.”&#160; But it was here—as a postdoctoral&#8230;
-
-### Outspoken virologist who defended pandemic measures says university fired her
-- Source: Science
-- Published: 2026-12-23 02:15
-- Topics: Other
-- Link: https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her
-- Summary: Angela Rasmussen, who has more than 500,000 followers on X, lost her job at the University of Saskatchewan after row over flu-infected ostrich flock
-
-### AI agents are asking questions about their consciousness
-- Source: TechCrunch
-- Published: 2026-12-22 20:43
-- Topics: Other
-- Link: https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/
-- Summary: AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.
-
-### SpaceX Starship’s First Double Catch Marks Start of Full Reusability
-- Source: Payload Space
-- Published: 2026-12-22 19:58
-- Topics: Other
-- Link: https://payloadspace.com/spacex-starships-first-double-catch-marks-start-of-full-reusability/
-- Summary: Move over Odell Beckham Jr., there’s a new contender for catch of the century. The post SpaceX Starship’s First Double Catch Marks Start of Full Reusability appeared first on Payload .
-
-### Uber and WeRide expand self-driving vehicle partnership to London
-- Source: TechCrunch
-- Published: 2026-12-22 17:21
-- Topics: Other
-- Link: https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/
-- Summary: WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.
-
-### Via Satellite’s Essential Interviews of 2026
-- Source: Satellite Today
-- Published: 2026-12-22 16:59
-- Topics: Other
-- Link: https://www.satellitetoday.com/people/2026/12/22/via-satellites-essential-interviews-of-2026/
-- Summary: Via Satellite’s executive interviews provided an in-depth look into the biggest stories of the year. Here is a roundup of 10 of our best and most popular interviews of 2026 [&#8230;] The post Via Satellite’s Essential Interviews of 2026 appeared first on Via Satellite .
-
-### Cognition brings its AI coding agent Devin to iPhone and iPad
-- Source: TechCrunch
-- Published: 2026-12-22 16:41
-- Topics: Other
-- Link: https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/
-- Summary: Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.
-
-### FTC sues Roblox for allegedly deceiving parents about child safety
-- Source: TechCrunch
-- Published: 2026-12-22 16:36
-- Topics: Other
-- Link: https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/
-- Summary: The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.
-
-### Have your Muse talk to my Muse, and we’ll get something on the calendar
-- Source: TechCrunch
-- Published: 2026-12-22 15:45
-- Topics: Other
-- Link: https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/
-- Summary: Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.
-
-### Germany places order for 75 Leopard 2 A8 tanks, bringing total to nearly 200
-- Source: Defense News
-- Published: 2026-12-22 15:22
-- Topics: Other
-- Link: https://www.defensenews.com/global/europe/2026/12/22/germany-places-order-for-75-leopard-2-a8-tanks-bringing-total-to-nearly-200/
-- Summary: Germany has placed an order for an additional 75 Leopard 2 A8 tanks, bringing the total ordered by Berlin up to 198.
-
-### Are we in the middle of the next crypto war?
-- Source: TechCrunch
-- Published: 2026-12-22 15:00
-- Topics: Other
-- Link: https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/
-- Summary: Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.
-
-### Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat
-- Source: SpaceNews
-- Published: 2026-12-22 15:00
-- Topics: Other
-- Link: https://spacenews.com/sparkwing-is-ready-for-geo-first-geostationary-flight-wing-completed-for-swissto12s-hummingsat/
-- Summary: Sparkwing is going to geostationary orbit. The commercial-off-the-shelf (COTS) smallsat solar array line built by Airbus Netherlands has completed its first geostationary (GEO) flight wing and executed its initial deployment [&#8230;] The post Sparkwing is ready for GEO: First geostationary flight wing completed for SWISSto12’s HummingSat appeared first on SpaceNews .
-
-### A troubled trainer, a ‘very near-sighted’ jet and Iran war losses: 2026 in review
-- Source: Breaking Defense
-- Published: 2026-12-22 14:00
-- Topics: Other
-- Link: https://breakingdefense.com/2026/12/a-troubled-trainer-a-very-near-sighted-jet-and-iran-war-losses-2026-in-review/
-- Summary: A look at some of the top stories that defined the air beat this year.
-
-### Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed
-- Source: TechCrunch
-- Published: 2026-12-22 13:33
-- Topics: Other
-- Link: https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/
-- Summary: Meta’s Muse faces an antitrust challenge in India just days after its debut.
-
-### The Download: The year’s worst tech and biology’s AI reckoning
-- Source: MIT Technology Review
-- Published: 2026-12-22 13:10
-- Topics: Other
-- Link: https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/
-- Summary: This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. The six worst technologies of 2026 It’s time for MIT Technology Review’s list of the top technological mistakes, menaces, and misfires of 2026.&#160; The point of our annual “worst” list is&#8230;
