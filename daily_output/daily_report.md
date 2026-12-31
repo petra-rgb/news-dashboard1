@@ -1,24 +1,64 @@
 # Daily Intelligence Report
 
-Generated: 2026-12-30 13:16 UTC
-
-## AI
-
-### AI model spots maize leaf diseases and pests from field photos
-- Source: Phys.org
-- Published: 2026-12-29 16:00
-- Topics: AI, Science
-- Link: https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html
-- Summary: Maize leaves often show disease as small streaks and spots that look alike, and insect pests can be hard to see against the plant. Researchers at Qassim University and two partner universities in Pakistan have tested a single artificial intelligence design, called PlantDefender, on both problems.
-
-### When OpenAI ships your roadmap: 5 lessons for AI founders in 2027
-- Source: TechCrunch
-- Published: 2026-12-28 20:33
-- Topics: Startups, AI
-- Link: https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
-- Summary: As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.
+Generated: 2026-12-31 13:34 UTC
 
 ## Defense
+
+### US strike on Cuba gives Russia justification for war in Ukraine, former US ambassador says
+- Source: Defense News
+- Published: 2026-12-31 01:47
+- Topics: Defense
+- Link: https://www.defensenews.com/global/2026/12/30/us-strike-on-cuba-gives-russia-justification-for-war-in-ukraine-former-us-ambassador-says/
+- Summary: The White House’s claims that the Havana strikes were necessary to preemptively take out an ‘imminent threat’ could bolster Moscow's arguments for invading Ukraine, Ian Kelly told Military Times.
+
+### SOCOM, Marines get autonomous drone killer that can take out Shaheds
+- Source: C4ISRNET
+- Published: 2026-12-30 19:36
+- Topics: Defense
+- Link: https://www.c4isrnet.com/industry/techwatch/2026/12/30/socom-marines-get-autonomous-drone-killer-that-can-take-out-shaheds/
+- Summary: Another weapon has arrived in the Pentagon's autonomous arsenal: a drone-killing drone that can reach speeds of nearly 200 miles per hour.
+
+### US Army accepts first M1E3 Abrams prototype
+- Source: Defense News
+- Published: 2026-12-30 18:49
+- Topics: Defense
+- Link: https://www.defensenews.com/industry/techwatch/2026/12/30/us-army-accepts-first-m1e3-abrams-prototype/
+- Summary: General Dynamics Land Systems' next-gen battle tank introduces three-person crews, an unmanned turret and autoloader system, and hybrid propulsion, among other changes.
+
+### China poised to ‘overtake’ Russia in arms exports, as Moscow bleeds customers abroad: Pentagon
+- Source: Breaking Defense
+- Published: 2026-12-30 18:09
+- Topics: Defense
+- Link: https://breakingdefense.com/2026/12/china-poised-to-overtake-russia-in-arms-exports-as-moscow-bleeds-customers-abroad-pentagon/
+- Summary: The new Defense Department report also says Chinese military exercises have focused on integrating joint warfighting and putting &#8220;pressure&#8221; on Taiwan.
+
+### China’s military muscle, Japan’s currency crunch and Russia’s Asian outreach: 2027 preview
+- Source: Breaking Defense
+- Published: 2026-12-30 17:00
+- Topics: Defense
+- Link: https://breakingdefense.com/2026/12/chinas-military-muscle-japans-currency-crunch-and-russias-asian-outreach-2027-preview/
+- Summary: Next year we could see China announce its fourth aircraft carrier, while Russia is likely to continue to seek to influence regional affairs.
+
+### The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield
+- Source: TechCrunch
+- Published: 2026-12-30 15:00
+- Topics: Startups, Defense
+- Link: https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/
+- Summary: Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.
+
+### A critical year for Air Force pilot training: 2027 preview
+- Source: Breaking Defense
+- Published: 2026-12-30 14:00
+- Topics: Defense
+- Link: https://breakingdefense.com/2026/12/a-critical-year-for-air-force-pilot-training-2027-preview/
+- Summary: After a years-long pilot shortage, 2027 will show whether officials can keep up a pace for graduating new pilots, and whether a new training jet those airmen need will be ready.
+
+### “I could not ship something that I would not be willing myself to stand behind,” says Ukraine defence innovator Gui Wainwright
+- Source: EU-Startups
+- Published: 2026-12-30 13:32
+- Topics: Startups, Defense
+- Link: https://www.eu-startups.com/2026/12/i-could-not-ship-something-to-someone-that-i-would-not-be-willing-myself-to-stand-behind-says-gui-wainwright-co-founder-and-ceo-of-occam-industries/
+- Summary: Key points: Frontline testing reveals requirements no office environment can: value and utility are judged instantly, with no grading on a scale. A conversation with Sir Alex Younger reframed the mission and led, through his connections, to the company&#8217;s first work with Brave1. Brave1 works because it is close to the frontline and moves quickly, [&#8230;] The post “I could not ship something that I would not be willing myself to stand behind,” says Ukraine defence innovator Gui Wainwright 
 
 ### Europe’s 2026 defense winners include BAE, Saab, ICEYE; FCAS collapses
 - Source: Defense News
@@ -35,10 +75,10 @@ Generated: 2026-12-30 13:16 UTC
 - Summary: The Turkish Ministry of National Defence (MND) announced on Wednesday that the S-400 long-range air defense system acquired from Russia had departed from Turkey.
 
 ### DoD wants swarms of X-ray drones to detect nuclear bombs
-- Source: C4ISRNET
+- Source: Defense News
 - Published: 2026-12-29 20:32
 - Topics: Defense
-- Link: https://www.c4isrnet.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/
+- Link: https://www.defensenews.com/industry/techwatch/2026/12/29/dod-wants-swarms-of-x-ray-drones-to-detect-nuclear-bombs/
 - Summary: The U.S. military is looking to acquire drones equipped with X-ray scanners to detect nuclear bombs and other weapons of mass destruction.
 
 ### When the Army’s Next Generation C2 will go big: 2027 preview
@@ -97,69 +137,6 @@ Generated: 2026-12-30 13:16 UTC
 - Link: https://breakingdefense.com/2026/12/navy-gears-up-to-advance-musv-integration-with-rest-of-the-fleet-2027-preview/
 - Summary: Navy leaders are predicting that 2027 will prove pivotal in integrating unmanned systems with the rest of the fleet.
 
-### Most Read Cogs of War Articles of 2026
-- Source: War on the Rocks
-- Published: 2026-12-29 09:00
-- Topics: Defense
-- Link: https://warontherocks.com/cogs-of-war/most-read-cogs-of-war-articles-of-2026/
-- Summary: 2026 was billed as a proving-ground year for the defense tech industry. It was certainly a year in which underinvestment in emerging technologies and the industrial base became apparent.There were major milestones: The department finally began buying low-cost unmanned systems at scale, continued its streak of acquisition-focused policy reforms, and broadly coalesced support for rebuilding the industrial base for exquisite weapons and platforms.But there were also some rough patches: The Pentagon
-
-### US prepared for retaliation by Cuba that never came
-- Source: Defense News
-- Published: 2026-12-29 01:11
-- Topics: Defense
-- Link: https://www.defensenews.com/pentagon/2026/12/28/us-prepared-for-retaliation-by-cuba-that-never-came/
-- Summary: The Pentagon prepared for possible Cuban retaliation and a risky evacuation of U.S. diplomats from Havana before carrying out a surprise airstrike on Monday.
-
-### Polymarket bets placed before US strikes on Cuba, report says
-- Source: Defense News
-- Published: 2026-12-28 21:12
-- Topics: Defense
-- Link: https://www.defensenews.com/pentagon/2026/12/28/polymarket-bets-placed-before-us-strikes-on-cuba-report-says/
-- Summary: Scores of newly created accounts on Polymarket's offshore prediction market platform made bets that appeared well-timed and lucrative ahead of U.S. military strikes on Cuba.
-
-### Pentagon offers $300K prize for interceptors to destroy jet-powered drones
-- Source: Defense News
-- Published: 2026-12-28 21:02
-- Topics: Defense
-- Link: https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/
-- Summary: The Pentagon is moving aggressively to develop interceptors that can stop jet-powered drones employed by Russia and Iran.
-
-### Army leadership changes, autonomous warfare and the XM30: 2027 preview
-- Source: Breaking Defense
-- Published: 2026-12-28 20:00
-- Topics: Defense
-- Link: https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview/
-- Summary: Going into the new year, questions remain on who will lead the Army, how the service will operate its new command, who will win the XM30 competition and more.
-
-### Middle East conflicts, potential F-35 deals, and defense expos: 2027 preview
-- Source: Breaking Defense
-- Published: 2026-12-28 17:00
-- Topics: Defense
-- Link: https://breakingdefense.com/2026/12/middle-east-conflicts-potential-f35-deals-and-defense-expos-2027-preview/
-- Summary: The region is also expected to test US commitment to deliver the air defense, missiles and drone platforms deals to the Arab Gulf States.
-
-### The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield
-- Source: TechCrunch
-- Published: 2026-12-28 16:00
-- Topics: Startups, Defense
-- Link: https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/
-- Summary: Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.
-
-### The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield
-- Source: TechCrunch
-- Published: 2026-12-28 15:00
-- Topics: Startups, Defense
-- Link: https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/
-- Summary: Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.
-
-### From congressional investigations to a new drone command: 2027 preview
-- Source: Breaking Defense
-- Published: 2026-12-28 14:00
-- Topics: Defense
-- Link: https://breakingdefense.com/2026/12/from-congressional-investigations-to-a-new-drone-command-2027-preview/
-- Summary: The Department of Defense will also weigh options for a new homeland base in 2027.
-
 ## MedTech
 
 ### Job titles of the future: Neural implant trainer
@@ -169,14 +146,14 @@ Generated: 2026-12-30 13:16 UTC
 - Link: https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/
 - Summary: One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no&#8230;
 
-### Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics
-- Source: Phys.org
-- Published: 2026-12-29 17:00
-- Topics: Science, MedTech
-- Link: https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html
-- Summary: A research team led by Professor Edmund Lam of the Department of Electrical and Computer Engineering in the Faculty of Engineering at the University of Hong Kong (HKU) has developed Polarization Holographic Imaging Microscopy (PHIM), a four-dimensional (4D) imaging platform that redefines how the ecological risks of nanoplastics are assessed. The findings are published in Advanced Science.
-
 ## Biotech
+
+### Krakow-based intoDNA raises €1 million to deliver decision-grade insights into DNA damage and repair biology
+- Source: EU-Startups
+- Published: 2026-12-31 08:01
+- Topics: Funding, Biotech
+- Link: https://www.eu-startups.com/2026/12/krakow-based-intodna-raises-e1-million-to-deliver-decision-grade-insights-into-dna-damage-and-repair-biology/
+- Summary: intoDNA, a Krakow-based BioTech company providing biopharma and clinicians with decision-grade insights into DNA damage and repair biology, has raised €1 million. The early-stage funding came from Bitspiration VC through its Bitspiration Biotech III, the biotechnology fund of the Polish VC. In a LinkedIn post, the VC firm said this is the fund&#8217;s first investment. [&#8230;] The post Krakow-based intoDNA raises €1 million to deliver decision-grade insights into DNA damage and repair biology 
 
 ### SpaceX made Future Ventures’ investors a lot of money. Now they want more.
 - Source: TechCrunch
@@ -186,6 +163,48 @@ Generated: 2026-12-30 13:16 UTC
 - Summary: Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.
 
 ## Startups
+
+### Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians
+- Source: EU-Startups
+- Published: 2026-12-31 12:06
+- Topics: Funding, Startups
+- Link: https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/
+- Summary: Vocals, a Barcelona-based startup whose voice AI copilot helps maintenance technicians diagnose and record faults by phone, has raised €1.3 million in a pre-Seed funding round. The round was led by Abac Nest Ventures, the venture arm of Abac Capital, with participation from 4Founders Capital and Athos Capital. “The first big wave of artificial intelligence [&#8230;] The post Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians appeared first on
+
+### Belgium’s SD Worx acquires Cologne-based AI workforce analytics startup peopleIX
+- Source: EU-Startups
+- Published: 2026-12-31 09:45
+- Topics: Startups, Funding
+- Link: https://www.eu-startups.com/2026/12/belgiums-sd-worx-acquires-cologne-based-ai-workforce-analytics-startup-peopleix/
+- Summary: SD Worx, a European provider of HR, pay, and time solutions, has acquired peopleIX, a Cologne-based AI-native people intelligence company. The financial terms of the deal were not disclosed, and SD Worx confirmed that peopleIX, which had raised €2.3 million in March 2025, will continue to operate from Cologne, with founders Nick Stodt and Georg [&#8230;] The post Belgium’s SD Worx acquires Cologne-based AI workforce analytics startup peopleIX appeared first on EU-Startups .
+
+### French MedTech IMPLANET secures about €4.1 million for working capital and international expansion
+- Source: EU-Startups
+- Published: 2026-12-31 06:37
+- Topics: Funding, Startups
+- Link: https://www.eu-startups.com/2026/12/french-medtech-implanet-secures-about-e4-1-million-for-working-capital-and-international-expansion/
+- Summary: IMPLANET, a French MedTech company that makes orthopaedic surgery implants and distributes medical equipment, has secured approximately €4.1 million. The raise came through two financing transactions, combining a €2.7 million loan from China Merchants Bank and an advance of about €1.4 million (RMB 9.9 million) from Sanyou (HK) International Medical Holding. “I would like to [&#8230;] The post French MedTech IMPLANET secures about €4.1 million for working capital and international expansion appea
+
+### Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples
+- Source: EU-Startups
+- Published: 2026-12-30 16:25
+- Topics: Funding, Startups
+- Link: https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/
+- Summary: Stockholm-based AI startup Rerun, which develops data infrastructure for robotics and physical AI, has reportedly raised €33 million (SEK 380 million), bringing its valuation to €151 million (SEK 1.7 billion) – an increase of more than 180% from its previous valuation. While the full list of participating investors remains undisclosed, reporting identifies US venture capital [&#8230;] The post Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples appeared first on E
+
+### The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield
+- Source: TechCrunch
+- Published: 2026-12-30 15:00
+- Topics: Startups, Defense
+- Link: https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/
+- Summary: Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.
+
+### “I could not ship something that I would not be willing myself to stand behind,” says Ukraine defence innovator Gui Wainwright
+- Source: EU-Startups
+- Published: 2026-12-30 13:32
+- Topics: Startups, Defense
+- Link: https://www.eu-startups.com/2026/12/i-could-not-ship-something-to-someone-that-i-would-not-be-willing-myself-to-stand-behind-says-gui-wainwright-co-founder-and-ceo-of-occam-industries/
+- Summary: Key points: Frontline testing reveals requirements no office environment can: value and utility are judged instantly, with no grading on a scale. A conversation with Sir Alex Younger reframed the mission and led, through his connections, to the company&#8217;s first work with Brave1. Brave1 works because it is close to the frontline and moves quickly, [&#8230;] The post “I could not ship something that I would not be willing myself to stand behind,” says Ukraine defence innovator Gui Wainwright 
 
 ### Germany’s HYTING secures €1.14 million EU grant to bring flameless hydrogen heating to factories
 - Source: EU-Startups
@@ -207,13 +226,6 @@ Generated: 2026-12-30 13:16 UTC
 - Topics: Startups, Funding
 - Link: https://www.eu-startups.com/2026/12/german-pump-maker-ksb-takes-full-control-of-hamburg-ai-startup-ai-omatic-to-advance-its-digital-monitoring-capabilities/
 - Summary: KSB, the Frankenthal-based pump and valve manufacturer, has acquired full ownership of ai-omatic solutions, a Hamburg-based AI startup working on predictive maintenance. The deal makes KSB the sole owner, following KSB’s initial investment in early 2024. According to the company, it raised its stake to 47% in April 2026 before buying the business outright. “We [&#8230;] The post German pump maker KSB takes full ownership of Hamburg-based AI startup ai-omatic appeared first on EU-Startups .
-
-### UK-based System C brings in Carlyle as investor, with CVC keeping majority stake
-- Source: EU-Startups
-- Published: 2026-12-30 07:28
-- Topics: Funding, Startups
-- Link: https://www.eu-startups.com/2026/12/uk-based-system-c-brings-in-carlyle-as-investor-with-cvc-keeping-majority-stake/
-- Summary: System C, a UK-based provider of health and social care software, has added global investment firm Carlyle as an investor. According to a company statement, Carlyle will provide both debt and equity to support System C’s growth strategy, while CVC Funds, which has backed the company for the past six years, will remain the majority [&#8230;] The post UK-based System C brings in Carlyle as investor, with CVC keeping majority stake appeared first on EU-Startups .
 
 ### We dug, we pestered, we published: our favorite scoops of 2026
 - Source: TechCrunch
@@ -264,63 +276,42 @@ Generated: 2026-12-30 13:16 UTC
 - Link: https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/
 - Summary: While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.
 
-### Indra Group’s IndraMind to acquire Madrid-based Graphext’s tech assets to expand its agentic AI capabilities
-- Source: EU-Startups
-- Published: 2026-12-29 13:22
-- Topics: Startups
-- Link: https://www.eu-startups.com/2026/12/indra-groups-indramind-to-acquire-madrid-based-graphexts-tech-assets-to-expand-its-agentic-ai-capabilities/
-- Summary: IndraMind, Indra Group&#8217;s sovereign AI business, has agreed to acquire the technological assets of Graphext, a Madrid-based developer of AI-powered data analysis and visualisation tools. This is an asset deal rather than a purchase of the whole company, and the companies have not disclosed the financial terms or completion date. According to the announcement, four [&#8230;] The post Indra Group’s IndraMind to acquire Madrid-based Graphext’s tech assets to expand its agentic AI capabilities 
-
-### Milan’s MotorK announces €4.625 million share issue, meets key condition for €10 million first tranche of EIB financing
-- Source: EU-Startups
-- Published: 2026-12-29 11:43
-- Topics: Funding, Startups
-- Link: https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/
-- Summary: MotorK, a Milan-headquartered company helping car dealerships manage sales, marketing, and customer relationships through AI-enabled software, has announced a €4.625 million reserved capital increase, meeting a key criterion for securing financing from the European Investment Bank (EIB). The raise will see 4,625,000 new ordinary shares issued at €1 each. The reserved capital increase comes just [&#8230;] The post Milan’s MotorK announces €4.625 million share issue, meets key condition for €10 mi
-
-### Can Europe’s cloud startups win public contracts in 2027?
-- Source: EU-Startups
-- Published: 2026-12-29 10:00
-- Topics: Startups
-- Link: https://www.eu-startups.com/2026/12/can-europes-cloud-startups-win-public-contracts-in-2027/
-- Summary: A first public contract can give a cloud startup a reference. The second order is the real test. If another public buyer can use the same product with less custom work, the startup has a stronger case for public procurement as a regular source of revenue. Across 16 public cloud procurement lots from Germany, France, [&#8230;] The post Can Europe’s cloud startups win public contracts in 2027? appeared first on EU-Startups .
-
-### Consortium led by founder Milan Daniels and Omoda Brands co-CEO to take majority stake in Amsterdam’s Otrium
-- Source: EU-Startups
-- Published: 2026-12-29 09:02
-- Topics: Startups
-- Link: https://www.eu-startups.com/2026/12/consortium-led-by-founder-milan-daniels-and-omoda-brands-co-ceo-to-take-majority-stake-in-amsterdams-otrium/
-- Summary: Otrium, an Amsterdam-based online fashion outlet that helps brands sell unsold collections, is set to get a new majority owner after a consortium led by Martijn Hagman (co-CEO of Omoda Brand) and company founder Milan Daniels agreed to acquire a controlling stake. The consortium brings together entrepreneurs and family offices, including Fred Gehring, formerly of [&#8230;] The post Consortium led by founder Milan Daniels and Omoda Brands co-CEO to take majority stake in Amsterdam&#8217;s Otrium 
-
-### UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target
-- Source: EU-Startups
-- Published: 2026-12-29 07:46
-- Topics: Funding, Startups
-- Link: https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/
-- Summary: Ray Systems, a UK-based DefenceTech company developing uncrewed underwater vehicles for maritime defence, has secured €299.4k (£250k) from AIM-quoted investment firm SEED Innovations as part of a funding round targeting €2.4 million (£2 million). SEED invested through a Simple Agreement for Future Equity (SAFE). Venture capital firms Twelve Below and blisce led the SAFE. In [&#8230;] The post UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding targe
-
-### When OpenAI ships your roadmap: 5 lessons for AI founders in 2027
-- Source: TechCrunch
-- Published: 2026-12-28 20:33
-- Topics: Startups, AI
-- Link: https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
-- Summary: As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.
-
-### The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield
-- Source: TechCrunch
-- Published: 2026-12-28 16:00
-- Topics: Startups, Defense
-- Link: https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/
-- Summary: Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.
-
-### The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield
-- Source: TechCrunch
-- Published: 2026-12-28 15:00
-- Topics: Startups, Defense
-- Link: https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/
-- Summary: Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.
-
 ## Funding
+
+### Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians
+- Source: EU-Startups
+- Published: 2026-12-31 12:06
+- Topics: Funding, Startups
+- Link: https://www.eu-startups.com/2026/12/barcelona-based-vocals-raises-e1-3-million-to-bring-its-voice-ai-copilot-to-more-maintenance-technicians/
+- Summary: Vocals, a Barcelona-based startup whose voice AI copilot helps maintenance technicians diagnose and record faults by phone, has raised €1.3 million in a pre-Seed funding round. The round was led by Abac Nest Ventures, the venture arm of Abac Capital, with participation from 4Founders Capital and Athos Capital. “The first big wave of artificial intelligence [&#8230;] The post Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians appeared first on
+
+### Belgium’s SD Worx acquires Cologne-based AI workforce analytics startup peopleIX
+- Source: EU-Startups
+- Published: 2026-12-31 09:45
+- Topics: Startups, Funding
+- Link: https://www.eu-startups.com/2026/12/belgiums-sd-worx-acquires-cologne-based-ai-workforce-analytics-startup-peopleix/
+- Summary: SD Worx, a European provider of HR, pay, and time solutions, has acquired peopleIX, a Cologne-based AI-native people intelligence company. The financial terms of the deal were not disclosed, and SD Worx confirmed that peopleIX, which had raised €2.3 million in March 2025, will continue to operate from Cologne, with founders Nick Stodt and Georg [&#8230;] The post Belgium’s SD Worx acquires Cologne-based AI workforce analytics startup peopleIX appeared first on EU-Startups .
+
+### Krakow-based intoDNA raises €1 million to deliver decision-grade insights into DNA damage and repair biology
+- Source: EU-Startups
+- Published: 2026-12-31 08:01
+- Topics: Funding, Biotech
+- Link: https://www.eu-startups.com/2026/12/krakow-based-intodna-raises-e1-million-to-deliver-decision-grade-insights-into-dna-damage-and-repair-biology/
+- Summary: intoDNA, a Krakow-based BioTech company providing biopharma and clinicians with decision-grade insights into DNA damage and repair biology, has raised €1 million. The early-stage funding came from Bitspiration VC through its Bitspiration Biotech III, the biotechnology fund of the Polish VC. In a LinkedIn post, the VC firm said this is the fund&#8217;s first investment. [&#8230;] The post Krakow-based intoDNA raises €1 million to deliver decision-grade insights into DNA damage and repair biology 
+
+### French MedTech IMPLANET secures about €4.1 million for working capital and international expansion
+- Source: EU-Startups
+- Published: 2026-12-31 06:37
+- Topics: Funding, Startups
+- Link: https://www.eu-startups.com/2026/12/french-medtech-implanet-secures-about-e4-1-million-for-working-capital-and-international-expansion/
+- Summary: IMPLANET, a French MedTech company that makes orthopaedic surgery implants and distributes medical equipment, has secured approximately €4.1 million. The raise came through two financing transactions, combining a €2.7 million loan from China Merchants Bank and an advance of about €1.4 million (RMB 9.9 million) from Sanyou (HK) International Medical Holding. “I would like to [&#8230;] The post French MedTech IMPLANET secures about €4.1 million for working capital and international expansion appea
+
+### Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples
+- Source: EU-Startups
+- Published: 2026-12-30 16:25
+- Topics: Funding, Startups
+- Link: https://www.eu-startups.com/2026/12/physical-ai-startup-rerun-reportedly-raises-e33-million-as-valuation-nearly-triples/
+- Summary: Stockholm-based AI startup Rerun, which develops data infrastructure for robotics and physical AI, has reportedly raised €33 million (SEK 380 million), bringing its valuation to €151 million (SEK 1.7 billion) – an increase of more than 180% from its previous valuation. While the full list of participating investors remains undisclosed, reporting identifies US venture capital [&#8230;] The post Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples appeared first on E
 
 ### Germany’s HYTING secures €1.14 million EU grant to bring flameless hydrogen heating to factories
 - Source: EU-Startups
@@ -357,12 +348,12 @@ Generated: 2026-12-30 13:16 UTC
 - Link: https://www.eu-startups.com/2026/12/german-pump-maker-ksb-takes-full-control-of-hamburg-ai-startup-ai-omatic-to-advance-its-digital-monitoring-capabilities/
 - Summary: KSB, the Frankenthal-based pump and valve manufacturer, has acquired full ownership of ai-omatic solutions, a Hamburg-based AI startup working on predictive maintenance. The deal makes KSB the sole owner, following KSB’s initial investment in early 2024. According to the company, it raised its stake to 47% in April 2026 before buying the business outright. “We [&#8230;] The post German pump maker KSB takes full ownership of Hamburg-based AI startup ai-omatic appeared first on EU-Startups .
 
-### UK-based System C brings in Carlyle as investor, with CVC keeping majority stake
-- Source: EU-Startups
-- Published: 2026-12-30 07:28
-- Topics: Funding, Startups
-- Link: https://www.eu-startups.com/2026/12/uk-based-system-c-brings-in-carlyle-as-investor-with-cvc-keeping-majority-stake/
-- Summary: System C, a UK-based provider of health and social care software, has added global investment firm Carlyle as an investor. According to a company statement, Carlyle will provide both debt and equity to support System C’s growth strategy, while CVC Funds, which has backed the company for the past six years, will remain the majority [&#8230;] The post UK-based System C brings in Carlyle as investor, with CVC keeping majority stake appeared first on EU-Startups .
+### Honest errors or fraud? AI audits of scientific papers raise host of questions
+- Source: Science
+- Published: 2026-12-30 02:45
+- Topics: Science, Funding
+- Link: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions
+- Summary: Deluge of ambiguous study errors found by AI could overwhelm the ability of humans to follow up
 
 ### We dug, we pestered, we published: our favorite scoops of 2026
 - Source: TechCrunch
@@ -385,21 +376,21 @@ Generated: 2026-12-30 13:16 UTC
 - Link: https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/
 - Summary: AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.
 
-### Milan’s MotorK announces €4.625 million share issue, meets key condition for €10 million first tranche of EIB financing
-- Source: EU-Startups
-- Published: 2026-12-29 11:43
-- Topics: Funding, Startups
-- Link: https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/
-- Summary: MotorK, a Milan-headquartered company helping car dealerships manage sales, marketing, and customer relationships through AI-enabled software, has announced a €4.625 million reserved capital increase, meeting a key criterion for securing financing from the European Investment Bank (EIB). The raise will see 4,625,000 new ordinary shares issued at €1 each. The reserved capital increase comes just [&#8230;] The post Milan’s MotorK announces €4.625 million share issue, meets key condition for €10 mi
-
-### UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target
-- Source: EU-Startups
-- Published: 2026-12-29 07:46
-- Topics: Funding, Startups
-- Link: https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/
-- Summary: Ray Systems, a UK-based DefenceTech company developing uncrewed underwater vehicles for maritime defence, has secured €299.4k (£250k) from AIM-quoted investment firm SEED Innovations as part of a funding round targeting €2.4 million (£2 million). SEED invested through a Simple Agreement for Future Equity (SAFE). Venture capital firms Twelve Below and blisce led the SAFE. In [&#8230;] The post UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding targe
-
 ## Space
+
+### Rocket Lab Ends 2026 With New Record of 26 Electron Launches
+- Source: Satellite Today
+- Published: 2026-12-30 17:02
+- Topics: Space
+- Link: https://www.satellitetoday.com/launch/2026/12/30/rocket-lab-ends-2026-with-new-record-of-26-electron-launches/
+- Summary: Rocket Lab launched its final Electron mission of 2026 on Dec. 27 in New Zealand, setting a new company record of 26 Electron launches in one year. The mission, named [&#8230;] The post Rocket Lab Ends 2026 With New Record of 26 Electron Launches appeared first on Via Satellite .
+
+### Top 5 of 2026: Commercial Deep Space
+- Source: Payload Space
+- Published: 2026-12-30 13:30
+- Topics: Space
+- Link: https://payloadspace.com/top-5-of-2026-commercial-deep-space/
+- Summary: This year, several commercial-space players, including rocket builders and satellite manufacturers, decided to try their hands at planetary-science missions. The post Top 5 of 2026: Commercial Deep Space appeared first on Payload .
 
 ### Italy’s Space Factory raises €2.4 million to develop its satellite programme
 - Source: EU-Startups
@@ -408,21 +399,63 @@ Generated: 2026-12-30 13:16 UTC
 - Link: https://www.eu-startups.com/2026/12/italys-space-factory-raises-e2-4-million-to-develop-its-satellite-programme/
 - Summary: Naples-based SpaceTech company Space Factory, which specialises in atmospheric reentry technologies and preclinical experimentation in microgravity, has completed the first close of a €2.4 million capital increase to support its upcoming orbital missions and industrial expansion. Existing shareholder Graded Holding invested an additional €2.2 million, while EPM joined as a new investor with a €200k [&#8230;] The post Italy’s Space Factory raises €2.4 million to develop its satellite programme ap
 
-### Top 5 of 2026: Satcom
-- Source: Payload Space
-- Published: 2026-12-29 13:30
-- Topics: Space
-- Link: https://payloadspace.com/top-5-of-2026-satcom/
-- Summary: The launch crunch and orbital data centers may have hogged the space spotlight this year, but satcom had a big 2026 of its own. The post Top 5 of 2026: Satcom appeared first on Payload .
-
-### Top 5 of 2026: Nuclear
-- Source: Payload Space
-- Published: 2026-12-28 13:30
-- Topics: Space
-- Link: https://payloadspace.com/top-5-of-2026-nuclear/
-- Summary: A lunar economy only works if the hardware sent to the Moon can operate for more than 14 days of lunar sunshine at a time. That’s where nuclear power comes in. The post Top 5 of 2026: Nuclear appeared first on Payload .
-
 ## Science
+
+### Giant galaxy at cosmic dawn is building stars in an unexpected ring
+- Source: Phys.org
+- Published: 2026-12-31 12:20
+- Topics: Science
+- Link: https://phys.org/news/2026-12-giant-galaxy-cosmic-dawn-stars.html
+- Summary: Astronomers have found an unusual ring-like structure in RUBIES-166691, a massive, dust-obscured galaxy seen when the universe was about 1.5 billion years old. James Webb Space Telescope observations reveal that although most of the galaxy's mass is concentrated toward its center, nearly half of its ongoing star formation occurs in an extended outer ring. The paper was posted to the arXiv preprint server on Dec. 18.
+
+### Study identifies invasive plants that can intensify wildfires in Chile
+- Source: Phys.org
+- Published: 2026-12-31 01:20
+- Topics: Science
+- Link: https://phys.org/news/2026-12-invasive-wildfires-chile.html
+- Summary: Climate change, prolonged droughts and increasingly hot summers are among the factors raising the risk of wildfires in Chile and contributing to their spread. Other, less widely recognized factors may also play a role, including the presence of invasive nonnative plants, which can alter fire behavior and increase the flammability of ecosystems.
+
+### Is Kalshi stacked against the little guy?
+- Source: TechCrunch
+- Published: 2026-12-30 18:49
+- Topics: Science
+- Link: https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/
+- Summary: Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.
+
+### Century-old unfinished manuscript asks how money began
+- Source: Phys.org
+- Published: 2026-12-30 15:00
+- Topics: Science
+- Link: https://phys.org/news/2026-12-century-unfinished-manuscript-money-began.html
+- Summary: This year, we could be celebrating the centenary of economist John Maynard Keynes' book on ancient currencies and the origins of money. But we are not, because he never finished writing it. The draft chapters he did write were not published until 1982.
+
+### Giant radio bubbles offer clues to the origin of odd radio circles
+- Source: Phys.org
+- Published: 2026-12-30 14:30
+- Topics: Science
+- Link: https://phys.org/news/2026-12-giant-radio-clues-odd-circles.html
+- Summary: Astronomers have discovered two large, overlapping radio shells around the elliptical galaxy LEDA 217397. Each shell has a radius of nearly 114 kiloparsecs, or roughly 372,000 light-years. These structures may hold clues about the origin of mysterious faint radio circles, known as "odd radio circles." This kind of finding could help connect different types of large-scale radio structures and reveal the origin of odd radio circles. The discovery paper was published in The Astrophysical Journal Le
+
+### Researchers find smaller soil aggregates hold more microbial biomass but less necromass carbon
+- Source: Phys.org
+- Published: 2026-12-30 14:00
+- Topics: Science
+- Link: https://phys.org/news/2026-12-smaller-soil-aggregates-microbial-biomass.html
+- Summary: Soil microbes decompose organic matter and acquire nutrients using extracellular enzymes, and their necromass—the dead cells and residues they leave behind—contributes to soil organic carbon (SOC).
+
+### 'Hot-dust clock' reveals how quasar feedback shapes host galaxies
+- Source: Phys.org
+- Published: 2026-12-30 13:40
+- Topics: Science
+- Link: https://phys.org/news/2026-12-hot-clock-reveals-quasar-feedback.html
+- Summary: Researchers have proposed a "hot-dust clock" to arrange luminous quasars by evolutionary stage. Using this evolutionary sequence, the researchers traced the long-term evolution of star formation rates in host galaxies and the extent to which dust dims light from star-forming regions, a process known as dust attenuation.
+
+### A nearly century-old museum skin confirms Kenya's legendary spotted marozi was a lion
+- Source: Phys.org
+- Published: 2026-12-30 13:20
+- Topics: Science
+- Link: https://phys.org/news/2026-12-century-museum-skin-kenya-legendary.html
+- Summary: The marozi, a mythical creature from East Africa with a tawny hide and short mane like a lion's and dense spots on its legs and flanks like a leopard's, has been a scientific puzzle ever since it was first spotted in the early 1900s. Even after a specimen was obtained in 1931, this big cat left researchers in a zoological dilemma until a recent study revisited the museum specimen, this time with tools to unlock secrets hidden in the marozi's DNA.
 
 ### Study proposes framework to guide deployment of orchid–fungal symbioses in the field
 - Source: Phys.org
@@ -452,13 +485,6 @@ Generated: 2026-12-30 13:16 UTC
 - Link: https://phys.org/news/2026-12-antarctica-ice-frozen-ocean.html
 - Summary: After six days navigating seas where waves towered as high as 12 meters (39 feet), the French icebreaker L'Astrolabe and its supply cargo finally neared the Dumont d'Urville research station beyond the Antarctic Circle.
 
-### Beetles, spiders and flies, oh my. Scientists find 2,000 critter species sharing our homes
-- Source: Phys.org
-- Published: 2026-12-30 10:38
-- Topics: Science
-- Link: https://phys.org/news/2026-12-beetles-spiders-flies-scientists-critter.html
-- Summary: Guess who else is home for the holidays? Ladybugs, stink bugs, spiders of all kinds and, in one unfortunate case, an alligator.
-
 ### Roundtables: Unveiling the 10 Breakthrough Technologies of 2027
 - Source: MIT Technology Review
 - Published: 2026-12-30 10:00
@@ -466,33 +492,19 @@ Generated: 2026-12-30 13:16 UTC
 - Link: https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/
 - Summary: Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at&#8230;
 
-### How white dwarf magnetism could power alien habitability
-- Source: Phys.org
-- Published: 2026-12-30 01:20
+### NSF must pause closing social sciences unit, judge orders
+- Source: Science
+- Published: 2026-12-30 03:15
 - Topics: Science
-- Link: https://phys.org/news/2026-12-white-dwarf-magnetism-power-alien.html
-- Summary: The criteria for planetary habitability have considerably shifted in the last few decades. For the longest time, scientists theorized that a planet's orbit within a star's habitable zone—the region where temperatures are just right for liquid water to exist—was sufficient for life to emerge.
+- Link: https://www.science.org/content/article/nsf-must-pause-closing-social-sciences-unit-judge-orders
+- Summary: The Social, Behavioral and Economic Sciences Directorate, which funds the majority of social science research in the U.S., has been gutted following a White House budget proposal
 
-### New AI method turns rock scans into 3D models with less manual work
-- Source: Phys.org
-- Published: 2026-12-29 23:40
-- Topics: Science
-- Link: https://phys.org/news/2026-12-ai-method-scans-3d-manual.html
-- Summary: Scientists from Skoltech—a VEB.RF Group institution—have taught a neural network to build comprehensive three-dimensional digital models of rock cores for a section of rock comparable in size to a well's diameter. The team used unsupervised learning: Costly expert data labeling, which was previously mandatory, is now needed only at the final step and only for a small amount of data. Compared with a fully supervised counterpart, the new approach cut the error in estimating rock permeability by ab
-
-### Climate warming reshapes soil organic carbon composition, global study finds
-- Source: Phys.org
-- Published: 2026-12-29 21:40
-- Topics: Science
-- Link: https://phys.org/news/2026-12-climate-reshapes-soil-carbon-composition.html
-- Summary: Climate warming can alter the composition of soil organic carbon (SOC), even when changes in total SOC stocks remain relatively small, according to a global synthesis of field warming experiments. The study was published in PNAS.
-
-### Historic breakthrough: 40 years ago, telescopes in Sweden and the US proved that Earth's tectonic plates are moving
-- Source: Phys.org
-- Published: 2026-12-29 18:40
-- Topics: Science
-- Link: https://phys.org/news/2026-12-historic-breakthrough-years-telescopes-sweden.html
-- Summary: The 20-meter telescope at Onsala Space Observatory in Sweden played a key role in proving that Earth's tectonic plates are in motion. Forty years ago, a U.S.–Swedish research team with members from Chalmers University of Technology and MIT succeeded for the first time in measuring the movement of Earth's tectonic plates—a shift of just 1.7 centimeters per year. Radio telescopes' precision measurements have since become critical for global timekeeping, navigation and climate monitoring.
+### Honest errors or fraud? AI audits of scientific papers raise host of questions
+- Source: Science
+- Published: 2026-12-30 02:45
+- Topics: Science, Funding
+- Link: https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions
+- Summary: Deluge of ambiguous study errors found by AI could overwhelm the ability of humans to follow up
 
 ### From Taboo to Talking Point: The Nordic Nuclear Debate
 - Source: War on the Rocks
@@ -501,56 +513,147 @@ Generated: 2026-12-30 13:16 UTC
 - Link: https://warontherocks.com/from-taboo-to-talking-point-the-nordic-nuclear-debate/
 - Summary: In early 2026, Johannes Kibsgaard wrote &#8220;Is it Time for a Nordic Nuke?&#8221; in which he argued the Nordic countries should consider building a shared, NATO-integrated nuclear deterrent. A year later, we asked Johannes to revisit his argument.Image: Nano BananaA year after your original article was written, how has the nuclear debate developed in the Nordic countries, and is it heading where you thought it would or somewhere unexpected?The current debate really began in March 2025, when, 
 
-### Researchers develop 4D polarization holography, redefining ecological risk assessment of nanoplastics
-- Source: Phys.org
-- Published: 2026-12-29 17:00
-- Topics: Science, MedTech
-- Link: https://phys.org/news/2026-12-4d-polarization-holography-redefining-ecological.html
-- Summary: A research team led by Professor Edmund Lam of the Department of Electrical and Computer Engineering in the Faculty of Engineering at the University of Hong Kong (HKU) has developed Polarization Holographic Imaging Microscopy (PHIM), a four-dimensional (4D) imaging platform that redefines how the ecological risks of nanoplastics are assessed. The findings are published in Advanced Science.
-
-### Aircraft emissions leave a growing sulfur and aerosol footprint in the stratosphere
-- Source: Phys.org
-- Published: 2026-12-29 16:20
-- Topics: Science
-- Link: https://phys.org/news/2026-12-aircraft-emissions-sulfur-aerosol-footprint.html
-- Summary: Commercial aviation is altering the chemistry of the lower stratosphere in ways that could have implications for climate and the ozone layer. A new study drawing on a decade of airborne measurements has found that sulfur dioxide (SO2) from aircraft emissions—a byproduct of combustion of standard jet fuel—accumulates in the northern lower stratosphere, reaching concentrations more than five times higher than typically found elsewhere in the stratosphere.
-
-### A pulse of light reverses electron spin alignment without relying on a magnetic field
-- Source: Phys.org
-- Published: 2026-12-29 16:00
-- Topics: Science
-- Link: https://phys.org/news/2026-12-pulse-reverses-electron-alignment-magnetic.html
-- Summary: A research team at the University of Regensburg has discovered how light can be used to selectively turn magnetic properties on and off in a material that is otherwise nonmagnetic. The physicists led by Professor Rupert Huber succeeded in controlling the alignment of electron spins within a fraction of a trillionth of a second.
-
-### AI model spots maize leaf diseases and pests from field photos
-- Source: Phys.org
-- Published: 2026-12-29 16:00
-- Topics: AI, Science
-- Link: https://phys.org/news/2026-12-ai-maize-leaf-diseases-pests.html
-- Summary: Maize leaves often show disease as small streaks and spots that look alike, and insect pests can be hard to see against the plant. Researchers at Qassim University and two partner universities in Pakistan have tested a single artificial intelligence design, called PlantDefender, on both problems.
-
-### Don't give up—New Year's resolutions are more successful than you might think
-- Source: Phys.org
-- Published: 2026-12-29 15:20
-- Topics: Science
-- Link: https://phys.org/news/2026-12-dont-year-resolutions-successful.html
-- Summary: Want to start exercising, save money or spend less time scrolling on your phone? A new research study led by Stockholm University shows that the secret to keeping a New Year's resolution is not to try harder, but to take a long-term approach. The study is published in PLOS One and follows up on the research team's previous study on New Year's resolutions from 2020.
-
-### How solar radiation affects the Earth's upper atmosphere and satellite movement
-- Source: Phys.org
-- Published: 2026-12-29 15:00
-- Topics: Science
-- Link: https://phys.org/news/2026-12-solar-affects-earth-upper-atmosphere.html
-- Summary: Using routine satellite navigation data to investigate the changes in the Earth's upper atmosphere is a promising approach to improve space-weather monitoring, report researchers from Science Tokyo. The team analyzed GNSS measurements from the NinjaSat CubeSat, an ultrasmall satellite, to reveal distinct thermospheric responses to solar extreme ultraviolet radiation and extreme geomagnetic storms.
-
-### Lab animals may have bad psychedelic trips that confound hallucinogen studies
-- Source: Science
-- Published: 2026-12-29 01:27
-- Topics: Science
-- Link: https://www.science.org/content/article/lab-animals-may-have-bad-psychedelic-trips-confound-hallucinogen-studies
-- Summary: Concerns about “set and setting” should guide testing of the drugs in nonhuman species, some researchers argue
-
 ## Other
+
+### How deep can it go? New model follows 'bottomless' grooves in freezing materials
+- Source: Phys.org
+- Published: 2026-12-31 13:20
+- Topics: Other
+- Link: https://phys.org/news/2026-12-deep-bottomless-grooves-materials.html
+- Summary: When a molten alloy freezes, the boundary between solid and liquid does not always stay flat. It can break up into rows of tiny "fingers" with narrow, liquid-filled grooves between them. In experiments on transparent alloys, these grooves become so deep that even a microscope cannot show where they end. How such "bottomless" grooves form is an old puzzle.
+
+### How Copenhagen charts a path forward for clean shipping
+- Source: MIT Technology Review
+- Published: 2026-12-31 10:00
+- Topics: Other
+- Link: https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/
+- Summary: Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions.&#160; Waves spray up the sides of the banana-yellow electric ferry as&#8230;
+
+### Trump’s National Space Security Strategy aims to protect commercial efforts on Moon, Mars and beyond
+- Source: Breaking Defense
+- Published: 2026-12-30 20:19
+- Topics: Other
+- Link: https://breakingdefense.com/2026/12/trumps-national-space-security-strategy-aims-to-protect-commercial-efforts-on-moon-mars-and-beyond/
+- Summary: Some former US government officials and outside experts expressed concerns about the document&#8217;s assertion of US &#8220;manifest destiny&#8221; in space and rhetoric that seems to be extending President Donald Trump&#8217;s &#8220;America First&#8221; mantra to the heavens.
+
+### Microscopic tooth marks reveal mixed diet of mysterious extinct South African caprin
+- Source: Phys.org
+- Published: 2026-12-30 20:00
+- Topics: Other
+- Link: https://phys.org/news/2026-12-microscopic-tooth-reveal-diet-mysterious.html
+- Summary: Thousands of years ago, an extinct goat relative called a caprin roamed the rugged mountains of South Africa. Its teeth had long suggested it ate grasses, but a closer look at microscopic pits and scratches reveals it often ate leaves and shrubs instead.
+
+### Getting AI agents under control (hopefully): 2027 preview
+- Source: Breaking Defense
+- Published: 2026-12-30 20:00
+- Topics: Other
+- Link: https://breakingdefense.com/2026/12/getting-ai-agents-under-control-hopefully-2027-preview/
+- Summary: AI probably won’t kill us all. But thousand-strong swarms of AI agents can do unprecedented damage to the digital world that we depend on.
+
+### A simple model could explain why some plant roots grow in waves
+- Source: Phys.org
+- Published: 2026-12-30 18:20
+- Topics: Other
+- Link: https://phys.org/news/2026-12-simple-roots.html
+- Summary: As plants develop, their roots do not always grow straight downward. Instead, some roots follow wavy paths, changing directions often as they grow. The reasons why these wavy roots emerge in some plants but not others are not yet fully clear.
+
+### The worst hacks, breaches, and cyberattacks of 2026
+- Source: TechCrunch
+- Published: 2026-12-30 17:05
+- Topics: Other
+- Link: https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/
+- Summary: From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.
+
+### Unusual high-energy nuclear recoil leads to a theory that proposes a new fundamental force
+- Source: Phys.org
+- Published: 2026-12-30 17:00
+- Topics: Other
+- Link: https://phys.org/news/2026-12-unusual-high-energy-nuclear-recoil.html
+- Summary: Dark matter has mostly been an explanation for the universe's excess gravity, which cannot be explained by the observed ordinary matter. So far, no experiments have actually found dark matter particles.
+
+### Geothermal promises to start reshaping the grid in 2027
+- Source: TechCrunch
+- Published: 2026-12-30 16:45
+- Topics: Other
+- Link: https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/
+- Summary: Geothermal power made big strides in the past year, setting it up for a big 2027.
+
+### How fights over mates may have given walruses their tusks
+- Source: Phys.org
+- Published: 2026-12-30 16:20
+- Topics: Other
+- Link: https://phys.org/news/2026-12-walruses-tusks.html
+- Summary: One clue to how walruses got their tusks comes from a walrus that didn't have any. Neotherium mirum, known from fossils more than 15 million years old at California's Sharktooth Hill Bonebed, already had an unusual way of growing its canine teeth. It could keep adding dental material to the roots long after most other carnivores' teeth stopped growing.
+
+### Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare
+- Source: TechCrunch
+- Published: 2026-12-30 15:43
+- Topics: Other
+- Link: https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/
+- Summary: While both have plenty to offer, there are differences that could make one a better fit than the other for you.
+
+### From praise‑singers to hypemen: How Nigeria turned flattery into a business
+- Source: Phys.org
+- Published: 2026-12-30 15:40
+- Topics: Other
+- Link: https://phys.org/news/2026-12-praisesingers-hypemen-nigeria-flattery-business.html
+- Summary: In a Lagos club, someone orders an expensive bottle of champagne. The music changes to a choir, the lights dim, and a man with a microphone and a booming voice starts to praise the buyer. At Nigerian nightclubs, parties and weddings, there is almost always a hypeman: a performer whose job is to make one person feel like the most important person in the room.
+
+### How to get the AI pop-ups in your Google Docs to go away
+- Source: TechCrunch
+- Published: 2026-12-30 15:27
+- Topics: Other
+- Link: https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/
+- Summary: Here's what you need to do to get those pesky "write with Gemini" pop-ups to go away.
+
+### Can a bellbird really kill a gum tree? Amazingly, the answer is 'yes' (with some help)
+- Source: Phys.org
+- Published: 2026-12-30 15:20
+- Topics: Other
+- Link: https://phys.org/news/2026-12-bellbird-gum-tree-amazingly.html
+- Summary: The punctuated chiming of a bellbird colony is surely one of the defining experiences of eucalypt woodland in southeastern Australia. If you've walked close to a bellbird colony, you suddenly become aware of the constant pinging calls reverberating back and forth across the canopy.
+
+### Turkey says Russian S-400s have left the country, paving the way for F-35?
+- Source: Breaking Defense
+- Published: 2026-12-30 15:19
+- Topics: Other
+- Link: https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/
+- Summary: US President Donald Trump previously told reporters that Ankara had &#8220;agreed to do what is necessary to get [the F-35], which is the S-400.&#8221;
+
+### A new family of exotic particles made entirely of charm quarks
+- Source: Phys.org
+- Published: 2026-12-30 15:10
+- Topics: Other
+- Link: https://phys.org/news/2026-12-family-exotic-particles-charm-quarks.html
+- Summary: The CMS Collaboration has found compelling evidence for a family of exotic particles containing two charm quarks and two charm antiquarks. The results provide a clearer picture of these states and offer new insights into how the strong interaction binds quarks into composite particles.
+
+### How climate change is complicating lending to some of the world's poorest
+- Source: Phys.org
+- Published: 2026-12-30 14:40
+- Topics: Other
+- Link: https://phys.org/news/2026-12-climate-complicating-world-poorest.html
+- Summary: From more severe floods and wildfires to intensifying heat waves and longer droughts, climate change is making it harder for people to protect their homes and earn a living.
+
+### Gravity shapes seafloor volcanoes on ocean worlds
+- Source: Phys.org
+- Published: 2026-12-30 14:20
+- Topics: Other
+- Link: https://phys.org/news/2026-12-gravity-seafloor-volcanoes-ocean-worlds.html
+- Summary: When we think of ocean worlds, we often think of Earth since that's the only planet we know of that has oceans. However, while Earth has surface oceans, there are several planetary bodies within our own solar system that have subsurface oceans that could be teeming with life as we know it, or even as we don't know it. These include worlds like Jupiter's moon Europa and Saturn's moon Enceladus, which both harbor vast subsurface oceans. But could the seafloors of these intriguing worlds have volca
+
+### Forming planet WISPIT 2b shows moderately eccentric orbit
+- Source: Phys.org
+- Published: 2026-12-30 13:40
+- Topics: Other
+- Link: https://phys.org/news/2026-12-planet-wispit-2b-moderately-eccentric.html
+- Summary: Studying protoplanets, also called planetary embryos or "baby" planets, is essential for understanding how Earth formed and evolved and how we might search for life beyond Earth. To accomplish this, astronomers observe and analyze protoplanets in exoplanetary systems that display characteristics similar to those thought to have existed in the early days of our solar system when our planets were forming and evolving. But how well can protoplanets be observed and studied, and what can they teach u
+
+### Exhausted after 2026? Here's how to reset for 2027
+- Source: Phys.org
+- Published: 2026-12-30 13:20
+- Topics: Other
+- Link: https://phys.org/news/2026-12-exhausted-reset.html
+- Summary: If you're reaching the end of 2026 feeling exhausted, you're not alone. Beyond Blue's annual Mental Health and Wellbeing Check of more than 5,000 Australians found that about half of those surveyed reported recent symptoms of anxiety or depression—a steady increase from 2022.
 
 ### 'Unrelenting' storms set to slam California
 - Source: Phys.org
@@ -601,26 +704,12 @@ Generated: 2026-12-30 13:16 UTC
 - Link: https://phys.org/news/2026-12-paraguay-river-locals-stay.html
 - Summary: All around the residents of the town of Alberdi in southern Paraguay, the river waters are rising, threatening to cut them off entirely. While some are heeding the official call to evacuate, others are hanging tough.
 
-### Another jaguar spotted in Arizona, raising hope for species in US
-- Source: Phys.org
-- Published: 2026-12-30 11:00
-- Topics: Other
-- Link: https://phys.org/news/2026-12-jaguar-arizona-species.html
-- Summary: Another jaguar has roamed into southern Arizona from Mexico, an encouraging sign that the cats might eventually be able to reestablish an enduring presence in the U.S. Southwest.
-
 ### Here are the climate highs and lows of 2026
 - Source: MIT Technology Review
 - Published: 2026-12-30 10:00
 - Topics: Other
 - Link: https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/
 - Summary: Covering climate change in any given year requires making sense of a mishmash of advances and setbacks. We’re constantly bombarded with news of technological breakthroughs, market stumbles, policy progress, and worsening climate impacts. But 2026 was a particularly whiplash-inducing year. Renewable power smashed records around the world, and support for climate action is growing in&#8230;
-
-### Astronomers just doubled the number of known transiting exocomet systems
-- Source: Phys.org
-- Published: 2026-12-30 03:20
-- Topics: Other
-- Link: https://phys.org/news/2026-12-astronomers-transiting-exocomet.html
-- Summary: Comets are relatively small things in the grand scheme of the cosmos. Sometimes we even have a hard time detecting them in our own backyard, so it might come as a surprise that, in some cases, we've been able to detect them around other stars.
 
 ### Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture
 - Source: TechCrunch
@@ -629,128 +718,9 @@ Generated: 2026-12-30 13:16 UTC
 - Link: https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/
 - Summary: If you think anything is private anymore, ask Alexandr Wang how his day is going.
 
-### Why E.T. might use galactic stellar beacons to attract attention
-- Source: Phys.org
-- Published: 2026-12-29 20:00
-- Topics: Other
-- Link: https://phys.org/news/2026-12-galactic-stellar-beacons-attention.html
-- Summary: The idea that advanced technological civilizations deliberately pollute their own stars to attract attention at great distances—like lost souls sending smoke signals—has been around for decades now.
-
-### Why do we ignore the people right in front of us to look at our phones?
-- Source: Phys.org
-- Published: 2026-12-29 16:20
-- Topics: Other
-- Link: https://phys.org/news/2026-12-people-front.html
-- Summary: Have you ever picked up your phone, started scrolling and then realized you can't quite remember why you reached for it? With time away from work over the holidays, perhaps you were sitting on the sofa with your partner, having dinner with friends or even attending a social gathering. You weren't expecting an important message. Yet somehow, your phone was in your hand.
-
-### Revealing the hidden electronic redistribution behind nickel-catalyzed urea oxidation
-- Source: Phys.org
-- Published: 2026-12-29 15:40
-- Topics: Other
-- Link: https://phys.org/news/2026-12-revealing-hidden-electronic-redistribution-nickel.html
-- Summary: Understanding how the electronic structure of a catalyst governs its chemical reactivity is a fundamental challenge in chemistry. In the urea oxidation reaction (UOR), nickel-based catalysts have attracted considerable attention for their ability to facilitate the electrochemical conversion of urea.
-
-### 'I'm booorrrred!' How parents can approach this big feeling during school breaks
-- Source: Phys.org
-- Published: 2026-12-29 15:40
-- Topics: Other
-- Link: https://phys.org/news/2026-12-im-booorrrred-parents-approach-big.html
-- Summary: School breaks mean lots of time away from usual routines. As the days stretch on, parents may hear a familiar phrase: "I'm booorrrred!" Parents may feel pressure to find something entertaining for their children to do. It can be tempting to suggest an activity, organize an outing or hand over a screen to keep a child or teen occupied.
-
-### Bots are writing 5‑star reviews: How to spot the fakes
-- Source: Phys.org
-- Published: 2026-12-29 15:20
-- Topics: Other
-- Link: https://phys.org/news/2026-12-bots-5star-fakes.html
-- Summary: Can you trust that glowing review? You find a book on Amazon or another online marketplace. Hundreds of readers seem to love it. The reviews sound personal, thoughtful and convincing. Surely, that means it is worth buying! Perhaps. Some of those reviewers may never have opened the book. Some reviews may have come from a chatbot. And spotting the difference is harder than most of us would like to believe.
-
-### What day is it? The science of losing track of time between Christmas and New Year's
-- Source: Phys.org
-- Published: 2026-12-29 15:00
-- Topics: Other
-- Link: https://phys.org/news/2026-12-day-science-track-christmas-year.html
-- Summary: There's a peculiar period between Christmas and New Year's, often dubbed "Twixmas," when the normal rhythm of life has been all but lost. Instead of waking up before the sun has even risen to get ready for work, you may find yourself eating leftover cheese in your pajamas at 11 a.m.—wondering what day it is and having absolutely no idea when you last put the trash cans out.
-
 ### The South China Sea cauldron threatens to boil over
 - Source: Defense News
 - Published: 2026-12-29 14:08
 - Topics: Other
 - Link: https://www.defensenews.com/opinion/2026/12/29/the-south-china-sea-cauldron-threatens-to-boil-over/
 - Summary: Despite harmonious rhetoric from the various U.S.-China leadership summits, the table is set for conflict, writes analyst Lyle Goldstein.
-
-### Our best News photography of 2026
-- Source: Science
-- Published: 2026-12-29 11:35
-- Topics: Other
-- Link: https://www.science.org/content/article/our-best-news-photography-2026
-- Summary: Science ’s Digital Media team selects some of its favorite visuals that helped tell compelling stories
-
-### Four predictions for cybersecurity in 2027
-- Source: MIT Technology Review
-- Published: 2026-12-29 10:00
-- Topics: Other
-- Link: https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/
-- Summary: In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-discovered flaws—hit Microsoft, Amazon Web Services, JPMorgan Chase, Apple,&#8230;
-
-### How will we know when we’ve found life beyond Earth?
-- Source: MIT Technology Review
-- Published: 2026-12-29 10:00
-- Topics: Other
-- Link: https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/
-- Summary: MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extended its sampler arm, and scooped up a&#8230;
-
-### AI’s gift to workers in 2027 could be more security holes to patch
-- Source: TechCrunch
-- Published: 2026-12-28 22:30
-- Topics: Other
-- Link: https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/
-- Summary: AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.
-
-### Can a word-guessing game keep AI under control?
-- Source: TechCrunch
-- Published: 2026-12-28 21:27
-- Topics: Other
-- Link: https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/
-- Summary: Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.
-
-### Megaspeed now faces criminal charges in Singapore
-- Source: TechCrunch
-- Published: 2026-12-28 21:24
-- Topics: Other
-- Link: https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/
-- Summary: Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.
-
-### Talk softly and carry a smart ring? Six dictation gadgets for the new year
-- Source: TechCrunch
-- Published: 2026-12-28 19:41
-- Topics: Other
-- Link: https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/
-- Summary: Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.
-
-### US used refueling, intelligence, fighter aircraft in Cuba strikes
-- Source: Defense News
-- Published: 2026-12-28 19:08
-- Topics: Other
-- Link: https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/
-- Summary: Gen. Dan Caine confirmed Monday that intelligence and refueling aircraft were launched in support of the operation, while four F-35A Lightning fighter jets executed the strikes.
-
-### How Hinge is courting an AI-wary Gen Z
-- Source: TechCrunch
-- Published: 2026-12-28 19:08
-- Topics: Other
-- Link: https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/
-- Summary: Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.
-
-### F-35 fighters and small diameter bombs: Here’s how the US says it struck a weapons facility in Cuba
-- Source: Breaking Defense
-- Published: 2026-12-28 18:01
-- Topics: Other
-- Link: https://breakingdefense.com/2026/12/f-35-fighters-and-small-diameter-bombs-heres-how-the-us-said-it-struck-cuba/
-- Summary: The administration defended the strike as necessary to counter a weapons threat near US shores, while Havana and lawmakers in both parties questioned its justification and congressional oversight.
-
-### Energy storage had a big 2026. Its future looks even brighter.
-- Source: TechCrunch
-- Published: 2026-12-28 14:04
-- Topics: Other
-- Link: https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/
-- Summary: Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.
